@@ -1,0 +1,7059 @@
+{
+  "ability": {
+    "accent": "美",
+    "detail": "ability 指完成某件事的能力，最常用结构是 the ability to do。说某人有能力做好某项工作时，也可用 be able to do。",
+    "examples": [
+      [
+        "The job requires the ability to explain technical problems to people with very little training.",
+        "这份工作要求能向几乎没受过相关训练的人解释技术问题。"
+      ]
+    ],
+    "hard": false,
+    "ipa": "n. /əˈbɪləˌti/",
+    "pos": [
+      "n."
+    ],
+    "word": "ability"
+  },
+  "academic": {
+    "accent": "美",
+    "detail": "作形容词时与学校、学术研究或学业有关，如 academic year 和 academic performance。名词 an academic 指在高校从事教学或研究的人。",
+    "examples": [
+      [
+        "First-year students are given an academic adviser who can help them choose suitable courses.",
+        "一年级学生会有一位学业指导老师，帮助他们选择合适的课程。"
+      ]
+    ],
+    "hard": false,
+    "ipa": "adj., n. /ˌækəˈdɛmɪk/",
+    "pos": [
+      "adj.",
+      "n."
+    ],
+    "word": "academic"
+  },
+  "accelerate": {
+    "accent": "美",
+    "detail": "accelerate 可指交通工具加速，也可指某一变化、过程或进度加快。accelerate the decline 是让下降来得更快，the rate of change accelerated 则由变化速度作主语。",
+    "examples": [
+      [
+        "Once several large buyers switched to reusable containers, the shift away from disposable packaging accelerated.",
+        "几家大买家改用可重复使用的容器后，减少一次性包装的过程加快了。"
+      ]
+    ],
+    "hard": true,
+    "ipa": "v. /ækˈsɛlɝˌeɪt/",
+    "pos": [
+      "v."
+    ],
+    "word": "accelerate"
+  },
+  "access": {
+    "accent": "美",
+    "detail": "作名词多用 access to，表示接触、进入或取得某物的途径与机会。作动词直接接对象，access a database 指访问数据库，accessible 表示可进入或易获得。",
+    "examples": [
+      [
+        "The new pass gives residents access to the swimming pool on weekday mornings.",
+        "新通行证让居民可以在工作日早上使用游泳馆。"
+      ],
+      [
+        "Students can access the course materials from home once they have registered.",
+        "学生注册以后，就可以在家访问课程资料。"
+      ]
+    ],
+    "hard": false,
+    "ipa": "n., v. /ˈækˌsɛs/",
+    "pos": [
+      "n.",
+      "v."
+    ],
+    "word": "access"
+  },
+  "accommodate": {
+    "accent": "美",
+    "detail": "accommodate 可指场地容纳某个数量的人，也可指改变安排以照顾需要。accommodate a request 指尽量满足请求，accommodate different needs 指为不同需求留下余地。",
+    "examples": [
+      [
+        "The original timetable accommodated full-time students quite well, but it left little room for people who could attend only after work.",
+        "原来的课表对全日制学生相当合适，但对只能下班后上课的人，能选的时间就很少了。"
+      ],
+      [
+        "The hall can accommodate two hundred people when the seats are arranged in rows.",
+        "把座椅排成一列列之后，礼堂能容纳两百人。"
+      ]
+    ],
+    "hard": true,
+    "ipa": "v. /əˈkɑməˌdeɪt/",
+    "pos": [
+      "v."
+    ],
+    "word": "accommodate"
+  },
+  "account": {
+    "accent": "美",
+    "detail": "作名词可指账户，也可指对一件事的叙述，如 an eyewitness account。account for 接比例时表示“占”，接需要解释的现象时表示“说明……的原因”。",
+    "examples": [
+      [
+        "Part-time students account for nearly a third of the people who use the library after eight.",
+        "晚上八点以后使用图书馆的人中，非全日制学生占了将近三分之一。"
+      ],
+      [
+        "The report gives a detailed account of how the building was restored over two years.",
+        "这份报告详细叙述了那座建筑如何在两年里得到修复。"
+      ]
+    ],
+    "hard": false,
+    "ipa": "n., v. /əˈkaʊnt/",
+    "pos": [
+      "n.",
+      "v."
+    ],
+    "word": "account"
+  },
+  "accumulate": {
+    "accent": "美",
+    "detail": "accumulate 指经过一段时间不断累积。evidence accumulates 写证据逐渐增多，accumulate savings 写主动积攒资金，an accumulation of dust 指积起来的一层灰尘。",
+    "examples": [
+      [
+        "Small delays accumulated throughout the afternoon, leaving the final group waiting almost an hour for its turn.",
+        "下午每次延误的时间都不长，累积起来却让最后一组多等了将近一小时。"
+      ]
+    ],
+    "hard": true,
+    "ipa": "v. /əkˈjumjəˌleɪt/",
+    "pos": [
+      "v."
+    ],
+    "word": "accumulate"
+  },
+  "achieve": {
+    "accent": "美",
+    "detail": "achieve 强调得到努力所追求的结果，常接 goal、aim 或 success。achievement 是完成的重要事情，也可表示某方面的成就。",
+    "examples": [
+      [
+        "The center achieved its goal of doubling the number of evening classes within two years.",
+        "这个中心实现了两年内将晚间课程数量翻一番的目标。"
+      ]
+    ],
+    "hard": false,
+    "ipa": "v. /əˈtʃiv/",
+    "pos": [
+      "v."
+    ],
+    "word": "achieve"
+  },
+  "acknowledge": {
+    "accent": "美",
+    "detail": "acknowledge that 常用来承认某个确实存在的事实，尤其是论证里需要交代的限制或异议。acknowledge receipt of 指确认收到东西，acknowledge someone's contribution 则表示对他人的贡献予以肯定。acknowledge a problem 往往只是明确承认问题存在。",
+    "examples": [
+      [
+        "The authors acknowledge that their volunteers were unusually active, which may explain why the results were stronger than those of earlier studies.",
+        "作者承认，他们招募的志愿者平时活动量格外大，这或许能解释为什么这项研究的效果比早期研究更明显。"
+      ]
+    ],
+    "hard": true,
+    "ipa": "v. /ækˈnɑlɪdʒ/",
+    "pos": [
+      "v."
+    ],
+    "word": "acknowledge"
+  },
+  "acquire": {
+    "accent": "美",
+    "detail": "acquire 表示逐步获得能力、习惯或某种特征，也可正式地指购入资产。acquire a skill 写形成能力，acquire a company 写收购企业，acquisition 可按语境译为习得、收购或新获得的事物。",
+    "examples": [
+      [
+        "Children may acquire some local expressions before they learn to read, simply by hearing relatives use them at home.",
+        "孩子在识字以前，光是听家人在家里说话，就可能学会一些当地的说法。"
+      ]
+    ],
+    "hard": true,
+    "ipa": "v. /əˈkwaɪɝ/",
+    "pos": [
+      "v."
+    ],
+    "word": "acquire"
+  },
+  "action": {
+    "accent": "美",
+    "detail": "action 泛指为某事采取行动，take action to do 里的 action 通常不可数。用复数 actions 可以谈一个人具体做过的事，也可讨论其行为的后果。",
+    "examples": [
+      [
+        "After several complaints, the building owner took action to make the entrance safer in winter.",
+        "接到几次投诉后，业主采取了措施，让入口在冬天更安全。"
+      ]
+    ],
+    "hard": false,
+    "ipa": "n. /ˈækʃən/",
+    "pos": [
+      "n."
+    ],
+    "word": "action"
+  },
+  "activity": {
+    "accent": "美",
+    "detail": "activity 可指一项活动，也可概括某类活动的进行情况。after-school activities 说的是可参加的具体项目，economic activity 说的是整体经济活动。",
+    "examples": [
+      [
+        "The center moved its outdoor activities indoors when the temperature fell below freezing.",
+        "气温降到冰点以下时，中心把原定的户外活动移到了室内。"
+      ]
+    ],
+    "hard": false,
+    "ipa": "n. /ækˈtɪvəti/",
+    "pos": [
+      "n."
+    ],
+    "word": "activity"
+  },
+  "actually": {
+    "accent": "美",
+    "detail": "actually 常用来补充真实情况、纠正先前的理解，或突出出乎意料的事实。口语中用在句首时也常带有轻微的转折。",
+    "examples": [
+      [
+        "We expected the meeting to take an hour, but it actually finished in less than twenty minutes.",
+        "我们原以为会议要开一个小时，实际上不到二十分钟就结束了。"
+      ]
+    ],
+    "hard": false,
+    "ipa": "adv. /ˈækˌtʃuəli/",
+    "pos": [
+      "adv."
+    ],
+    "word": "actually"
+  },
+  "adapt": {
+    "accent": "美",
+    "detail": "adapt to 指适应新环境或条件，adapt A for B 表示改造 A 以满足 B 的用途。小说改编成电影可以用 adapt a novel for the screen。",
+    "examples": [
+      [
+        "Farmers in the valley adapted to drier summers by planting crops that needed less water.",
+        "山谷里的农民改种需水较少的作物，以适应越来越干旱的夏季。"
+      ]
+    ],
+    "hard": false,
+    "ipa": "v. /əˈdæpt/",
+    "pos": [
+      "v."
+    ],
+    "word": "adapt"
+  },
+  "adopt": {
+    "accent": "美",
+    "detail": "adopt a policy 或 adopt a method 表示采纳并开始采用。adopt a child 指依法收养孩子，adoption 是相应的名词。",
+    "examples": [
+      [
+        "The archive adopted a simple filing system that made it easier to locate maps by date.",
+        "档案馆采用了一套简便的归档办法，按日期查找地图变得容易了。"
+      ]
+    ],
+    "hard": false,
+    "ipa": "v. /əˈdɑpt/",
+    "pos": [
+      "v."
+    ],
+    "word": "adopt"
+  },
+  "adult": {
+    "accent": "美",
+    "detail": "adult 指成年人，也可修饰 education、life 等名词，表示面向成年人或发生在成年后的。young adult 通常指刚进入成年的年轻人。",
+    "examples": [
+      [
+        "The center runs evening classes for adults who left school before completing their qualifications.",
+        "该中心为尚未取得相应资格就离校的成年人开设夜课。"
+      ]
+    ],
+    "hard": false,
+    "ipa": "n., adj. /ˈædəlt/",
+    "pos": [
+      "n.",
+      "adj."
+    ],
+    "word": "adult"
+  },
+  "advantage": {
+    "accent": "美",
+    "detail": "advantage 指有利条件、优势或好处，an advantage over 强调相对于谁的优势。take advantage of 可表示善用机会，也可指利用某人的弱点或处境。",
+    "examples": [
+      [
+        "Students who live nearby can take advantage of the free workshops held on Saturday mornings.",
+        "住在附近的学生可以利用每周六早上免费开设的工作坊。"
+      ]
+    ],
+    "hard": false,
+    "ipa": "n. /ædˈvæntɪdʒ/",
+    "pos": [
+      "n."
+    ],
+    "word": "advantage"
+  },
+  "advocate": {
+    "accent": "美",
+    "detail": "动词 advocate 表示公开主张某种做法，能接名词或动名词。an advocate for a group 是为该群体发声的人，an advocate of a policy 是支持某项方针的人。名词和动词的词尾读音不同。",
+    "examples": [
+      [
+        "The researchers advocate testing the new labels in a few stores before requiring every manufacturer to use them.",
+        "研究人员主张先选几家商店试用新的标签，再要求所有生产商采用。"
+      ]
+    ],
+    "hard": true,
+    "ipa": "n. /ˈædvəkət/ v. /ˈædvəkeɪt/",
+    "pos": [
+      "n.",
+      "v."
+    ],
+    "word": "advocate"
+  },
+  "affect": {
+    "accent": "美",
+    "detail": "常用作动词，表示对某人、某事或结果产生影响，后面直接接宾语。have an effect on 是表达同一关系的常见名词结构。",
+    "examples": [
+      [
+        "An unexpected change in bus schedules affected employees who started work before seven in the morning.",
+        "公交时刻表突然调整，影响了早上七点前上班的员工。"
+      ]
+    ],
+    "hard": false,
+    "ipa": "v. /əˈfɛkt/",
+    "pos": [
+      "v."
+    ],
+    "word": "affect"
+  },
+  "age": {
+    "accent": "美",
+    "detail": "age 可指年龄，也可指一段历史时期。at the age of 后接年龄，from an early age 表示自幼，动词 age 可指人变老或物品随时间老化。",
+    "examples": [
+      [
+        "From an early age, he helped his grandparents label photographs and write down the names of relatives.",
+        "他小时候就帮祖父母给照片写注释，并把亲人的姓名记下来。"
+      ]
+    ],
+    "hard": false,
+    "ipa": "n., v. /ˈeɪdʒ/",
+    "pos": [
+      "n.",
+      "v."
+    ],
+    "word": "age"
+  },
+  "allow": {
+    "accent": "美",
+    "detail": "allow someone to do something 表示允许某人做事，也可说某个条件使这件事成为可能。allow for extra time 指在计划时留出额外时间。",
+    "examples": [
+      [
+        "A clear lid allows the cook to see when the water is boiling without lifting the cover.",
+        "透明锅盖让厨师不掀锅就能看到水什么时候沸腾。"
+      ]
+    ],
+    "hard": false,
+    "ipa": "v. /əˈlaʊ/",
+    "pos": [
+      "v."
+    ],
+    "word": "allow"
+  },
+  "alter": {
+    "accent": "美",
+    "detail": "alter 指对某事物作改变，常接 course、pattern、behavior 或 appearance。alter the terms of an agreement 是变更协议条款，alteration 可指一次改动或改动后的部分。",
+    "examples": [
+      [
+        "The discovery altered the course of the excavation because it suggested that the settlement extended farther north than expected.",
+        "这一发现改变了发掘工作的方向，因为它表明聚落向北延伸得可能比原先预计的更远。"
+      ]
+    ],
+    "hard": true,
+    "ipa": "v. /ˈɔltɝ/",
+    "pos": [
+      "v."
+    ],
+    "word": "alter"
+  },
+  "although": {
+    "accent": "美",
+    "detail": "although 引出让步从句，表示所述条件成立，主句所说的结果仍然发生。主句与 although 从句相连时，通常用逗号隔开前置的从句。",
+    "examples": [
+      [
+        "Although the soil was still cold in March, several varieties of peas began to grow.",
+        "虽然三月的土壤还很冷，有几个品种的豌豆已经开始生长。"
+      ]
+    ],
+    "hard": false,
+    "ipa": "conj. /ˌɔlˈðoʊ/",
+    "pos": [
+      "conj."
+    ],
+    "word": "although"
+  },
+  "among": {
+    "accent": "美",
+    "detail": "among 强调处在一个群体之中，或在群体内分布和选择。popular among students 表示在学生群体中受欢迎，among other things 表明还有其他内容。",
+    "examples": [
+      [
+        "The new evening service was particularly popular among people who worked in the city center.",
+        "新的夜间服务在市中心上班的人当中格外受欢迎。"
+      ]
+    ],
+    "hard": false,
+    "ipa": "prep. /əˈməŋ/",
+    "pos": [
+      "prep."
+    ],
+    "word": "among"
+  },
+  "amount": {
+    "accent": "美",
+    "detail": "a large amount of 后接不可数名词，如 water、money。动词短语 amount to 可表示总计达到某个数值，也可表示一项做法实际上等同于另一件事。",
+    "examples": [
+      [
+        "By the end of the winter, the savings amounted to almost a month's rent.",
+        "冬天结束时，省下的钱累计接近一个月的房租。"
+      ]
+    ],
+    "hard": false,
+    "ipa": "n., v. /əˈmaʊnt/",
+    "pos": [
+      "n.",
+      "v."
+    ],
+    "word": "amount"
+  },
+  "apparent": {
+    "accent": "美",
+    "detail": "apparent 有“明显的”和“看似如此的”两种常见用法。It became apparent that 常引出线索累积后变得明显的事实。an apparent improvement 往往从目前可以观察到的表现来描述改善，后文有时才交代改变究竟是否真实。",
+    "examples": [
+      [
+        "It soon became apparent that the drop in sales had begun well before the shop changed its opening hours.",
+        "很快就能看出，销售额早在商店调整营业时间之前就已经开始下降了。"
+      ],
+      [
+        "The apparent improvement in attendance disappeared once the two sessions were counted separately.",
+        "把两场活动分开统计后，出席情况看似有所改善的现象就消失了。"
+      ]
+    ],
+    "hard": true,
+    "ipa": "adj. /əˈpɛrənt/",
+    "pos": [
+      "adj."
+    ],
+    "word": "apparent"
+  },
+  "appear": {
+    "accent": "美",
+    "detail": "appear in 表示在某处出现或发表。appear to do 或 it appears that 表示看起来似乎如此，常用于对眼下证据作谨慎判断。",
+    "examples": [
+      [
+        "The new arrangement appears to work well for staff who have to pick up children after school.",
+        "对于需要在放学后接孩子的员工，新安排似乎很合适。"
+      ]
+    ],
+    "hard": false,
+    "ipa": "v. /əˈpɪr/",
+    "pos": [
+      "v."
+    ],
+    "word": "appear"
+  },
+  "apply": {
+    "accent": "美",
+    "detail": "apply for 后接所申请的职位、奖学金或许可，apply to 后可接申请的机构，也可表示规则适用于某个对象。把知识用到实践中说 apply knowledge to practice。",
+    "examples": [
+      [
+        "Graduates can apply for the position online, and the same deadline applies to internal candidates.",
+        "毕业生可以在线申请这个职位，内部应聘者同样适用这一截止日期。"
+      ]
+    ],
+    "hard": false,
+    "ipa": "v. /əˈplaɪ/",
+    "pos": [
+      "v."
+    ],
+    "word": "apply"
+  },
+  "approach": {
+    "accent": "美",
+    "detail": "an approach to 指对问题的处理方式，to 后面可接名词或动名词。动词 approach 可表示接近某处、某个时刻或某个数值，也可指着手处理。",
+    "examples": [
+      [
+        "After several plants died in the dry season, the gardeners tried a different approach to watering.",
+        "有几株植物在旱季枯死后，园丁换了一种浇水办法。"
+      ]
+    ],
+    "hard": false,
+    "ipa": "n., v. /əˈproʊtʃ/",
+    "pos": [
+      "n.",
+      "v."
+    ],
+    "word": "approach"
+  },
+  "argue": {
+    "accent": "美",
+    "detail": "argue that 用于提出并论证某种观点，argue for 或 against 后常接所支持或反对的方案。argue with someone about something 则是与人就某事发生争论。",
+    "examples": [
+      [
+        "The authors argue that a shorter working week could help firms keep experienced employees.",
+        "作者认为，缩短每周的工作时间可能有助于企业留住经验丰富的员工。"
+      ]
+    ],
+    "hard": false,
+    "ipa": "v. /ˈɑrɡju/",
+    "pos": [
+      "v."
+    ],
+    "word": "argue"
+  },
+  "assess": {
+    "accent": "美",
+    "detail": "assess 指依据现有信息判断水平、风险或实际影响，常见于 assess the damage、assess the risk 和 assess how effective a measure is。后面接 how、whether 等从句时，评估的对象是一项待回答的问题。",
+    "examples": [
+      [
+        "The survey was designed to assess whether additional bus services had made it easier for shift workers to get home after midnight.",
+        "这项调查用于评估，增开公交班次以后，上夜班的人是否更容易在午夜后回家。"
+      ]
+    ],
+    "hard": true,
+    "ipa": "v. /əˈsɛs/",
+    "pos": [
+      "v."
+    ],
+    "word": "assess"
+  },
+  "associate": {
+    "accent": "美",
+    "detail": "associate A with B 表示在心里把两者联系起来，be associated with 也常用于描述研究发现的联系。作为名词，associate 可指同事或合伙人。",
+    "examples": [
+      [
+        "Long journeys to work were associated with lower job satisfaction in the survey.",
+        "在这项调查中，通勤时间较长与工作满意度较低有关。"
+      ]
+    ],
+    "hard": false,
+    "ipa": "v. /əˈsoʊsieɪt/ n. /əˈsoʊsiət/",
+    "pos": [
+      "v.",
+      "n."
+    ],
+    "word": "associate"
+  },
+  "assume": {
+    "accent": "美",
+    "detail": "assume that 表示在证据并不完备时作出假定。assume a role 或 assume responsibility 中，动词表示正式承担角色或责任。",
+    "examples": [
+      [
+        "The organizers assumed that most visitors would arrive by car, so they reserved a large parking area.",
+        "组织者原先以为大部分游客会开车来，因此预留了一大片停车区。"
+      ]
+    ],
+    "hard": false,
+    "ipa": "v. /əˈsum/",
+    "pos": [
+      "v."
+    ],
+    "word": "assume"
+  },
+  "attend": {
+    "accent": "美",
+    "detail": "attend a lecture 表示参加讲座，attend school 表示上学。attend to something 表示处理需要关注的事，attendance 指出席情况或出席人数。",
+    "examples": [
+      [
+        "Staff who could not attend the meeting watched a recording and sent their comments later.",
+        "无法出席会议的员工观看了录像，随后发来了意见。"
+      ]
+    ],
+    "hard": false,
+    "ipa": "v. /əˈtɛnd/",
+    "pos": [
+      "v."
+    ],
+    "word": "attend"
+  },
+  "attention": {
+    "accent": "美",
+    "detail": "attention 指注意力或所受到的关注。pay attention to 强调主动注意，draw attention to 强调使他人注意到某事，attention to detail 指对细节的留意。",
+    "examples": [
+      [
+        "The photographs drew attention to a part of the city that many visitors had never seen.",
+        "这些照片让人们注意到城市里一个许多游客从未去过的区域。"
+      ]
+    ],
+    "hard": false,
+    "ipa": "n. /əˈtɛnʃən/",
+    "pos": [
+      "n."
+    ],
+    "word": "attention"
+  },
+  "attitude": {
+    "accent": "美",
+    "detail": "attitude 是一个人对某事物的态度或看法，常跟 to 或 toward。a change in attitude 指看法发生改变，attitude toward risk 指对风险的态度。",
+    "examples": [
+      [
+        "Her attitude toward public speaking changed after she had a chance to talk about a subject she knew well.",
+        "在有机会讲自己熟悉的话题之后，她对公开发言的态度变了。"
+      ]
+    ],
+    "hard": false,
+    "ipa": "n. /ˈætəˌtud/",
+    "pos": [
+      "n."
+    ],
+    "word": "attitude"
+  },
+  "attribute": {
+    "accent": "美",
+    "detail": "动词 attribute A to B 把现象 A 归因于 B，也可把言论、作品归于某人。被动式 A is attributed to B 保留同样的因果方向。名词 attribute 指人或物具有的特征，重音移到首音节。",
+    "examples": [
+      [
+        "The engineers attributed the fall in energy use to better insulation, since the building was occupied for just as many hours as before.",
+        "大楼的使用时长和以前一样，因此工程师把能耗下降归因于隔热性能的改善。"
+      ],
+      [
+        "Patience turned out to be a more useful attribute than physical strength when the volunteers began restoring the damaged furniture.",
+        "志愿者着手修复受损家具后发现，耐心比力气更管用。"
+      ]
+    ],
+    "hard": true,
+    "ipa": "n. /ˈætrəbjut/ v. /əˈtrɪbjut/",
+    "pos": [
+      "n.",
+      "v."
+    ],
+    "word": "attribute"
+  },
+  "author": {
+    "accent": "美",
+    "detail": "名词指作品、文章或报告的作者，the lead author 指主要作者。作动词较正式，author a report 表示撰写一份报告。",
+    "examples": [
+      [
+        "The lead author said the study would have reached more families if the survey had been available in several languages.",
+        "主要作者说，如果调查问卷提供多种语言版本，这项研究原本可以覆盖更多家庭。"
+      ]
+    ],
+    "hard": false,
+    "ipa": "n., v. /ˈɔθɝ/",
+    "pos": [
+      "n.",
+      "v."
+    ],
+    "word": "author"
+  },
+  "autonomy": {
+    "accent": "美",
+    "detail": "autonomy 指在一定规则下自行决定的空间。give someone autonomy over 后接其可以决定的方面，professional autonomy 指工作中由专业人员自行判断的权力。",
+    "examples": [
+      [
+        "The arrangement gave local teams more autonomy over the timetable while requiring every branch to meet the same safety standards.",
+        "这套安排让各地团队有更大的排期自主权，同时要求所有分部达到统一的安全标准。"
+      ]
+    ],
+    "hard": true,
+    "ipa": "n. /əˈtɑnəmi/",
+    "pos": [
+      "n."
+    ],
+    "word": "autonomy"
+  },
+  "available": {
+    "accent": "美",
+    "detail": "available 可表示物品、服务或信息可用、可买到。形容人时可表示有空，available to someone 指某人有资格或有条件使用。",
+    "examples": [
+      [
+        "The tickets are available to all residents, but only two can be booked at a time.",
+        "所有居民都可以订票，但每次最多只能订两张。"
+      ]
+    ],
+    "hard": false,
+    "ipa": "adj. /əˈveɪləbəl/",
+    "pos": [
+      "adj."
+    ],
+    "word": "available"
+  },
+  "average": {
+    "accent": "美",
+    "detail": "作名词指平均值，on average 是“平均来看”。形容词除“平均的”以外也可指普通的，动词 average 接一段时期内的平均数量。",
+    "examples": [
+      [
+        "On average, families paid less for heating after the landlord replaced the old windows.",
+        "房东换掉旧窗户后，各家庭的供暖支出平均有所下降。"
+      ]
+    ],
+    "hard": false,
+    "ipa": "n., adj., v. /ˈævɝɪdʒ/",
+    "pos": [
+      "n.",
+      "adj.",
+      "v."
+    ],
+    "word": "average"
+  },
+  "avoid": {
+    "accent": "美",
+    "detail": "avoid 后可接名词或动名词，表示设法避开某人、某事或某个行为。avoid doing something 和 stop doing something 分别侧重于避免发生和停止正在发生的行为。",
+    "examples": [
+      [
+        "Many passengers avoid taking the first train because it is usually too crowded for bicycles.",
+        "许多乘客会避开首班火车，因为车厢通常太挤，放不下自行车。"
+      ]
+    ],
+    "hard": false,
+    "ipa": "v. /əˈvɔɪd/",
+    "pos": [
+      "v."
+    ],
+    "word": "avoid"
+  },
+  "bear": {
+    "accent": "美",
+    "detail": "动词 bear 可表示忍受、承受或承担，bear in mind 表示把一件事放在心上，bear the cost 表示承担费用。作名词时可指熊。",
+    "examples": [
+      [
+        "The landlord will bear the cost of replacing the windows, while tenants will pay for new curtains.",
+        "房东将承担更换窗户的费用，租户则出钱购买新窗帘。"
+      ]
+    ],
+    "hard": false,
+    "ipa": "n., v. /bɛr/",
+    "pos": [
+      "n.",
+      "v."
+    ],
+    "word": "bear"
+  },
+  "behavior": {
+    "accent": "美",
+    "detail": "behavior 泛指一个人的行为方式，也可指动物、物体或系统的表现。美式拼写为 behavior，英式常写 behaviour。",
+    "examples": [
+      [
+        "The teachers noticed a change in children's behavior after a quiet reading area was added to the classroom.",
+        "教室添设了一处安静的阅读区以后，老师们留意到孩子的行为发生了变化。"
+      ]
+    ],
+    "hard": false,
+    "ipa": "n. /bɪˈheɪvjɝ/",
+    "pos": [
+      "n."
+    ],
+    "word": "behavior"
+  },
+  "belief": {
+    "accent": "美",
+    "detail": "belief 指对某件事真实、正确或可行的信念。a belief that 后接所相信的内容，a belief in 后可接某种价值、原则或人的能力。",
+    "examples": [
+      [
+        "The project began with the belief that children would read more if they could choose their own books.",
+        "该项目源于这样一种看法，即如果能自己挑选书籍，孩子就会读得更多。"
+      ]
+    ],
+    "hard": false,
+    "ipa": "n. /bɪˈlif/",
+    "pos": [
+      "n."
+    ],
+    "word": "belief"
+  },
+  "benefit": {
+    "accent": "美",
+    "detail": "benefit 作名词指益处或福利。A benefits from B 表示 A 从 B 中受益，B benefits A 则用有益的事物作主语。",
+    "examples": [
+      [
+        "Older residents benefited from the new bus service because they could reach the clinic without changing buses.",
+        "老年居民从新公交线路中受益，因为去诊所不必再换车。"
+      ]
+    ],
+    "hard": false,
+    "ipa": "n., v. /ˈbɛnəfɪt/",
+    "pos": [
+      "n.",
+      "v."
+    ],
+    "word": "benefit"
+  },
+  "beyond": {
+    "accent": "美",
+    "detail": "beyond 可表示空间上在另一边，或在时间、理解、能力和预算等范围之外。beyond repair 表示损坏到无法修复。",
+    "examples": [
+      [
+        "The flood damaged several old machines beyond repair, so the factory had to replace them.",
+        "洪水把几台旧机器毁到了无法修复的程度，工厂只得更换。"
+      ]
+    ],
+    "hard": false,
+    "ipa": "prep., adv. /bɪˈɑnd/",
+    "pos": [
+      "prep.",
+      "adv."
+    ],
+    "word": "beyond"
+  },
+  "bias": {
+    "accent": "美",
+    "detail": "bias 指使判断偏向一方的成见，也指取样或测量造成的系统性偏差。bias against 表示不利于某群体的偏见，a bias toward 表示偏向，selection bias 指样本的选取方式让部分人更容易被纳入。",
+    "examples": [
+      [
+        "The survey was likely to contain a selection bias because the link was sent mainly to households that already used the service.",
+        "问卷链接主要发给了原本就在使用这项服务的家庭，因此调查很可能存在选择偏差。"
+      ],
+      [
+        "The order of the questions may bias responses by drawing attention to the cost before participants hear about the benefits.",
+        "问卷的题目顺序可能使回答出现偏向，因为参与者会在了解好处以前先注意到成本。"
+      ]
+    ],
+    "hard": true,
+    "ipa": "n., v. /ˈbaɪəs/",
+    "pos": [
+      "n.",
+      "v."
+    ],
+    "word": "bias"
+  },
+  "book": {
+    "accent": "美",
+    "detail": "book 作动词常表示事先预订，book a room、book a table 和 book a ticket 分别指订房、订餐位和订票。作名词除了书，也可指装订成册的票或记录。",
+    "examples": [
+      [
+        "We booked a table by the window so that my grandmother could watch people in the square.",
+        "我们订了靠窗的餐位，这样外婆就可以看看广场上来往的人。"
+      ]
+    ],
+    "hard": false,
+    "ipa": "n., v. /bʊk/",
+    "pos": [
+      "n.",
+      "v."
+    ],
+    "word": "book"
+  },
+  "bring": {
+    "accent": "美",
+    "detail": "bring 可指把某人或某物带到说话人所在处，也可指带来某种结果。bring up a subject 是提起话题，bring about change 表示促成变化。",
+    "examples": [
+      [
+        "A question about parking brought up an issue that the planners had overlooked.",
+        "有人问起停车，把规划人员先前忽略的一个问题提了出来。"
+      ]
+    ],
+    "hard": false,
+    "ipa": "v. /ˈbrɪŋ/",
+    "pos": [
+      "v."
+    ],
+    "word": "bring"
+  },
+  "business": {
+    "accent": "美",
+    "detail": "business 可指商业活动、经营事务或一家公司。do business with 指和某方做生意，a small business 指一家小企业，on business 指因公出行。",
+    "examples": [
+      [
+        "Several small businesses stayed open later after the new bus route began serving the shopping street.",
+        "新公交线路开到商业街后，几家小店延长了营业时间。"
+      ]
+    ],
+    "hard": false,
+    "ipa": "n. /ˈbɪznəs/",
+    "pos": [
+      "n."
+    ],
+    "word": "business"
+  },
+  "call": {
+    "accent": "美",
+    "detail": "call 可指打电话、叫喊、称呼或呼吁。call for 在 call for immediate action 中表示要求采取行动，call off a meeting 则指取消会议。",
+    "examples": [
+      [
+        "The report called for more frequent checks on lifts in buildings used by older residents.",
+        "报告呼吁对老年居民使用的楼宇电梯进行更频繁的检查。"
+      ]
+    ],
+    "hard": false,
+    "ipa": "n., v. /kɔl/",
+    "pos": [
+      "n.",
+      "v."
+    ],
+    "word": "call"
+  },
+  "capacity": {
+    "accent": "美",
+    "detail": "capacity 可指容纳、储存或生产的最大量，也可指某人具备某种能力。in one's capacity as 后接身份，交代此人是以什么职责或身份行动。",
+    "examples": [
+      [
+        "The factory operated below capacity for most of the winter because there were not enough orders to keep both production lines busy.",
+        "由于订单不足以让两条生产线都忙起来，这家工厂冬季大部分时间没有达到满负荷生产。"
+      ],
+      [
+        "She attended the meeting in her capacity as a trustee of the museum and reported back to the other trustees afterwards.",
+        "她以博物馆受托人的身份出席了会议，随后向其他受托人转达了会议情况。"
+      ]
+    ],
+    "hard": true,
+    "ipa": "n. /kəˈpæsəti/",
+    "pos": [
+      "n."
+    ],
+    "word": "capacity"
+  },
+  "care": {
+    "accent": "美",
+    "detail": "take care of 表示照顾人或料理事务，care about 指在意，care for 可表示照料，也可在特定语境表示喜欢。health care 指医疗服务。",
+    "examples": [
+      [
+        "My neighbor took care of my dog while I was away and sent me a photo every evening.",
+        "我不在家时，邻居帮忙照看我的狗，还每天晚上发给我一张照片。"
+      ]
+    ],
+    "hard": false,
+    "ipa": "n., v. /kɛr/",
+    "pos": [
+      "n.",
+      "v."
+    ],
+    "word": "care"
+  },
+  "career": {
+    "accent": "美",
+    "detail": "career 指一段职业生涯或职业发展的方向，可以包含不同的职位。a career in engineering 指在工程领域从业，career prospects 是职业发展前景。",
+    "examples": [
+      [
+        "After working in a laboratory for two years, she decided to pursue a career in science journalism.",
+        "在实验室工作两年后，她决定从事科学新闻报道。"
+      ]
+    ],
+    "hard": false,
+    "ipa": "n. /kɝˈɪr/",
+    "pos": [
+      "n."
+    ],
+    "word": "career"
+  },
+  "carry": {
+    "accent": "美",
+    "detail": "carry 可指携带或运输。carry out an experiment 是实施实验，carry on working 是继续工作，carry a warning 可指印有或附有警示。",
+    "examples": [
+      [
+        "The wires carry power from the roof panels to a battery in the basement.",
+        "电线把屋顶太阳能板发出的电送到地下室的电池。"
+      ]
+    ],
+    "hard": false,
+    "ipa": "v. /ˈkæri/",
+    "pos": [
+      "v."
+    ],
+    "word": "carry"
+  },
+  "case": {
+    "accent": "美",
+    "detail": "case 可指个案、情况、案例或容器。in case 后接预先防备的情况，in this case 指在这个具体情形中，a case for 指支持某一主张的理由。",
+    "examples": [
+      [
+        "I saved the original file in case the printer needed a version without the extra notes.",
+        "我保存了原始文件，以防印刷方需要没有额外注释的版本。"
+      ]
+    ],
+    "hard": false,
+    "ipa": "n. /ˈkeɪs/",
+    "pos": [
+      "n."
+    ],
+    "word": "case"
+  },
+  "cause": {
+    "accent": "美",
+    "detail": "名词结构 the cause of 指原因，a good cause 也可指值得支持的事业。cause A to do B 指 A 导致 B 发生。",
+    "examples": [
+      [
+        "The delay caused several passengers to miss the last train home.",
+        "这次延误使几位乘客没赶上回家的末班车。"
+      ]
+    ],
+    "hard": false,
+    "ipa": "n., v. /kɑz/",
+    "pos": [
+      "n.",
+      "v."
+    ],
+    "word": "cause"
+  },
+  "certain": {
+    "accent": "美",
+    "detail": "certain 可表示确信，也可指未具体说出的某些人或事。be certain of 或 that 表示对所述情况确信，to a certain degree 指在一定程度上。",
+    "examples": [
+      [
+        "Certain bus stops became much busier after offices moved into the buildings near the station.",
+        "一些办公室搬进车站附近的楼里后，某些公交站的人流量大了许多。"
+      ]
+    ],
+    "hard": false,
+    "ipa": "adj. /ˈsɝtən/",
+    "pos": [
+      "adj."
+    ],
+    "word": "certain"
+  },
+  "challenge": {
+    "accent": "美",
+    "detail": "名词指需要付出努力才能解决的难题。动词 challenge an idea 表示质疑看法，challenge someone to do something 可指邀请对方接受某个有难度的任务。",
+    "examples": [
+      [
+        "The main challenge was finding enough teachers to offer the same course in three locations.",
+        "最大的难题是找到足够的老师，在三个地点同时开设同一门课程。"
+      ]
+    ],
+    "hard": false,
+    "ipa": "n., v. /ˈtʃæləndʒ/",
+    "pos": [
+      "n.",
+      "v."
+    ],
+    "word": "challenge"
+  },
+  "change": {
+    "accent": "美",
+    "detail": "change in 后接发生变化的事物，如 a change in demand。change from A to B 交代前后两种状态，change into 则常指换装或转变成另一种形式。",
+    "examples": [
+      [
+        "A change in the way tickets were sold made it easier for visitors to plan their day.",
+        "售票方式改变后，游客更容易安排一天的行程了。"
+      ]
+    ],
+    "hard": false,
+    "ipa": "n., v. /ˈtʃeɪndʒ/",
+    "pos": [
+      "n.",
+      "v."
+    ],
+    "word": "change"
+  },
+  "check": {
+    "accent": "美",
+    "detail": "check 表示核对、检查或确认，check whether 后接需要确认的问题。check in 可指办理登记，作名词时 a safety check 指安全检查。",
+    "examples": [
+      [
+        "Before leaving the station, we checked whether the last bus would still run after the concert.",
+        "离开车站前，我们确认了演出结束后末班公交是否还在运行。"
+      ]
+    ],
+    "hard": false,
+    "ipa": "n., v. /ˈtʃɛk/",
+    "pos": [
+      "n.",
+      "v."
+    ],
+    "word": "check"
+  },
+  "claim": {
+    "accent": "美",
+    "detail": "claim that 用于转述某人声称属实的事情，语气保留了核实的空间。make a claim 可指提出主张，an insurance claim 则指保险索赔。",
+    "examples": [
+      [
+        "The manufacturer claims that the new battery lasts twice as long under normal use.",
+        "制造商声称，在正常使用条件下，新电池的续航时间是原来的两倍。"
+      ]
+    ],
+    "hard": false,
+    "ipa": "n., v. /ˈkleɪm/",
+    "pos": [
+      "n.",
+      "v."
+    ],
+    "word": "claim"
+  },
+  "class": {
+    "accent": "美",
+    "detail": "class 在校园中可指一堂课、一个班或一届学生。in class 表示在上课时，the class of 2026 可指 2026 届学生，动词 class A as B 表示把 A 归为 B 类。",
+    "examples": [
+      [
+        "Several students stayed after class to ask how the material would be used in the laboratory.",
+        "有几名学生课后留了下来，询问所学内容在实验室里如何使用。"
+      ]
+    ],
+    "hard": false,
+    "ipa": "n., v. /ˈklæs/",
+    "pos": [
+      "n.",
+      "v."
+    ],
+    "word": "class"
+  },
+  "clear": {
+    "accent": "美",
+    "detail": "形容词 clear 可指清楚、透明或没有阻挡。make it clear that 表示清楚说明，动词 clear the road 指清理路面，clear a debt 指清偿债务。",
+    "examples": [
+      [
+        "The workers cleared the path so that deliveries could reach the rear entrance again.",
+        "工人清理了通道，送货车辆又能到达后门了。"
+      ]
+    ],
+    "hard": false,
+    "ipa": "adj., v. /ˈklɪr/",
+    "pos": [
+      "adj.",
+      "v."
+    ],
+    "word": "clear"
+  },
+  "close": {
+    "accent": "美",
+    "detail": "读作 /kloʊs/ 时通常表示近的、亲近的或接近地，如 close to fifty。作“关闭、结束”义的动词读作 /kloʊz/，如 close a shop for repairs。",
+    "examples": [
+      [
+        "The shop is close to the station, but it closes early on Sundays.",
+        "那家店离车站很近，但周日关门比较早。"
+      ]
+    ],
+    "hard": false,
+    "ipa": "adj., adv. /kloʊs/ v. /kloʊz/",
+    "pos": [
+      "adj.",
+      "adv.",
+      "v."
+    ],
+    "word": "close"
+  },
+  "college": {
+    "accent": "美",
+    "detail": "college 可指提供高等教育的学校，也可指大学下属的学院，美式英语中 go to college 通常就是上大学。college student 和 college degree 分别指大学生和大学学位。",
+    "examples": [
+      [
+        "Many students at the college work during the day and take most of their classes in the evening.",
+        "这所学院有许多学生白天工作，课程大多在晚上修读。"
+      ]
+    ],
+    "hard": false,
+    "ipa": "n. /ˈkɑlɪdʒ/",
+    "pos": [
+      "n."
+    ],
+    "word": "college"
+  },
+  "common": {
+    "accent": "美",
+    "detail": "common 指普遍可见或许多人共有。have something in common 表示有共同之处，a common problem 指许多人都会遇到的问题。",
+    "examples": [
+      [
+        "The two towns have several problems in common, including a shortage of evening transport.",
+        "这两个镇面临几个相同的问题，其中包括晚间交通不足。"
+      ]
+    ],
+    "hard": false,
+    "ipa": "adj. /ˈkɑmən/",
+    "pos": [
+      "adj."
+    ],
+    "word": "common"
+  },
+  "community": {
+    "accent": "美",
+    "detail": "community 可指某地居民形成的社区，也可指有共同身份、行业或兴趣的群体。the local community 和 the scientific community 分别指当地社区和科学界。",
+    "examples": [
+      [
+        "The local community raised enough money to keep the swimming pool open for another year.",
+        "当地社区筹到了足够的钱，让游泳馆又开了一年。"
+      ]
+    ],
+    "hard": false,
+    "ipa": "n. /kəmˈjunəti/",
+    "pos": [
+      "n."
+    ],
+    "word": "community"
+  },
+  "company": {
+    "accent": "美",
+    "detail": "company 常指公司，也可指相伴的人或陪伴本身。keep someone company 表示陪某人待着，in the company of 表示与某人同行或相处。",
+    "examples": [
+      [
+        "Jo stayed in the waiting room to keep her brother company until his appointment began.",
+        "乔留在候诊室陪着弟弟，直到轮到他就诊。"
+      ]
+    ],
+    "hard": false,
+    "ipa": "n. /ˈkəmpəˌni/",
+    "pos": [
+      "n."
+    ],
+    "word": "company"
+  },
+  "compare": {
+    "accent": "美",
+    "detail": "compare A with B 可以把两项放在一起比较。compared with 常用于引入比较基准，compare A to B 也常用于把 A 比作 B。",
+    "examples": [
+      [
+        "Compared with residents who lived near a bus stop, those on the edge of town drove more often.",
+        "与住在公交站附近的居民相比，住在城镇边缘的居民开车更频繁。"
+      ]
+    ],
+    "hard": false,
+    "ipa": "v. /kəmˈpɛr/",
+    "pos": [
+      "v."
+    ],
+    "word": "compare"
+  },
+  "compensate": {
+    "accent": "美",
+    "detail": "compensate someone for a loss 指向某人补偿损失，compensate for a weakness 指用别的条件弥补不足。后一个结构可用于没有金钱赔偿的情形。",
+    "examples": [
+      [
+        "The camera's wider field of view compensates for its lower resolution when the aim is to follow movement across a large area.",
+        "如果目的是观察较大范围内的移动，这台相机较宽的视野可以弥补分辨率较低的不足。"
+      ]
+    ],
+    "hard": true,
+    "ipa": "v. /ˈkɑmpənˌseɪt/",
+    "pos": [
+      "v."
+    ],
+    "word": "compensate"
+  },
+  "compromise": {
+    "accent": "美",
+    "detail": "reach a compromise 指双方各作让步以达成协议，compromise with somebody on something 交代就哪件事与谁相互让步。及物动词 compromise 接 safety、accuracy 或 quality 时，则指损害这些特性。",
+    "examples": [
+      [
+        "The residents reached a compromise with the club that allowed it to hold outdoor events until nine on Fridays.",
+        "居民和俱乐部达成了折中协议，同意它周五的户外活动可以办到晚上九点。"
+      ],
+      [
+        "Removing the second check would speed up the process, but it could compromise the accuracy of the records.",
+        "取消第二道检查能加快流程，但可能影响记录的准确性。"
+      ]
+    ],
+    "hard": true,
+    "ipa": "n., v. /ˈkɑmprəˌmaɪz/",
+    "pos": [
+      "n.",
+      "v."
+    ],
+    "word": "compromise"
+  },
+  "concern": {
+    "accent": "美",
+    "detail": "名词可指担心或值得关注的问题，a concern about 后接关切的事。动词 concern 可指涉及，be concerned about 通常表示担忧。",
+    "examples": [
+      [
+        "Parents expressed concern about how much time their children spent travelling between the two schools.",
+        "家长担心孩子们往返两所学校要花太多时间。"
+      ]
+    ],
+    "hard": false,
+    "ipa": "n., v. /kənˈsɝn/",
+    "pos": [
+      "n.",
+      "v."
+    ],
+    "word": "concern"
+  },
+  "conclude": {
+    "accent": "美",
+    "detail": "conclude that 指根据已有信息得出结论。conclude with 后接收尾的内容，例如以建议结束会议或报告。",
+    "examples": [
+      [
+        "On the basis of the tree rings, the team concluded that the wood had been cut in the late nineteenth century.",
+        "研究团队根据树木年轮判定，这块木材是在十九世纪末砍伐的。"
+      ]
+    ],
+    "hard": false,
+    "ipa": "v. /kənˈklud/",
+    "pos": [
+      "v."
+    ],
+    "word": "conclude"
+  },
+  "condition": {
+    "accent": "美",
+    "detail": "作单数名词可指状态或条件，in good condition 表示状态良好。复数 conditions 常指工作、生活或环境条件，on condition that 用来引出明确的前提。",
+    "examples": [
+      [
+        "The owner agreed to lend the room on condition that the group left it clean after each meeting.",
+        "房主同意把房间借给这个小组，条件是每次开完会都要把房间打扫干净。"
+      ]
+    ],
+    "hard": false,
+    "ipa": "n., v. /kənˈdɪʃən/",
+    "pos": [
+      "n.",
+      "v."
+    ],
+    "word": "condition"
+  },
+  "conduct": {
+    "accent": "美",
+    "detail": "conduct a study、conduct an interview 都表示组织并实施活动。名词 conduct 指举止或行为准则，professional conduct 指职业行为规范。",
+    "examples": [
+      [
+        "The university conducted interviews with students who had left the course before the end of the term.",
+        "大学访谈了学期结束前退出这门课程的学生。"
+      ]
+    ],
+    "hard": false,
+    "ipa": "n. /ˈkɑndʌkt/ v. /kənˈdʌkt/",
+    "pos": [
+      "n.",
+      "v."
+    ],
+    "word": "conduct"
+  },
+  "confine": {
+    "accent": "美",
+    "detail": "confine A to B 可表示把讨论、用途或影响限制在范围 B 内。be confined to a room 也可以说某人被限制在房内。confinement 作名词时着重说受限的状态。",
+    "examples": [
+      [
+        "The committee confined its investigation to transactions made after the new rules took effect.",
+        "委员会把调查范围限于新规定生效后发生的交易。"
+      ]
+    ],
+    "hard": true,
+    "ipa": "v. /kənˈfaɪn/",
+    "pos": [
+      "v."
+    ],
+    "word": "confine"
+  },
+  "conflict": {
+    "accent": "美",
+    "detail": "conflict 可指争执、冲突或不同安排之间的抵触。名词常用 a conflict between，动词用 conflict with 表示与某事冲突。",
+    "examples": [
+      [
+        "The evening rehearsal conflicted with my language class, so I asked whether the group could meet later.",
+        "晚上的排练和我的语言课撞了时间，我就问大家可否晚一点集合。"
+      ]
+    ],
+    "hard": false,
+    "ipa": "n. /ˈkɑnflɪkt/ v. /kənˈflɪkt/",
+    "pos": [
+      "n.",
+      "v."
+    ],
+    "word": "conflict"
+  },
+  "connect": {
+    "accent": "美",
+    "detail": "connect A to B 常指连到设备、网络或某个地点，connect A with B 也可表示使两件事相互联系。connection 可指物理连接或事物之间的联系。",
+    "examples": [
+      [
+        "The narrow channel connects the lake with the sea, allowing salt water to enter at high tide.",
+        "这条狭窄的水道把湖与大海连在一起，涨潮时海水可以流入湖中。"
+      ]
+    ],
+    "hard": false,
+    "ipa": "v. /kəˈnɛkt/",
+    "pos": [
+      "v."
+    ],
+    "word": "connect"
+  },
+  "consensus": {
+    "accent": "美",
+    "detail": "consensus 指群体中形成的共识，可以容纳对细节的分歧。reach a consensus on 后接讨论的事项，a consensus that 后接共同认可的判断，常见于报道专家意见或讨论结果。",
+    "examples": [
+      [
+        "The panel reached a consensus that the photographs should remain in the town, although members disagreed about which building should house them.",
+        "小组一致认为，这批照片应留在镇上，至于具体放在哪栋楼里，成员们还有分歧。"
+      ]
+    ],
+    "hard": true,
+    "ipa": "n. /kənˈsɛnsəs/",
+    "pos": [
+      "n."
+    ],
+    "word": "consensus"
+  },
+  "consequence": {
+    "accent": "美",
+    "detail": "consequence 指随某件事而来的结果，常用于有代价或较严重的后果。as a consequence of 表示“由于”，后接名词或名词性短语。",
+    "examples": [
+      [
+        "One consequence of closing the smaller station was that older passengers had farther to walk.",
+        "较小车站关闭的一个后果是，老年乘客得多走一段路。"
+      ]
+    ],
+    "hard": false,
+    "ipa": "n. /ˈkɑnsəkwəns/",
+    "pos": [
+      "n."
+    ],
+    "word": "consequence"
+  },
+  "consider": {
+    "accent": "美",
+    "detail": "表示考虑做某事时用 consider doing，表示认定事物具有某性质时可用 consider A to be B 或 consider A B。take something into consideration 表示把某因素考虑进去。",
+    "examples": [
+      [
+        "The school is considering opening the sports hall on Sundays because local clubs need more space.",
+        "当地社团需要更多活动场地，因此学校正在考虑周日开放体育馆。"
+      ]
+    ],
+    "hard": false,
+    "ipa": "v. /kənˈsɪdɝ/",
+    "pos": [
+      "v."
+    ],
+    "word": "consider"
+  },
+  "constitute": {
+    "accent": "美",
+    "detail": "constitute 可表示多项事物合起来构成一个整体，也可表示某种行为已经符合某类情形的定义。constitute a majority 意为占大多数，constitute a breach 意为构成违约或违规。",
+    "examples": [
+      [
+        "Together, fuel and maintenance constitute about half the cost of running the ferry throughout the year.",
+        "把燃料和维修费用加在一起，约占渡船全年运营成本的一半。"
+      ],
+      [
+        "Leaving a fire exit locked during opening hours constitutes a breach of the building's safety rules.",
+        "营业期间锁住消防出口，构成对大楼安全规定的违反。"
+      ]
+    ],
+    "hard": true,
+    "ipa": "v. /ˈkɑnstəˌtut/",
+    "pos": [
+      "v."
+    ],
+    "word": "constitute"
+  },
+  "constrain": {
+    "accent": "美",
+    "detail": "constrain 指在现有条件下压缩选择或行动空间，常见于 be constrained by time、budget constraints 和 constraints on growth。句中的限制通常来自预算、时间或环境。",
+    "examples": [
+      [
+        "The design of the playground was constrained by the position of two mature trees that the school wanted to keep.",
+        "学校希望保留两棵大树，因此游乐场的设计受到了树木位置的限制。"
+      ]
+    ],
+    "hard": true,
+    "ipa": "v. /kənˈstreɪn/",
+    "pos": [
+      "v."
+    ],
+    "word": "constrain"
+  },
+  "consume": {
+    "accent": "美",
+    "detail": "consume energy 或 consume resources 指消耗能源或资源，consume food 可以指食用。consumer 指商品或服务的消费者，consumption 指消费或消耗的过程。",
+    "examples": [
+      [
+        "The older units consume more electricity because they take longer to cool the same amount of air.",
+        "旧设备给同样多的空气降温要用更长时间，因此更耗电。"
+      ]
+    ],
+    "hard": false,
+    "ipa": "v. /kənˈsum/",
+    "pos": [
+      "v."
+    ],
+    "word": "consume"
+  },
+  "contradict": {
+    "accent": "美",
+    "detail": "某个说法 contradicts another claim，表示两者的内容相互抵触。evidence that contradicts a theory 指与理论不符的证据。contradict oneself 则表示一个人前后的说法彼此冲突。",
+    "examples": [
+      [
+        "The station's records contradict the company's claim that the late service was rarely used during the winter.",
+        "车站的记录与公司所称的“冬季末班车鲜有人乘坐”相抵触。"
+      ]
+    ],
+    "hard": true,
+    "ipa": "v. /ˌkɑntrəˈdɪkt/",
+    "pos": [
+      "v."
+    ],
+    "word": "contradict"
+  },
+  "contrary": {
+    "accent": "美",
+    "detail": "contrary to 后接与事实相反的预期、建议或看法。on the contrary 用于回应并驳回前面的判断，evidence to the contrary 指能支持相反观点的证据。",
+    "examples": [
+      [
+        "Contrary to the owners' expectations, the smaller model sold well in cities where living space was limited.",
+        "与厂商原先想的相反，尺寸较小的型号在居住空间有限的城市卖得很好。"
+      ]
+    ],
+    "hard": true,
+    "ipa": "adj., n. /ˈkɑntrɛri/",
+    "pos": [
+      "adj.",
+      "n."
+    ],
+    "word": "contrary"
+  },
+  "contribute": {
+    "accent": "美",
+    "detail": "contribute to 可表示为某项事业出力，也可指某种因素促成某个结果。contribute money to a fund 交代所捐的钱和接收它的基金。",
+    "examples": [
+      [
+        "Regular feedback contributed to the improvement in students' writing over the semester.",
+        "定期反馈促进了学生这一学期写作水平的提高。"
+      ]
+    ],
+    "hard": false,
+    "ipa": "v. /kənˈtrɪbjut/",
+    "pos": [
+      "v."
+    ],
+    "word": "contribute"
+  },
+  "control": {
+    "accent": "美",
+    "detail": "动词 control 指控制过程、限制规模或操纵设备。名词常见 under control 和 out of control，分别指情况受控和失去控制。",
+    "examples": [
+      [
+        "The new software controls the lights in each room according to the amount of daylight available.",
+        "新软件根据各房间获得的自然光量控制照明。"
+      ]
+    ],
+    "hard": false,
+    "ipa": "n., v. /kənˈtroʊl/",
+    "pos": [
+      "n.",
+      "v."
+    ],
+    "word": "control"
+  },
+  "conventional": {
+    "accent": "美",
+    "detail": "conventional 形容沿用已久或普遍采用的做法。conventional wisdom 指人们习惯接受的一套看法，有时用来引出会被新证据挑战的观念。by convention 表示按通行惯例。",
+    "examples": [
+      [
+        "The study challenged the conventional wisdom that a longer meeting always leads to a more careful decision.",
+        "这项研究质疑了一种惯常看法，即开会时间越长，作出的决定就越审慎。"
+      ]
+    ],
+    "hard": true,
+    "ipa": "adj. /kənˈvɛnʃənəl/",
+    "pos": [
+      "adj."
+    ],
+    "word": "conventional"
+  },
+  "convey": {
+    "accent": "美",
+    "detail": "convey 可指把信息、态度或感受传达给别人，也可正式地指运输人或物。convey the impression that 指给人留下某种印象，convey a sense of urgency 指传达紧迫感。",
+    "examples": [
+      [
+        "The exhibition conveys the scale of the flood by marking the water level on the sides of several reconstructed houses.",
+        "展览在几座复原房屋的侧墙上标出当年的水位，让参观者体会到洪水的规模。"
+      ]
+    ],
+    "hard": true,
+    "ipa": "v. /kənˈveɪ/",
+    "pos": [
+      "v."
+    ],
+    "word": "convey"
+  },
+  "cost": {
+    "accent": "美",
+    "detail": "cost 作名词可指成本、费用或代价，at a cost of 后接实际金额。作动词用 something costs someone money，过去式和过去分词通常仍为 cost。",
+    "examples": [
+      [
+        "Replacing the old boiler cost the school less than another year of frequent repairs would have.",
+        "校方换掉旧锅炉的费用，比再频繁修上一年还低。"
+      ]
+    ],
+    "hard": false,
+    "ipa": "n., v. /kɑst/",
+    "pos": [
+      "n.",
+      "v."
+    ],
+    "word": "cost"
+  },
+  "counter": {
+    "accent": "美",
+    "detail": "名词 counter 可指柜台或计数装置。动词 counter a claim 表示反驳说法，counter the effects of 表示用某种行动抵消影响。counter to 可表示与规则或预期背道而驰。",
+    "examples": [
+      [
+        "The association countered the claim that no local firms could do the work by listing three that already offered the service.",
+        "有人声称当地没有企业能做这项工作，协会列出了三家已经提供相关服务的企业作为反驳。"
+      ],
+      [
+        "The old photographs were stored behind the counter and shown to visitors only on request.",
+        "旧照片收在柜台后面，访客提出要求时才会拿出来展示。"
+      ]
+    ],
+    "hard": true,
+    "ipa": "n., v., adj. /ˈkaʊntɝ/",
+    "pos": [
+      "n.",
+      "v.",
+      "adj."
+    ],
+    "word": "counter"
+  },
+  "course": {
+    "accent": "美",
+    "detail": "course 可指一门课、一套训练课程或一段过程。take a course 是修读课程，in the course of 表示在某个过程之中，of course 表示“当然”。",
+    "examples": [
+      [
+        "During the course of the interview, she realized that the job involved more travel than she had expected.",
+        "面试过程中，她意识到这份工作需要出差的次数比她预想的多。"
+      ]
+    ],
+    "hard": false,
+    "ipa": "n. /ˈkɔrs/",
+    "pos": [
+      "n."
+    ],
+    "word": "course"
+  },
+  "credit": {
+    "accent": "美",
+    "detail": "credit 可指信用额度、学分或因贡献而获得的认可。credit A with B 指把功劳或某项成果归于 A，give someone credit for doing 表示承认某人做出的贡献。",
+    "examples": [
+      [
+        "Several newspapers credited the local residents with saving the theater, since they had raised most of the money for repairs.",
+        "几家报纸把剧院得以保全归功于当地居民，因为维修资金大部分是他们筹到的。"
+      ],
+      [
+        "The department awards course credit only if students submit a written report on their placement.",
+        "学生交了实习书面报告，院系才会给这门课记学分。"
+      ]
+    ],
+    "hard": true,
+    "ipa": "n., v. /ˈkrɛdət/",
+    "pos": [
+      "n.",
+      "v."
+    ],
+    "word": "credit"
+  },
+  "criterion": {
+    "accent": "美",
+    "detail": "criterion 是作判断时所依据的一项标准，复数是 criteria。meet a criterion 表示符合某项标准，the criteria for selection 指用于筛选的一组条件。",
+    "examples": [
+      [
+        "Price was only one criterion for choosing a supplier, because the equipment also had to be repairable by local technicians.",
+        "价格只是选择供应商的一项标准，因为这些设备还得能由当地技术人员维修。"
+      ],
+      [
+        "The eligibility criteria were published before applications opened so that families could check whether they qualified.",
+        "申请开始前就公布了资格条件，各家可以先确认自己是否符合要求。"
+      ]
+    ],
+    "hard": true,
+    "ipa": "n. /kraɪˈtɪriən/",
+    "pos": [
+      "n."
+    ],
+    "word": "criterion"
+  },
+  "cultivate": {
+    "accent": "美",
+    "detail": "cultivate land 指耕作土地，cultivate crops 指栽培作物。cultivate an interest、cultivate a habit 则指有意识地培养，让原本不稳定的倾向逐渐形成。",
+    "examples": [
+      [
+        "The project cultivated children's interest in history by asking them to interview someone in their own family about an old photograph.",
+        "项目请孩子就一张旧照片采访家里的一位亲人，以此培养他们对历史的兴趣。"
+      ]
+    ],
+    "hard": true,
+    "ipa": "v. /ˈkəltəˌveɪt/",
+    "pos": [
+      "v."
+    ],
+    "word": "cultivate"
+  },
+  "culture": {
+    "accent": "美",
+    "detail": "culture 可指民族或地区的文化传统，也可指机构内部共有的行为方式。workplace culture 与 local culture 所指的群体范围不同。",
+    "examples": [
+      [
+        "The exhibition explores how the arrival of the railway influenced the food and culture of nearby towns.",
+        "展览探讨了铁路通车如何影响邻近城镇的饮食和文化。"
+      ]
+    ],
+    "hard": false,
+    "ipa": "n. /ˈkəltʃɝ/",
+    "pos": [
+      "n."
+    ],
+    "word": "culture"
+  },
+  "curb": {
+    "accent": "美",
+    "detail": "动词 curb 表示遏制有扩张趋势的行为或问题，如 curb spending、curb the spread of rumors。美式英语中，名词 curb 也指道路和人行道交界处的路缘。",
+    "examples": [
+      [
+        "The city tried to curb water use during the driest months by asking businesses to postpone nonessential cleaning.",
+        "在最干旱的几个月里，市里要求商家推迟非必要的清洁工作，以抑制用水量。"
+      ]
+    ],
+    "hard": true,
+    "ipa": "n., v. /kɝb/",
+    "pos": [
+      "n.",
+      "v."
+    ],
+    "word": "curb"
+  },
+  "customer": {
+    "accent": "美",
+    "detail": "customer 指购买商品或服务的人。customer service 指客户服务，a regular customer 是常客，顾问等专业服务的委托人则常称 client。",
+    "examples": [
+      [
+        "A regular customer suggested selling smaller bags of coffee for people who lived alone.",
+        "一位常客建议卖小包装的咖啡，方便独居者购买。"
+      ]
+    ],
+    "hard": false,
+    "ipa": "n. /ˈkəstəmɝ/",
+    "pos": [
+      "n."
+    ],
+    "word": "customer"
+  },
+  "daily": {
+    "accent": "美",
+    "detail": "daily 作形容词指每天的或日常的，如 daily routine。作副词时可说 trains run daily，表示服务每天都有，名词 a daily 可指日报。",
+    "examples": [
+      [
+        "The station now publishes daily updates so that passengers can see which trains are running.",
+        "车站现在每天发布运行信息，乘客可以查到哪些列车正常行驶。"
+      ]
+    ],
+    "hard": false,
+    "ipa": "adj., adv., n. /ˈdeɪli/",
+    "pos": [
+      "adj.",
+      "adv.",
+      "n."
+    ],
+    "word": "daily"
+  },
+  "deal": {
+    "accent": "美",
+    "detail": "deal with 指处理事务或在文章中涉及某主题，过去式和过去分词是 dealt。名词 a deal 可指交易，a great deal of 后接不可数名词，表示大量。",
+    "examples": [
+      [
+        "The afternoon session dealt with problems that can arise when several teams share the same equipment.",
+        "下午的讨论谈到了多个团队共用同一套设备时可能出现的问题。"
+      ]
+    ],
+    "hard": false,
+    "ipa": "n., v. /ˈdil/",
+    "pos": [
+      "n.",
+      "v."
+    ],
+    "word": "deal"
+  },
+  "decade": {
+    "accent": "美",
+    "detail": "decade 是十年这一时间单位，over the past decade 常与现在完成时搭配，用于回顾从过去持续到近期的变化。",
+    "examples": [
+      [
+        "Over the past decade, several villages have reopened shops that had once been closed for lack of customers.",
+        "过去十年里，有几个村庄重新开办了曾因顾客不足而关闭的商店。"
+      ]
+    ],
+    "hard": false,
+    "ipa": "n. /ˈdɛkeɪd/",
+    "pos": [
+      "n."
+    ],
+    "word": "decade"
+  },
+  "deem": {
+    "accent": "美",
+    "detail": "deem 表示正式地认定，常用 deem something necessary、deem someone eligible 或相应的被动式。它经常出现在决策、规则和审查的叙述中，后接对某件事作出的定性。",
+    "examples": [
+      [
+        "After two inspections, the building was deemed suitable for public use, provided that the upper floor remained closed.",
+        "经过两次检查，这栋楼被认定可以向公众开放，条件是楼上仍须关闭。"
+      ]
+    ],
+    "hard": true,
+    "ipa": "v. /dim/",
+    "pos": [
+      "v."
+    ],
+    "word": "deem"
+  },
+  "degree": {
+    "accent": "美",
+    "detail": "degree 可指学位、程度或度数。a degree in history 是历史学学位，to some degree 是在某种程度上，the degree to which 引出程度从句。",
+    "examples": [
+      [
+        "The success of the project depended on the degree to which local residents were involved in its design.",
+        "项目能否成功，取决于当地居民在多大程度上参与了设计。"
+      ]
+    ],
+    "hard": false,
+    "ipa": "n. /dɪˈɡri/",
+    "pos": [
+      "n."
+    ],
+    "word": "degree"
+  },
+  "demand": {
+    "accent": "美",
+    "detail": "demand for 指对商品、服务或某类人才的需求，in demand 表示抢手。作动词时通常表示强烈要求，demand that 后可接从句。",
+    "examples": [
+      [
+        "Demand for evening appointments rose when more people returned to working full-time.",
+        "更多人恢复全职工作后，对晚间预约时段的需求上升了。"
+      ]
+    ],
+    "hard": false,
+    "ipa": "n., v. /dɪˈmænd/",
+    "pos": [
+      "n.",
+      "v."
+    ],
+    "word": "demand"
+  },
+  "demonstrate": {
+    "accent": "美",
+    "detail": "demonstrate 可用实际操作示范某件事，也可用可观察的结果表明一种说法成立。demonstrate how 后常写操作过程，demonstrate that 后常写由材料支撑的主张。",
+    "examples": [
+      [
+        "The engineer demonstrated how the equipment could be folded for storage, then invited volunteers to try it themselves.",
+        "工程师示范了怎样把设备折叠起来收纳，随后请志愿者亲手试一试。"
+      ],
+      [
+        "The experiment demonstrated that the coating could withstand ordinary cleaning over several months.",
+        "实验证明，这层涂膜能够经受数月的日常清洁。"
+      ]
+    ],
+    "hard": true,
+    "ipa": "v. /ˈdɛmənˌstreɪt/",
+    "pos": [
+      "v."
+    ],
+    "word": "demonstrate"
+  },
+  "depend": {
+    "accent": "美",
+    "detail": "depend on 接人时可表示依靠，接条件时可表示结果取决于它。It depends on whether… 把决定结果的条件写成从句。",
+    "examples": [
+      [
+        "Whether the trip goes ahead will depend on how much snow falls overnight.",
+        "旅行能否照常进行，要看夜里下了多少雪。"
+      ]
+    ],
+    "hard": false,
+    "ipa": "v. /dɪˈpɛnd/",
+    "pos": [
+      "v."
+    ],
+    "word": "depend"
+  },
+  "deprive": {
+    "accent": "美",
+    "detail": "deprive A of B 表示某事使 A 失去 B，B 可以是实际资源，也可以是机会、权利或睡眠。deprivation 指所需事物的缺失，如 sleep deprivation。",
+    "examples": [
+      [
+        "Moving the final bus to an earlier time deprived evening students of a reliable way to get home.",
+        "把末班公交提前，令上夜课的学生失去了一种可靠的回家方式。"
+      ]
+    ],
+    "hard": true,
+    "ipa": "v. /dɪˈpraɪv/",
+    "pos": [
+      "v."
+    ],
+    "word": "deprive"
+  },
+  "derive": {
+    "accent": "美",
+    "detail": "derive A from B 可以表示从 B 获得 A，be derived from 则说明起源、原料或形成依据。物质、用词和结论都可以作后一个结构的主语。",
+    "examples": [
+      [
+        "Some of the village's street names are derived from trades that disappeared long ago.",
+        "村里有些街名来源于早已消失的行业。"
+      ]
+    ],
+    "hard": false,
+    "ipa": "v. /dɝˈaɪv/",
+    "pos": [
+      "v."
+    ],
+    "word": "derive"
+  },
+  "describe": {
+    "accent": "美",
+    "detail": "describe A as B 是用 B 来描述 A。describe how 后接方式或过程，description of 是对应的名词结构。",
+    "examples": [
+      [
+        "Several residents described the new square as a place where they could meet without having to buy anything.",
+        "几位居民说，新广场是一个不用消费就能见面聊天的地方。"
+      ]
+    ],
+    "hard": false,
+    "ipa": "v. /dɪsˈkraɪb/",
+    "pos": [
+      "v."
+    ],
+    "word": "describe"
+  },
+  "design": {
+    "accent": "美",
+    "detail": "design 指有目的地设计某种物品、环境或研究。be designed to do 表示设计的目的，the design of a study 则指研究怎样安排。",
+    "examples": [
+      [
+        "The signs were designed to be read from a distance by passengers approaching the platform.",
+        "这些标牌在设计时考虑到，走向站台的乘客应能从远处读到上面的字。"
+      ]
+    ],
+    "hard": false,
+    "ipa": "n., v. /dɪˈzaɪn/",
+    "pos": [
+      "n.",
+      "v."
+    ],
+    "word": "design"
+  },
+  "despite": {
+    "accent": "美",
+    "detail": "despite 表示“尽管”，后接名词、代词或动名词。想接一个完整的事实从句，可以用 despite the fact that。",
+    "examples": [
+      [
+        "Despite having less floor space, the new shop sold more books because it was easier to reach.",
+        "尽管店面面积更小，新店却因为更容易到达而卖出了更多书。"
+      ]
+    ],
+    "hard": false,
+    "ipa": "prep. /dɪˈspaɪt/",
+    "pos": [
+      "prep."
+    ],
+    "word": "despite"
+  },
+  "deteriorate": {
+    "accent": "美",
+    "detail": "deteriorate 表示质量、状况或关系逐渐变差，通常由变差的事物作主语，如 air quality deteriorates。deterioration in 后接有恶化迹象的指标或状况。",
+    "examples": [
+      [
+        "The condition of the paintings deteriorated after the heating system broke down and damp air began to collect behind the frames.",
+        "供暖系统坏了以后，画框后面积聚了湿气，画作的状况也随之恶化。"
+      ]
+    ],
+    "hard": true,
+    "ipa": "v. /dɪˈtɪriɝˌeɪt/",
+    "pos": [
+      "v."
+    ],
+    "word": "deteriorate"
+  },
+  "determine": {
+    "accent": "美",
+    "detail": "determine the cause 表示查明原因，determine the outcome 则指决定结果。主语可以是作判断的人，也可以是影响结果的因素。",
+    "examples": [
+      [
+        "The length of the journey usually determines whether the company sends goods by road or by rail.",
+        "路程长短通常决定公司采用公路还是铁路运送货物。"
+      ]
+    ],
+    "hard": false,
+    "ipa": "v. /dəˈtɝmən/",
+    "pos": [
+      "v."
+    ],
+    "word": "determine"
+  },
+  "develop": {
+    "accent": "美",
+    "detail": "develop a skill 指逐步培养能力，develop a product 指研发产品，develop a habit 指形成习惯。国家、行业或事情本身也可以作主语，表示逐步发展。",
+    "examples": [
+      [
+        "Children who visit the library regularly often develop their own preferences about what to read.",
+        "经常去图书馆的孩子往往会逐渐形成自己的阅读偏好。"
+      ]
+    ],
+    "hard": false,
+    "ipa": "v. /dɪˈvɛləp/",
+    "pos": [
+      "v."
+    ],
+    "word": "develop"
+  },
+  "devise": {
+    "accent": "美",
+    "detail": "devise 指想出有特定用途的方法、办法或方案，常接 devise a strategy、devise a test。devise 的词尾读 /z/，拼写相近的名词 device 指装置或手段，词尾读 /s/。",
+    "examples": [
+      [
+        "The museum devised a way to display fragile fabrics without exposing them to strong light for several hours a day.",
+        "博物馆想出一种展示脆弱织物的办法，让展品不必每天在强光下照好几个小时。"
+      ]
+    ],
+    "hard": true,
+    "ipa": "v. /dɪˈvaɪs/",
+    "pos": [
+      "v."
+    ],
+    "word": "devise"
+  },
+  "diet": {
+    "accent": "美",
+    "detail": "diet 指一个人的日常饮食，也可指为健康等目的实行的特别饮食方案。a balanced diet 是均衡饮食，go on a diet 常指按特定计划控制饮食。",
+    "examples": [
+      [
+        "The booklet shows how families can add more vegetables to their diet without spending much more on food.",
+        "这本小册子介绍了怎样在伙食开支增加不多的情况下，让家人的饮食里多一些蔬菜。"
+      ]
+    ],
+    "hard": false,
+    "ipa": "n. /ˈdaɪət/",
+    "pos": [
+      "n."
+    ],
+    "word": "diet"
+  },
+  "difference": {
+    "accent": "美",
+    "detail": "a difference between 用于指出两者的不同，a difference in 用于指出产生差异的方面。make a difference to 表示对某人或某事产生实际影响。",
+    "examples": [
+      [
+        "Moving the stop closer to the hospital made a real difference to passengers who found it difficult to walk.",
+        "把车站移到医院附近，给步行困难的乘客带来了实实在在的便利。"
+      ]
+    ],
+    "hard": false,
+    "ipa": "n. /ˈdɪfɝəns/",
+    "pos": [
+      "n."
+    ],
+    "word": "difference"
+  },
+  "dilemma": {
+    "accent": "美",
+    "detail": "dilemma 指几种选择各有代价，因而难以决定的处境。face a dilemma 写面临两难，be in a dilemma about 后接难以作出决定的事项。",
+    "examples": [
+      [
+        "The town faced a dilemma when the old bridge needed urgent repairs and closing it would cut off the shortest route to the hospital.",
+        "旧桥急需维修，可一旦封桥，前往医院的最短路线就会中断，这让镇里陷入两难。"
+      ]
+    ],
+    "hard": true,
+    "ipa": "n. /dɪˈlɛmə/",
+    "pos": [
+      "n."
+    ],
+    "word": "dilemma"
+  },
+  "disclose": {
+    "accent": "美",
+    "detail": "disclose 强调把先前未公开的信息披露出来。disclose A to B 可交代向谁公开，disclosure of interests 是披露可能影响判断的利益关系。",
+    "examples": [
+      [
+        "Before recommending a contractor, the committee asked each member to disclose any financial interest in the companies under consideration.",
+        "在推荐承包商之前，委员会要求每名成员披露自己与备选公司之间的任何经济利益关系。"
+      ]
+    ],
+    "hard": true,
+    "ipa": "v. /dɪˈskloʊz/",
+    "pos": [
+      "v."
+    ],
+    "word": "disclose"
+  },
+  "discriminate": {
+    "accent": "美",
+    "detail": "discriminate against 指基于身份等因素不公平地对待某些人。discriminate between 意为辨别两种相近的东西，宾语换成 between 所连接的对象后，词义随之改变。",
+    "examples": [
+      [
+        "The old device could not discriminate between sounds of similar frequency, which made it hard to isolate the fault.",
+        "旧设备不能分辨频率相近的声音，因此很难找出具体的故障。"
+      ],
+      [
+        "The employer was accused of discriminating against applicants who had taken time out to care for relatives.",
+        "该用人单位被指对曾暂停工作以照顾家人的应聘者有歧视。"
+      ]
+    ],
+    "hard": true,
+    "ipa": "v. /dɪsˈkrɪməˌneɪt/",
+    "pos": [
+      "v."
+    ],
+    "word": "discriminate"
+  },
+  "disease": {
+    "accent": "美",
+    "detail": "disease 表示疾病，可用于泛指疾病，也可用可数形式指某种病。heart disease 是心脏病的统称，the spread of disease 指疾病的传播。",
+    "examples": [
+      [
+        "Doctors in the region began keeping better records so they could follow changes in the spread of the disease.",
+        "当地医生开始更仔细地保存记录，以便跟踪这种疾病传播情况的变化。"
+      ]
+    ],
+    "hard": false,
+    "ipa": "n. /dɪˈziz/",
+    "pos": [
+      "n."
+    ],
+    "word": "disease"
+  },
+  "dismiss": {
+    "accent": "美",
+    "detail": "dismiss 可指让人离开或解雇。dismiss an idea as impractical 表示判定一个想法不切实际而搁置，dismiss a concern 意味着未认真考虑某种担忧就将其排除。",
+    "examples": [
+      [
+        "The engineers initially dismissed the sound as ordinary vibration, until they noticed that it returned whenever the lift stopped at the same floor.",
+        "工程师起初把那种声音当成普通的振动，后来才发现电梯每次停在同一层时都会响。"
+      ]
+    ],
+    "hard": true,
+    "ipa": "v. /dɪsˈmɪs/",
+    "pos": [
+      "v."
+    ],
+    "word": "dismiss"
+  },
+  "distinguish": {
+    "accent": "美",
+    "detail": "distinguish between A and B 关注把两类对象区分开，distinguish A from B 指从 B 中辨认 A。distinguish yourself 则指凭表现脱颖而出，distinguishing features 是起辨别作用的特征。",
+    "examples": [
+      [
+        "The new test can distinguish between marks left by tools and patterns that were formed naturally in the stone.",
+        "新测试能够区分工具留下的痕迹和石头上天然形成的纹路。"
+      ]
+    ],
+    "hard": true,
+    "ipa": "v. /dɪˈstɪŋɡwɪʃ/",
+    "pos": [
+      "v."
+    ],
+    "word": "distinguish"
+  },
+  "document": {
+    "accent": "美",
+    "detail": "名词是书面文件或记录，动词强调用文字、图像或数据把事实记录下来，使其可供核对。well-documented 形容有充分记录支持的事实或问题。",
+    "examples": [
+      [
+        "The volunteers documented changes to the coastline by taking photographs from the same five positions every winter.",
+        "志愿者每年冬天都从同样的五个位置拍照，用来记录海岸线的变化。"
+      ]
+    ],
+    "hard": true,
+    "ipa": "n. /ˈdɑkjəmənt/ v. /ˈdɑkjəmɛnt/",
+    "pos": [
+      "n.",
+      "v."
+    ],
+    "word": "document"
+  },
+  "drive": {
+    "accent": "美",
+    "detail": "drive 作动词除开车外，也可表示驱动、推动或迫使发生变化。名词 a drive 可指一段车程、动力或为达到某目标而展开的运动。",
+    "examples": [
+      [
+        "A rise in fuel costs drove several delivery firms to switch to smaller vehicles.",
+        "燃油成本上涨促使几家快递企业改用较小的车辆。"
+      ]
+    ],
+    "hard": false,
+    "ipa": "n., v. /draɪv/",
+    "pos": [
+      "n.",
+      "v."
+    ],
+    "word": "drive"
+  },
+  "due": {
+    "accent": "美",
+    "detail": "due to 后接原因，be due to do 表示按计划即将发生。be due on Monday 可以指款项、作业或报告周一到期。",
+    "examples": [
+      [
+        "Her first payment was due in June, but the date changed due to an error on the bill.",
+        "她的第一笔款项原定六月到期，但账单上有一处错误，还款日期因此更改。"
+      ]
+    ],
+    "hard": false,
+    "ipa": "adj. /du/",
+    "pos": [
+      "adj."
+    ],
+    "word": "due"
+  },
+  "economic": {
+    "accent": "美",
+    "detail": "economic 指与经济、产业或宏观活动有关，常见于 economic growth、economic policy。economical 通常形容使用较少资金或资源，更接近“节省的”。",
+    "examples": [
+      [
+        "The town's economic growth slowed after the factory moved its main production line elsewhere.",
+        "工厂把主要生产线迁往别处后，这个镇的经济增速放缓了。"
+      ]
+    ],
+    "hard": false,
+    "ipa": "adj. /ˌɛkəˈnɑmɪk/",
+    "pos": [
+      "adj."
+    ],
+    "word": "economic"
+  },
+  "education": {
+    "accent": "美",
+    "detail": "education 泛指教育或受教育的过程，higher education 指高等教育。an education 可指一个人所受的教育，如 a good education。",
+    "examples": [
+      [
+        "The scholarship made higher education possible for students from towns with few local training opportunities.",
+        "这项奖学金让来自培训机会较少的小镇的学生也能接受高等教育。"
+      ]
+    ],
+    "hard": false,
+    "ipa": "n. /ˌɛdʒəˈkeɪʃən/",
+    "pos": [
+      "n."
+    ],
+    "word": "education"
+  },
+  "effect": {
+    "accent": "美",
+    "detail": "effect 常指影响或效果，have an effect on 和 the effect of A on B 都能写清影响对象。take effect 指规则或措施正式生效，in effect 也可指实际上的状况。",
+    "examples": [
+      [
+        "The discount had little effect on weekday visits because most families were at work or school.",
+        "折扣对工作日的到访人数影响不大，因为大多数家庭的成员都在上班或上学。"
+      ],
+      [
+        "The rule will take effect next month, after the school has informed all course providers.",
+        "学校会先通知所有课程提供方，新规定从下个月起生效。"
+      ]
+    ],
+    "hard": false,
+    "ipa": "n. /ɪˈfɛkt/",
+    "pos": [
+      "n."
+    ],
+    "word": "effect"
+  },
+  "effective": {
+    "accent": "美",
+    "detail": "effective 指措施达到了预期效果，常与 method、treatment 或 policy 搭配。efficiency 关注时间、资源等投入，effective 则关注事情是否办成。",
+    "examples": [
+      [
+        "Text messages were more effective than posters at reminding patients about appointments.",
+        "在提醒病人按时赴约这件事上，短信比海报更有效。"
+      ]
+    ],
+    "hard": false,
+    "ipa": "adj. /ɪˈfɛktɪv/",
+    "pos": [
+      "adj."
+    ],
+    "word": "effective"
+  },
+  "effort": {
+    "accent": "美",
+    "detail": "effort 可指所投入的精力，也可指一次有目的的尝试。make an effort to do 表示试着克服困难做某事，in an effort to do 表示某一动作的目的。",
+    "examples": [
+      [
+        "The college moved several courses online in an effort to reach students who lived far from campus.",
+        "为了让住得离校园较远的学生也能上课，学院把几门课移到了网上。"
+      ]
+    ],
+    "hard": false,
+    "ipa": "n. /ˈɛfɝt/",
+    "pos": [
+      "n."
+    ],
+    "word": "effort"
+  },
+  "emotion": {
+    "accent": "美",
+    "detail": "emotion 指情绪或感情，既可泛指情绪活动，也可指一种情绪。express emotions 意为表达情绪，a range of emotions 指多种感受。",
+    "examples": [
+      [
+        "The stories helped children find words for emotions they had previously found difficult to explain.",
+        "这些故事让孩子们能够用语言表达一些过去很难说清的感受。"
+      ]
+    ],
+    "hard": false,
+    "ipa": "n. /ɪˈmoʊʃən/",
+    "pos": [
+      "n."
+    ],
+    "word": "emotion"
+  },
+  "emotional": {
+    "accent": "美",
+    "detail": "emotional 可指情绪方面的，也可形容人或场合情绪强烈。emotional support 指情感支持，an emotional response 指带有明显感情色彩的反应。",
+    "examples": [
+      [
+        "Regular visits provided emotional support to residents who rarely had a chance to see their families.",
+        "定期探访给很少有机会见到家人的居民带来了情感上的支持。"
+      ]
+    ],
+    "hard": false,
+    "ipa": "adj. /ɪˈmoʊʃənəl/",
+    "pos": [
+      "adj."
+    ],
+    "word": "emotional"
+  },
+  "employee": {
+    "accent": "美",
+    "detail": "employee 指受雇者，employer 指雇主。employee training 是给员工的培训，a full-time employee 指全职员工。",
+    "examples": [
+      [
+        "New employees spend their first week working with someone who can answer questions about the equipment.",
+        "新员工第一周会与一位熟悉设备的人一起工作，遇到问题可以随时请教。"
+      ]
+    ],
+    "hard": false,
+    "ipa": "n. /ɛmˈplɔɪi/",
+    "pos": [
+      "n."
+    ],
+    "word": "employee"
+  },
+  "employer": {
+    "accent": "美",
+    "detail": "employer 可以是雇人的个人或组织，a major employer 指为当地提供大量就业岗位的机构或企业。employment 指雇用关系或就业状况。",
+    "examples": [
+      [
+        "The hospital is the town's largest employer and offers training for a wide range of jobs.",
+        "这家医院是镇上最大的用人单位，并为多种岗位提供培训。"
+      ]
+    ],
+    "hard": false,
+    "ipa": "n. /ɛmˈplɔɪɝ/",
+    "pos": [
+      "n."
+    ],
+    "word": "employer"
+  },
+  "enable": {
+    "accent": "美",
+    "detail": "enable someone to do something 表示让某人具备做成某事的手段或条件。常见主语是技术、政策、资金或某种安排。",
+    "examples": [
+      [
+        "A more sensitive camera enabled astronomers to photograph objects that had been too faint for older equipment.",
+        "以往设备拍不到太暗的天体，灵敏度更高的相机让天文学家能够给这些天体拍照。"
+      ]
+    ],
+    "hard": false,
+    "ipa": "v. /ɪˈneɪbəl/",
+    "pos": [
+      "v."
+    ],
+    "word": "enable"
+  },
+  "encourage": {
+    "accent": "美",
+    "detail": "encourage someone to do something 表示鼓励某人行动。主语是条件、政策或奖励时，encourage 也可表示促进某种行为。",
+    "examples": [
+      [
+        "The repair service encourages residents to keep their bikes for longer instead of replacing them.",
+        "这项修理服务鼓励居民延长自行车的使用时间，减少换车。"
+      ]
+    ],
+    "hard": false,
+    "ipa": "v. /ɪnˈkɝɪdʒ/",
+    "pos": [
+      "v."
+    ],
+    "word": "encourage"
+  },
+  "energy": {
+    "accent": "美",
+    "detail": "energy 可指能量、能源或人可投入的精力。save energy 可指节能，put time and energy into something 指为某事投入时间和精力。",
+    "examples": [
+      [
+        "Better insulation saves energy by keeping indoor temperatures steadier throughout the night.",
+        "改善隔热能让室温整晚保持得更稳定，从而节约能源。"
+      ]
+    ],
+    "hard": false,
+    "ipa": "n. /ˈɛnɝdʒi/",
+    "pos": [
+      "n."
+    ],
+    "word": "energy"
+  },
+  "engage": {
+    "accent": "美",
+    "detail": "engage in 表示参与某项活动，engage with 可指认真接触某个问题或和人开展交流。动词直接接 attention、interest 等词时，表示吸引并保持注意。",
+    "examples": [
+      [
+        "The guide used photographs to help visitors engage with the history of an industry they knew little about.",
+        "导览员借助照片，让访客有机会深入了解一个原本不熟悉的行业的历史。"
+      ]
+    ],
+    "hard": false,
+    "ipa": "v. /ɛnˈɡeɪdʒ/",
+    "pos": [
+      "v."
+    ],
+    "word": "engage"
+  },
+  "enjoy": {
+    "accent": "美",
+    "detail": "enjoy 后接名词或动名词，表示喜欢或从中得到乐趣。enjoy good health 或 enjoy a right 中，词义更接近“享有”。",
+    "examples": [
+      [
+        "Many visitors enjoy walking along the river in winter because the path is quieter then.",
+        "许多游客喜欢冬天沿河散步，因为那时步道上比较安静。"
+      ]
+    ],
+    "hard": false,
+    "ipa": "v. /ɪnˈdʒɔɪ/",
+    "pos": [
+      "v."
+    ],
+    "word": "enjoy"
+  },
+  "ensure": {
+    "accent": "美",
+    "detail": "ensure that 表示采取措施保证某件事做到或成立，也可直接接 safety、quality 等名词。assure someone that 则着重于向人保证。",
+    "examples": [
+      [
+        "Each participant received a reminder to ensure that everyone arrived at the correct entrance.",
+        "每位参与者都收到了提醒，以保证大家到达正确的入口。"
+      ]
+    ],
+    "hard": false,
+    "ipa": "v. /ɪnˈʃʊr/",
+    "pos": [
+      "v."
+    ],
+    "word": "ensure"
+  },
+  "environment": {
+    "accent": "美",
+    "detail": "the environment 常指自然环境，an environment 也可指人的处境或活动空间，如 a learning environment。environmental 是相应的形容词。",
+    "examples": [
+      [
+        "The smaller class provided a learning environment in which shy students felt comfortable asking questions.",
+        "小班营造了比较自在的学习环境，腼腆的学生也愿意开口提问。"
+      ]
+    ],
+    "hard": false,
+    "ipa": "n. /ɪnˈvaɪrənmənt/",
+    "pos": [
+      "n."
+    ],
+    "word": "environment"
+  },
+  "equivalent": {
+    "accent": "美",
+    "detail": "be equivalent to 强调两者在价值、数量、效力或用途上相等。the equivalent of 后接用来换算或类比的东西，两种东西的外形或使用方式可以不同。",
+    "examples": [
+      [
+        "Processing an hour of recorded material took the equivalent of several days' work because the team had to locate and check every name that was mentioned.",
+        "整理一小时的录音相当于好几天的工作量，因为团队必须查找并核对录音里提到的每一个名字。"
+      ],
+      [
+        "For staff who only need basic safety training, the certificate from the shorter course is equivalent to the one awarded after the full course.",
+        "对只需要基本安全训练的员工来说，短期课程颁发的证书与完整课程的证书效力相同。"
+      ]
+    ],
+    "hard": true,
+    "ipa": "adj., n. /ɪˈkwɪvələnt/",
+    "pos": [
+      "adj.",
+      "n."
+    ],
+    "word": "equivalent"
+  },
+  "especially": {
+    "accent": "美",
+    "detail": "especially 表示尤其，常把注意力集中到一类人、事或条件上。specially 常用于说明某物是为某特定目的专门安排或制作的。",
+    "examples": [
+      [
+        "The later classes were especially helpful to parents who could only leave home after their children were asleep.",
+        "这些开课时间较晚的课程，对只能等孩子睡着后出门的家长尤其有帮助。"
+      ]
+    ],
+    "hard": false,
+    "ipa": "adv. /əˈspɛʃəli/",
+    "pos": [
+      "adv."
+    ],
+    "word": "especially"
+  },
+  "evaluate": {
+    "accent": "美",
+    "detail": "evaluate 通常表示在掌握材料后评价价值、可行性或效果。evaluate an argument 要检查它的依据和推理，evaluate the effectiveness of a program 则看项目是否达到设定的目标。",
+    "examples": [
+      [
+        "The researchers evaluated the program by comparing children's reading habits before it began and six months after it ended.",
+        "研究人员比较了项目开始前与结束半年后的儿童阅读习惯，以评价项目成效。"
+      ]
+    ],
+    "hard": true,
+    "ipa": "v. /iˈvæljuˌeɪt/",
+    "pos": [
+      "v."
+    ],
+    "word": "evaluate"
+  },
+  "examine": {
+    "accent": "美",
+    "detail": "examine evidence 或 examine a proposal 表示认真检查证据或研究方案，也可指医生检查病人。examination 兼有“检查”和“考试”两种意思。",
+    "examples": [
+      [
+        "Before making a recommendation, the committee examined how similar programs had worked in smaller towns.",
+        "在提出建议之前，委员会研究了类似项目在较小城镇的实施情况。"
+      ]
+    ],
+    "hard": false,
+    "ipa": "v. /ɪɡˈzæmɪn/",
+    "pos": [
+      "v."
+    ],
+    "word": "examine"
+  },
+  "excessive": {
+    "accent": "美",
+    "detail": "excessive 指程度或数量超过合适范围。excessive noise 是过大的噪声，excessive reliance on 表示过分依赖。in excess of 是另一个结构，常用于金额或数量超过某个具体值。",
+    "examples": [
+      [
+        "Excessive reliance on online surveys can make it difficult to hear from residents with unreliable internet access.",
+        "过分依赖网上问卷，会让那些上网条件不稳定的居民难以表达意见。"
+      ]
+    ],
+    "hard": true,
+    "ipa": "adj. /ɪkˈsɛsɪv/",
+    "pos": [
+      "adj."
+    ],
+    "word": "excessive"
+  },
+  "exercise": {
+    "accent": "美",
+    "detail": "exercise 可泛指锻炼，也可指一道练习或一项训练。exercise a right 表示行使权利，exercise care 则指行事谨慎。",
+    "examples": [
+      [
+        "Residents exercised their right to ask for more information about the plan before it was approved.",
+        "规划获批前，居民行使了要求获得更多信息的权利。"
+      ]
+    ],
+    "hard": false,
+    "ipa": "n., v. /ˈɛksɝˌsaɪz/",
+    "pos": [
+      "n.",
+      "v."
+    ],
+    "word": "exercise"
+  },
+  "experience": {
+    "accent": "美",
+    "detail": "指积累的经验时通常不可数，如 experience in teaching。指一件亲身经历的事时可以数，作动词也可表示经历或感受到某事。",
+    "examples": [
+      [
+        "The position is open to graduates who have some experience in organizing events for large groups.",
+        "有组织大型集体活动经验的毕业生可以申请这个职位。"
+      ],
+      [
+        "Living with a host family was a valuable experience because she used English outside class every day.",
+        "住在寄宿家庭是一段宝贵的经历，因为她每天都能在课堂之外使用英语。"
+      ]
+    ],
+    "hard": false,
+    "ipa": "n., v. /ɪkˈspɪriəns/",
+    "pos": [
+      "n.",
+      "v."
+    ],
+    "word": "experience"
+  },
+  "explain": {
+    "accent": "美",
+    "detail": "explain why 和 explain how 分别说明原因和过程。向某人解释某事一般说 explain something to someone，解释本身用 explanation。",
+    "examples": [
+      [
+        "The survey helps explain why more commuters kept taking the bus even after fuel prices fell.",
+        "这项调查有助于解释，为什么油价回落以后，仍有更多通勤者继续乘坐公交。"
+      ]
+    ],
+    "hard": false,
+    "ipa": "v. /ɪksˈpleɪn/",
+    "pos": [
+      "v."
+    ],
+    "word": "explain"
+  },
+  "exploit": {
+    "accent": "美",
+    "detail": "动词可以指充分利用资源、机会或某种性质，也可指用不公平的方式利用他人。名词 exploits 指引人注意的事迹，重音在首音节。翻译动词时，宾语和上下文决定语气。",
+    "examples": [
+      [
+        "The architects exploited the building's thick walls to keep the exhibition rooms cool in summer.",
+        "建筑师利用厚实的墙体，让展厅在夏季也能保持凉爽。"
+      ],
+      [
+        "The report found that some employers exploited temporary workers by requiring them to stay late without additional pay.",
+        "报告发现，一些用人单位要求临时工加班却不给额外报酬，借此压榨他们。"
+      ]
+    ],
+    "hard": true,
+    "ipa": "n. /ˈɛksplɔɪt/ v. /ɪkˈsplɔɪt/",
+    "pos": [
+      "n.",
+      "v."
+    ],
+    "word": "exploit"
+  },
+  "exposure": {
+    "accent": "美",
+    "detail": "exposure to 可以指身体接触阳光、噪声等，也可以表示获得接触某种语言、文化或经验的机会。media exposure 则指得到媒体报道，使更多公众注意到。",
+    "examples": [
+      [
+        "Children who had regular exposure to both languages could often recognize familiar stories even when they were told in different words.",
+        "经常接触两种语言的孩子，即使听到换了一种说法的故事，也常能认出来。"
+      ]
+    ],
+    "hard": true,
+    "ipa": "n. /ɪkˈspoʊʒɝ/",
+    "pos": [
+      "n."
+    ],
+    "word": "exposure"
+  },
+  "face": {
+    "accent": "美",
+    "detail": "face a problem 表示面对一个问题，be faced with 指遇到某种情况、难题或选择。in the face of 表示在面临困难、压力等时。",
+    "examples": [
+      [
+        "Faced with a shortage of classrooms, the college moved some lectures to the evening.",
+        "面临教室不足的问题，学院把部分讲座调到了晚上。"
+      ]
+    ],
+    "hard": false,
+    "ipa": "n., v. /ˈfeɪs/",
+    "pos": [
+      "n.",
+      "v."
+    ],
+    "word": "face"
+  },
+  "facilitate": {
+    "accent": "美",
+    "detail": "facilitate 表示让某项过程更容易进行，后面通常直接接 access、communication、learning 或某个名词性活动。主语往往是消除障碍的设施、规则或安排。",
+    "examples": [
+      [
+        "Large windows between the workshops facilitated communication because teams could see when their colleagues were free to talk.",
+        "工作间之间的大窗户让沟通方便了些，各组能看见同事什么时候有空交谈。"
+      ]
+    ],
+    "hard": true,
+    "ipa": "v. /fəˈsɪləˌteɪt/",
+    "pos": [
+      "v."
+    ],
+    "word": "facilitate"
+  },
+  "facility": {
+    "accent": "美",
+    "detail": "facility 作可数名词时可指供某种活动使用的场所，facilities 也可指场地、设备等配套条件。have a facility for 后接语言或写作等能力，指学起来格外顺手的天分。",
+    "examples": [
+      [
+        "The old station was converted into a training facility with workshops large enough to accommodate railway equipment.",
+        "旧车站被改成了培训场所，里面的车间足够大，可以放下铁路设备。"
+      ],
+      [
+        "She had a facility for languages and soon learned to conduct interviews without an interpreter.",
+        "她有语言天分，很快就学会了在没有口译员的情况下做采访。"
+      ]
+    ],
+    "hard": true,
+    "ipa": "n. /fəˈsɪlɪti/",
+    "pos": [
+      "n."
+    ],
+    "word": "facility"
+  },
+  "fact": {
+    "accent": "美",
+    "detail": "fact 指已经成立或可查证的事实，the fact that 后可用从句说明其内容。in fact 常补充、修正前面的说法，语气接近“实际上”。",
+    "examples": [
+      [
+        "The fact that bookings increased in winter surprised the museum staff, who had expected a quiet season.",
+        "冬季预订量上升这一事实让博物馆工作人员颇感意外，因为他们原以为淡季会很冷清。"
+      ]
+    ],
+    "hard": false,
+    "ipa": "n. /ˈfækt/",
+    "pos": [
+      "n."
+    ],
+    "word": "fact"
+  },
+  "factor": {
+    "accent": "美",
+    "detail": "factor 指参与形成某种情况的因素，常见搭配有 a key factor in 和 a contributing factor。某个结果可以同时由多个因素促成。",
+    "examples": [
+      [
+        "Humidity is an important factor in how quickly laundry dries on a cold day.",
+        "在寒冷天气里，湿度是决定衣物能多快晾干的一个重要因素。"
+      ]
+    ],
+    "hard": false,
+    "ipa": "n. /ˈfæktɝ/",
+    "pos": [
+      "n."
+    ],
+    "word": "factor"
+  },
+  "fall": {
+    "accent": "美",
+    "detail": "fall 作动词时可指下降或落入某种状态，如 fall sharply、fall asleep。a fall in 后接下降的指标，fall by 后接下降的幅度。",
+    "examples": [
+      [
+        "Electricity use fell by twelve percent after the office replaced its old lights.",
+        "办公室更换旧照明设备后，用电量下降了百分之十二。"
+      ]
+    ],
+    "hard": false,
+    "ipa": "n., v. /fɑl/",
+    "pos": [
+      "n.",
+      "v."
+    ],
+    "word": "fall"
+  },
+  "fear": {
+    "accent": "美",
+    "detail": "a fear of 后常接所惧怕的对象，for fear of 表示“因为怕……”。作动词时，fear that 可表达对某个结果的担忧。",
+    "examples": [
+      [
+        "Some employees stayed silent for fear of losing a chance to work on future projects.",
+        "有些员工怕失去参与后续项目的机会，因此没有出声。"
+      ]
+    ],
+    "hard": false,
+    "ipa": "n., v. /ˈfɪr/",
+    "pos": [
+      "n.",
+      "v."
+    ],
+    "word": "fear"
+  },
+  "feasible": {
+    "accent": "美",
+    "detail": "feasible 指在已有资源、条件或限制下能够做成。technically feasible 着重于技术上是否做得到，a feasibility study 是对实施条件的评估。",
+    "examples": [
+      [
+        "The engineers considered the plan technically feasible, although replacing all the equipment at once would have exceeded the available budget.",
+        "工程师认为这个方案在技术上可行，只是一次性更换全部设备会超出可用预算。"
+      ]
+    ],
+    "hard": true,
+    "ipa": "adj. /ˈfizəbəl/",
+    "pos": [
+      "adj."
+    ],
+    "word": "feasible"
+  },
+  "figure": {
+    "accent": "美",
+    "detail": "名词在报告中常指数字或统计值，也可指有影响力的人物。figure out 指通过思考弄明白原因、办法或答案。",
+    "examples": [
+      [
+        "The figures show that the cheapest ticket is now used more often for weekday journeys than for weekend trips.",
+        "数据显示，现在最便宜的票更常用于工作日出行。"
+      ],
+      [
+        "It took the technicians a morning to figure out why the machine stopped whenever the room got too warm.",
+        "技术人员花了一个上午才弄清机器为什么一到室内过热就会停下来。"
+      ]
+    ],
+    "hard": false,
+    "ipa": "n., v. /ˈfɪɡjɝ/",
+    "pos": [
+      "n.",
+      "v."
+    ],
+    "word": "figure"
+  },
+  "financial": {
+    "accent": "美",
+    "detail": "financial 表示与钱、财务管理或金融活动有关。financial support 是资金支持，financial difficulties 可能指个人、家庭或机构遇到的经济困难。",
+    "examples": [
+      [
+        "Financial support from the city allowed the theater to offer discounted tickets to students.",
+        "市里提供的资金支持，使剧院得以给学生提供折扣票。"
+      ]
+    ],
+    "hard": false,
+    "ipa": "adj. /ˌfaɪˈnænʃəl/",
+    "pos": [
+      "adj."
+    ],
+    "word": "financial"
+  },
+  "finding": {
+    "accent": "美",
+    "detail": "在研究语境里常用复数 findings，指调查、实验或分析得出的结果。这样的结果可以支持一种解释，也可能仅描述样本中观察到的情况。",
+    "examples": [
+      [
+        "One finding was that adults were more likely to finish the course when they studied with a friend.",
+        "其中一项研究结果显示，成年人和朋友一起学习时，更可能完成这门课程。"
+      ]
+    ],
+    "hard": false,
+    "ipa": "n. /ˈfaɪndɪŋ/",
+    "pos": [
+      "n."
+    ],
+    "word": "finding"
+  },
+  "fit": {
+    "accent": "美",
+    "detail": "fit 表示大小合适、装得下或与要求相符，fit into 也可指融入某个环境。be fit for 表示适合某一用途，fit 作形容词还可指身体强健。",
+    "examples": [
+      [
+        "The desk will fit into the room only if we move the shelves closer to the door.",
+        "只有把书架向门边挪一挪，那张书桌才放得下。"
+      ]
+    ],
+    "hard": false,
+    "ipa": "n., adj., v. /fɪt/",
+    "pos": [
+      "n.",
+      "adj.",
+      "v."
+    ],
+    "word": "fit"
+  },
+  "fluctuate": {
+    "accent": "美",
+    "detail": "fluctuate 描写数值在一段时间里反复升降，常接 between 标出上下范围，或接 with 交代随什么因素而波动。fluctuation in 是相应的名词结构。",
+    "examples": [
+      [
+        "Demand for swimming lessons fluctuates with the weather, so the center changes the number of classes from week to week.",
+        "游泳课的报名需求随天气起伏，因此中心每周都会调整开课数量。"
+      ]
+    ],
+    "hard": true,
+    "ipa": "v. /ˈfləktʃəˌweɪt/",
+    "pos": [
+      "v."
+    ],
+    "word": "fluctuate"
+  },
+  "focus": {
+    "accent": "美",
+    "detail": "focus on 指把注意力集中在某件事上，focus attention on 指把注意力引向某处。名词 the main focus of the course 指课程的主要关注点。",
+    "examples": [
+      [
+        "The first part of the course focuses on how to turn interview notes into a clear written account.",
+        "课程的第一部分主要讲解如何把访谈笔记整理成清楚的书面叙述。"
+      ]
+    ],
+    "hard": false,
+    "ipa": "n., v. /ˈfoʊkəs/",
+    "pos": [
+      "n.",
+      "v."
+    ],
+    "word": "focus"
+  },
+  "force": {
+    "accent": "美",
+    "detail": "force someone to do something 表示某种力量或情势迫使人行动。名词可指力、作用力，in force 则常指规定正在生效。",
+    "examples": [
+      [
+        "The breakdown forced staff to write down orders by hand until the computer system was repaired.",
+        "系统故障迫使员工手工记录订单，直到电脑系统修复。"
+      ]
+    ],
+    "hard": false,
+    "ipa": "n., v. /fɔrs/",
+    "pos": [
+      "n.",
+      "v."
+    ],
+    "word": "force"
+  },
+  "form": {
+    "accent": "美",
+    "detail": "form 作名词可指形式、外形或表格，fill in a form 是填写表格。动词常见于 form a group、form an opinion，表示形成或组成。",
+    "examples": [
+      [
+        "People who could not attend the consultation were invited to fill in a form online.",
+        "不能到场参加意见征询的人，可以在线填写一份表格。"
+      ]
+    ],
+    "hard": false,
+    "ipa": "n., v. /ˈfɔrm/",
+    "pos": [
+      "n.",
+      "v."
+    ],
+    "word": "form"
+  },
+  "gain": {
+    "accent": "美",
+    "detail": "gain experience、gain access 和 gain confidence 指获得经验、获得使用权和增强信心。名词 gain 可指收益或增长，a gain in productivity 指生产效率的提高。",
+    "examples": [
+      [
+        "Students gain practical experience by helping to prepare the weekly broadcast.",
+        "学生通过协助筹备每周的广播节目积累实践经验。"
+      ]
+    ],
+    "hard": false,
+    "ipa": "n., v. /ɡeɪn/",
+    "pos": [
+      "n.",
+      "v."
+    ],
+    "word": "gain"
+  },
+  "generally": {
+    "accent": "美",
+    "detail": "generally 可用于概括通常情况或总体倾向，也可表示从大体上看。generally speaking 常用于评价的开头，给后面留出例外的空间。",
+    "examples": [
+      [
+        "The shells are generally easy to distinguish by color, although a few varieties look remarkably alike.",
+        "这些贝壳通常可以凭颜色轻松区分，不过有几个品种看起来非常相似。"
+      ]
+    ],
+    "hard": false,
+    "ipa": "adv. /ˈdʒɛnɝəli/",
+    "pos": [
+      "adv."
+    ],
+    "word": "generally"
+  },
+  "genuine": {
+    "accent": "美",
+    "detail": "genuine 可以指事物确实来自所声称的来源，也能形容诚意和感受真实。a genuine document 指真实文件，genuine concern 表示真切的关心或担忧。",
+    "examples": [
+      [
+        "The collector checked the paper and the handwriting before concluding that the letter was genuine.",
+        "收藏者检查了纸张和笔迹，才确定这封信是真品。"
+      ],
+      [
+        "The teacher's genuine interest in the project encouraged students to say where they were still having difficulty.",
+        "老师确实关心这个项目，学生因此愿意说出自己还有哪些困难。"
+      ]
+    ],
+    "hard": true,
+    "ipa": "adj. /ˈdʒɛnjuɪn/",
+    "pos": [
+      "adj."
+    ],
+    "word": "genuine"
+  },
+  "goal": {
+    "accent": "美",
+    "detail": "goal 可指希望实现的目标，也可指球类比赛中的进球或球门。set a goal 和 achieve a goal 分别表示设定目标与达到目标。",
+    "examples": [
+      [
+        "The team set a goal of answering all support requests within one working day.",
+        "团队定下的目标是在一个工作日内回复所有求助请求。"
+      ]
+    ],
+    "hard": false,
+    "ipa": "n. /ˈɡoʊl/",
+    "pos": [
+      "n."
+    ],
+    "word": "goal"
+  },
+  "government": {
+    "accent": "美",
+    "detail": "government 指政府机构、某届政府或治理行为，the local government 常指出台某项地方政策的机构。government spending 指政府支出。",
+    "examples": [
+      [
+        "The local government asked residents how the old station could be used after passenger services ended.",
+        "客运停办之后，当地政府向居民征询旧车站可以怎样利用。"
+      ]
+    ],
+    "hard": false,
+    "ipa": "n. /ˈɡəvɝmənt/",
+    "pos": [
+      "n."
+    ],
+    "word": "government"
+  },
+  "grant": {
+    "accent": "美",
+    "detail": "名词 grant 常指机构拨出的经费。动词 grant access 或 grant permission 指正式允许使用或进入。take something for granted 表示把现有的好处当作理所当然，take it for granted that 后跟想当然的内容。",
+    "examples": [
+      [
+        "The archive granted the journalists access to its collection, provided that they recorded where each letter came from.",
+        "档案馆允许记者查阅馆藏，条件是他们记下每封信的来源。"
+      ],
+      [
+        "We took the footbridge for granted until it closed and the walk to school became twenty minutes longer.",
+        "那座人行桥一直用得很顺，直到它关闭、上学的路多走二十分钟，我们才意识到它有多方便。"
+      ]
+    ],
+    "hard": true,
+    "ipa": "n., v. /ɡrænt/",
+    "pos": [
+      "n.",
+      "v."
+    ],
+    "word": "grant"
+  },
+  "grow": {
+    "accent": "美",
+    "detail": "grow 作不及物动词可指数量增长，也可像系动词一样后接形容词表示渐渐变得怎样。作及物动词时常指种植。",
+    "examples": [
+      [
+        "As the nights grew colder, more people began using the community center as a place to meet.",
+        "随着夜晚逐渐变冷，越来越多人开始到社区中心聚会。"
+      ]
+    ],
+    "hard": false,
+    "ipa": "v. /ɡroʊ/",
+    "pos": [
+      "v."
+    ],
+    "word": "grow"
+  },
+  "habit": {
+    "accent": "美",
+    "detail": "habit 指反复形成的习惯，be in the habit of doing 或 develop the habit of doing 分别表示习惯于做和养成做的习惯。",
+    "examples": [
+      [
+        "She got into the habit of packing her bag the night before because her first bus left very early.",
+        "因为头班公交很早就发车，她养成了前一晚收拾好包的习惯。"
+      ]
+    ],
+    "hard": false,
+    "ipa": "n. /ˈhæbət/",
+    "pos": [
+      "n."
+    ],
+    "word": "habit"
+  },
+  "health": {
+    "accent": "美",
+    "detail": "health 指健康状况，也出现在 public health 和 mental health 等领域名词中。healthy 可形容身体健康，也可形容有益于健康的习惯或饮食。",
+    "examples": [
+      [
+        "The building has a quiet room where students can speak privately with someone from the health service.",
+        "楼里有一间安静的房间，学生可以在那里单独与医疗服务人员交谈。"
+      ]
+    ],
+    "hard": false,
+    "ipa": "n. /hɛlθ/",
+    "pos": [
+      "n."
+    ],
+    "word": "health"
+  },
+  "hinder": {
+    "accent": "美",
+    "detail": "hinder 指增加一件事的难度、拖慢进展。hinder progress 和 hinder recovery 常以障碍或不利条件作主语，a hindrance to 后接受阻的事情。",
+    "examples": [
+      [
+        "The lack of clear labels hindered the search for samples, even though the storage rooms were organized by date.",
+        "尽管储藏室按日期整理过，标签不清仍给查找样品添了麻烦。"
+      ]
+    ],
+    "hard": true,
+    "ipa": "v. /ˈhɪndɝ/",
+    "pos": [
+      "v."
+    ],
+    "word": "hinder"
+  },
+  "hold": {
+    "accent": "美",
+    "detail": "hold 可表示抓住、容纳、举行或维持。hold a meeting 是开会，hold a view 是持有观点，hold off doing something 表示推迟做某事。",
+    "examples": [
+      [
+        "The pond holds enough water to supply the garden through several weeks of dry weather.",
+        "池塘蓄的水足以在几周的干旱天气里给花园供水。"
+      ]
+    ],
+    "hard": false,
+    "ipa": "n., v. /hoʊld/",
+    "pos": [
+      "n.",
+      "v."
+    ],
+    "word": "hold"
+  },
+  "however": {
+    "accent": "美",
+    "detail": "however 作转折连接副词时常置于句首或句中，指前后意思出现变化。however difficult 或 however carefully 则表示“无论多难”或“无论多仔细”。",
+    "examples": [
+      [
+        "The afternoon rain was expected to stop early. However, it continued until after the last bus had left.",
+        "原先预计下午的雨会早些停，可它一直下到末班公交开走以后。"
+      ],
+      [
+        "However carefully we check the figures, a second reader may still notice something we missed.",
+        "无论我们核对数字时有多仔细，另一个读者仍有可能发现遗漏。"
+      ]
+    ],
+    "hard": false,
+    "ipa": "adv. /ˌhaʊˈɛvɝ/",
+    "pos": [
+      "adv."
+    ],
+    "word": "however"
+  },
+  "human": {
+    "accent": "美",
+    "detail": "形容词 human 指与人或人性有关，如 human behavior。可数名词 human 指一个人作为人类成员，humans 常用于与其他物种比较。",
+    "examples": [
+      [
+        "The researchers wanted to understand how human activity changed the behavior of birds near the airport.",
+        "研究人员想了解，人类活动怎样改变了机场附近鸟类的行为。"
+      ]
+    ],
+    "hard": false,
+    "ipa": "n., adj. /ˈhjumən/",
+    "pos": [
+      "n.",
+      "adj."
+    ],
+    "word": "human"
+  },
+  "identify": {
+    "accent": "美",
+    "detail": "identify a person 表示认出或确认某人身份，identify a problem 或 a factor 表示找出问题或因素。be identified as 后常接某种身份或类别。",
+    "examples": [
+      [
+        "The team identified poor lighting as one reason why employees avoided the stairs after dark.",
+        "团队发现，光线不足是员工天黑后避免走楼梯的原因之一。"
+      ]
+    ],
+    "hard": false,
+    "ipa": "v. /aɪˈdɛntəˌfaɪ/",
+    "pos": [
+      "v."
+    ],
+    "word": "identify"
+  },
+  "impact": {
+    "accent": "美",
+    "detail": "impact 常作名词，表示较明显的影响，常见于 have an impact on。环境或经济语境中，the impact of A on B 交代影响的来源及对象。",
+    "examples": [
+      [
+        "The strike had a greater impact on rural passengers, who had fewer other ways to travel.",
+        "罢工对乡村乘客影响更大，因为他们可选择的其他出行方式更少。"
+      ]
+    ],
+    "hard": false,
+    "ipa": "n. /ˈɪmpækt/ v. /ɪmˈpækt/",
+    "pos": [
+      "n.",
+      "v."
+    ],
+    "word": "impact"
+  },
+  "implement": {
+    "accent": "美",
+    "detail": "动词 implement 表示把已确定的制度、方案或建议付诸实施，常接 a policy、a plan 或 a recommendation。名词 an implement 指工具或器具，farm implements 指农具。",
+    "examples": [
+      [
+        "The council approved the new parking policy in spring and implemented it in stages after residents had received their permits.",
+        "地方议会春天通过了新停车政策，等居民领到通行证后，才分阶段实施。"
+      ]
+    ],
+    "hard": true,
+    "ipa": "v., n. /ˈɪmpləmənt/",
+    "pos": [
+      "v.",
+      "n."
+    ],
+    "word": "implement"
+  },
+  "imply": {
+    "accent": "美",
+    "detail": "imply that 说的是话语、证据或结果没有明说却传达出的意思。the figures imply that 的主语是给出线索的数字。implication 可指话外之意，也可指某个发现可能带来的后果。",
+    "examples": [
+      [
+        "The letter implies that the fee will rise again if maintenance costs continue to increase.",
+        "信中暗示，如果维护成本继续上涨，收费还会再次提高。"
+      ]
+    ],
+    "hard": true,
+    "ipa": "v. /ˌɪmˈplaɪ/",
+    "pos": [
+      "v."
+    ],
+    "word": "imply"
+  },
+  "impose": {
+    "accent": "美",
+    "detail": "impose A on B 表示把规则、负担或要求 A 加在 B 身上。impose a fine 是处以罚款，impose costs on businesses 表示使企业承担成本，主语也可以是某种外部条件。",
+    "examples": [
+      [
+        "Requiring a separate inspection for every delivery would impose extra costs on small firms with limited storage space.",
+        "要求每批送货都单独检验，会给仓储空间有限的小企业增加额外成本。"
+      ]
+    ],
+    "hard": true,
+    "ipa": "v. /ˌɪmˈpoʊz/",
+    "pos": [
+      "v."
+    ],
+    "word": "impose"
+  },
+  "improve": {
+    "accent": "美",
+    "detail": "作及物动词表示改善某事物，如 improve air quality。作不及物动词时由改善的事物作主语，如 conditions improved，名词是 improvement。",
+    "examples": [
+      [
+        "Conditions improved after the building owner repaired the windows and installed better heating.",
+        "业主修好窗户、装上更好的供暖设备后，楼里的条件改善了。"
+      ]
+    ],
+    "hard": false,
+    "ipa": "v. /ˌɪmˈpruv/",
+    "pos": [
+      "v."
+    ],
+    "word": "improve"
+  },
+  "incentive": {
+    "accent": "美",
+    "detail": "incentive 指使人更愿意开始或继续某种行为的条件，常用 an incentive to do 或 provide an incentive for someone to do。优惠、晋升机会和节省时间都可以是 incentive。",
+    "examples": [
+      [
+        "A discount on repairs gave owners an incentive to keep their appliances longer, even after newer models appeared.",
+        "维修折扣让消费者更愿意把家电多用一段时间，即使市场上已有更新的型号。"
+      ]
+    ],
+    "hard": true,
+    "ipa": "n. /ˌɪnˈsɛnɪv/",
+    "pos": [
+      "n."
+    ],
+    "word": "incentive"
+  },
+  "include": {
+    "accent": "美",
+    "detail": "include 说明整体里包含的项目。including 后可以继续补充具体成员或例子，如 several towns, including two coastal areas。",
+    "examples": [
+      [
+        "The price includes a printed map, a short tour and entry to the two smaller exhibitions.",
+        "票价包含一张纸质地图、一次简短导览和两个小展览的入场资格。"
+      ]
+    ],
+    "hard": false,
+    "ipa": "v. /ˌɪnˈklud/",
+    "pos": [
+      "v."
+    ],
+    "word": "include"
+  },
+  "increase": {
+    "accent": "美",
+    "detail": "动词可及物也可不及物，increase by 接增加量，increase to 接增加后的值。名词常说 an increase in demand 和 an increase of 10 percent。",
+    "examples": [
+      [
+        "Demand increased by 10 percent in June and rose to a new high in July.",
+        "需求量在六月增长了百分之十，到七月又创下新高。"
+      ]
+    ],
+    "hard": false,
+    "ipa": "n. /ˈɪnkris/ v. /ɪnˈkris/",
+    "pos": [
+      "n.",
+      "v."
+    ],
+    "word": "increase"
+  },
+  "increasingly": {
+    "accent": "美",
+    "detail": "increasingly 用来说明某种情况正变得更多、更普遍或程度更深，可以修饰形容词，也能修饰表示行为或选择的动词。",
+    "examples": [
+      [
+        "As rents rose near campus, students increasingly chose to share larger flats farther away.",
+        "校园附近的租金上涨后，越来越多学生选择合租位置偏远些的大户型公寓。"
+      ]
+    ],
+    "hard": false,
+    "ipa": "adv. /ɪnˈkrisɪŋɡli/",
+    "pos": [
+      "adv."
+    ],
+    "word": "increasingly"
+  },
+  "indicate": {
+    "accent": "美",
+    "detail": "indicate that 用来说明资料或迹象指向某个判断，语气可保留不确定性。indicate a direction 也可以指示方向或位置。",
+    "examples": [
+      [
+        "The narrow tracks in the snow indicate that a small animal passed this way before sunrise.",
+        "雪地里窄窄的一串足迹表明，日出前有一只小动物从这里经过。"
+      ]
+    ],
+    "hard": false,
+    "ipa": "v. /ˈɪndəˌkeɪt/",
+    "pos": [
+      "v."
+    ],
+    "word": "indicate"
+  },
+  "individual": {
+    "accent": "美",
+    "detail": "作名词指个体或单个人，作形容词可指个别的、各自的。individual needs 表示不同个人各自的需求，on an individual basis 表示逐人处理。",
+    "examples": [
+      [
+        "Each participant received individual feedback because the same advice would not have helped everyone.",
+        "每位参与者都收到了针对自己的反馈，因为同样的建议未必适合所有人。"
+      ]
+    ],
+    "hard": false,
+    "ipa": "n., adj. /ˌɪndəˈvɪdʒəwəl/",
+    "pos": [
+      "n.",
+      "adj."
+    ],
+    "word": "individual"
+  },
+  "induce": {
+    "accent": "美",
+    "detail": "induce 表示引起某种反应或用条件促使某人行动。induce sleep 中，宾语是被引发的状态。induce someone to do 中，宾语是被促动的人。",
+    "examples": [
+      [
+        "A small reduction in rent induced several shop owners to remain on the street while the area was being redeveloped.",
+        "房租稍有下调，几家店的老板因此愿意在这一带改造期间继续留在这条街上。"
+      ],
+      [
+        "The heat from the lamp induced small changes in the shape of the plastic over time.",
+        "灯具散发的热量使塑料的形状渐渐发生了细微变化。"
+      ]
+    ],
+    "hard": true,
+    "ipa": "v. /ˌɪnˈdus/",
+    "pos": [
+      "v."
+    ],
+    "word": "induce"
+  },
+  "industry": {
+    "accent": "美",
+    "detail": "industry 可指工业，也可指某一行业，如 the publishing industry。说某行业的人如何工作时，还可以出现 industry standards 或 industry experience。",
+    "examples": [
+      [
+        "Workers in the food industry had to learn how to store products safely during the summer.",
+        "食品行业的工作人员必须学习怎样在夏季安全储存产品。"
+      ]
+    ],
+    "hard": false,
+    "ipa": "n. /ˈɪndəstri/",
+    "pos": [
+      "n."
+    ],
+    "word": "industry"
+  },
+  "inevitable": {
+    "accent": "美",
+    "detail": "inevitable 表示在既定条件下难以避免，经常形容结果或变化。seem inevitable 把必然性作为当时的判断，almost inevitable 则保留很小的例外空间。",
+    "examples": [
+      [
+        "Once the landlord decided to sell the site, closure seemed inevitable unless the theater could find a new home.",
+        "房东决定出售这块地以后，剧院似乎难免要停办，除非能找到新场地。"
+      ]
+    ],
+    "hard": true,
+    "ipa": "adj. /ˌɪˈnɛvətəbəl/",
+    "pos": [
+      "adj."
+    ],
+    "word": "inevitable"
+  },
+  "infer": {
+    "accent": "美",
+    "detail": "infer A from B 是根据证据 B 推知结论 A，infer that 后接推出来的判断。前者和 imply 可以描写同一次理解活动的两端，材料给出暗示，读者或研究者据此推断。",
+    "examples": [
+      [
+        "From the pattern of wear on the steps, historians inferred that visitors had once entered from the east side.",
+        "历史学者根据台阶的磨损分布推断，从前的访客可能是从东侧进来的。"
+      ]
+    ],
+    "hard": true,
+    "ipa": "v. /ˌɪnˈfɝ/",
+    "pos": [
+      "v."
+    ],
+    "word": "infer"
+  },
+  "influence": {
+    "accent": "美",
+    "detail": "动词 influence 后直接接受到影响的人或事，名词则一般用 influence on。表达影响一个人如何选择时，可用 influence how someone chooses。",
+    "examples": [
+      [
+        "The order in which meals appeared on the menu influenced what customers decided to buy.",
+        "菜品在菜单上的排列顺序影响了顾客最后点什么。"
+      ]
+    ],
+    "hard": false,
+    "ipa": "n., v. /ˈɪnfluəns/",
+    "pos": [
+      "n.",
+      "v."
+    ],
+    "word": "influence"
+  },
+  "information": {
+    "accent": "美",
+    "detail": "information 在常用义中是不可数名词，具体的一条信息说 a piece of information。information about 或 on 后接所涉及的主题。",
+    "examples": [
+      [
+        "The clinic sent families information about the new booking system before it stopped taking appointments by phone.",
+        "诊所停止接受电话预约前，先向各家庭发送了新预约系统的相关信息。"
+      ]
+    ],
+    "hard": false,
+    "ipa": "n. /ˌɪnfɚˈmeɪʃən/",
+    "pos": [
+      "n."
+    ],
+    "word": "information"
+  },
+  "insight": {
+    "accent": "美",
+    "detail": "insight 指从观察或思考中得到的深入理解。give insight into 后接被理解的事物，an insight into 可具体指一条有启发的认识。insight into the reasons for the change 指透过表面数据理解变化的原因。",
+    "examples": [
+      [
+        "The letters offer an insight into how families managed food shortages when supplies from nearby farms were cut off.",
+        "一旦附近农场断了供应，当时的家庭是怎么应付食物短缺的，这些信件让我们了解了其中的细节。"
+      ]
+    ],
+    "hard": true,
+    "ipa": "n. /ˈɪnˌsaɪt/",
+    "pos": [
+      "n."
+    ],
+    "word": "insight"
+  },
+  "instead": {
+    "accent": "美",
+    "detail": "instead 常单独使用，表示改做另一件事。instead of 是介词短语，后接名词或动名词，交代被替换的方案。",
+    "examples": [
+      [
+        "Instead of closing the room for a full week, the school repaired one side at a time.",
+        "学校分两边先后维修，省去了整间教室关闭一周的麻烦。"
+      ]
+    ],
+    "hard": false,
+    "ipa": "adv. /ˌɪnˈstɛd/",
+    "pos": [
+      "adv."
+    ],
+    "word": "instead"
+  },
+  "intact": {
+    "accent": "美",
+    "detail": "intact 表示整体仍完整、原有部分仍保留。remain intact 和 leave something intact 常用于描述修缮、改组或保存，也可以用于某段文字或某项权利原样保留。",
+    "examples": [
+      [
+        "The roof had collapsed, but the stone stairs and most of the original doorway remained intact.",
+        "屋顶塌了，石阶和原有门洞的大部分却仍然完整。"
+      ]
+    ],
+    "hard": true,
+    "ipa": "adj. /ˌɪnˈtækt/",
+    "pos": [
+      "adj."
+    ],
+    "word": "intact"
+  },
+  "integrate": {
+    "accent": "美",
+    "detail": "integrate A into B 指把 A 纳入 B，使其成为能共同运作的一部分。integrate A with B 常用于把两个已有系统或服务接在一起，integration 指整合的过程或结果。",
+    "examples": [
+      [
+        "The hospital integrated its appointment system with the bus timetable so that patients could choose a time they could reach without a car.",
+        "医院把预约系统接入了公交时刻表，让病人可以挑选不开车也能赶到的预约时段。"
+      ]
+    ],
+    "hard": true,
+    "ipa": "v. /ˈɪntəɡreɪt/",
+    "pos": [
+      "v."
+    ],
+    "word": "integrate"
+  },
+  "interact": {
+    "accent": "美",
+    "detail": "interact with somebody 表示与人交流、相处，interact with a system 表示与系统交互。名词 interaction 可接 between 来连接双方。",
+    "examples": [
+      [
+        "Children were able to interact with visitors from several countries during the school exchange.",
+        "学校交流活动期间，孩子们得以和来自几个国家的访客交流。"
+      ]
+    ],
+    "hard": false,
+    "ipa": "v. /ˌɪnɝˈækt/",
+    "pos": [
+      "v."
+    ],
+    "word": "interact"
+  },
+  "interest": {
+    "accent": "美",
+    "detail": "interest 可指兴趣、利益或利息，take an interest in 表示开始关注某事，in the interests of 表示为了维护某方利益。动词 interest 以事物作主语，接对此感兴趣的人。",
+    "examples": [
+      [
+        "The course sparked her interest in urban history and led her to volunteer at a local archive.",
+        "这门课激起了她对城市历史的兴趣，她后来到一家本地档案馆做志愿者。"
+      ]
+    ],
+    "hard": false,
+    "ipa": "n., v. /ˈɪntɝəst/",
+    "pos": [
+      "n.",
+      "v."
+    ],
+    "word": "interest"
+  },
+  "interpret": {
+    "accent": "美",
+    "detail": "interpret results 是解释结果的意义，interpret A as B 是把 A 理解为 B。interpret for someone 可指给某人做口译，interpretation 可指解释的方式或一种具体解读。",
+    "examples": [
+      [
+        "Some readers interpreted the decline in complaints as an improvement in service, but the form had also become harder to find.",
+        "一些读者认为投诉减少说明服务有了改善，但投诉表格也比以前更难找了。"
+      ]
+    ],
+    "hard": true,
+    "ipa": "v. /ˌɪnˈtɝprət/",
+    "pos": [
+      "v."
+    ],
+    "word": "interpret"
+  },
+  "involve": {
+    "accent": "美",
+    "detail": "involve doing 表示某项活动包含这样一个环节，involve someone in something 表示让某人参与。be involved in 常表示参与或牵涉其中。",
+    "examples": [
+      [
+        "The work involves speaking with families and recording what they need from the new service.",
+        "这项工作包括和各家庭交谈，并记录他们对新服务的需求。"
+      ]
+    ],
+    "hard": false,
+    "ipa": "v. /ˌɪnˈvɑlv/",
+    "pos": [
+      "v."
+    ],
+    "word": "involve"
+  },
+  "issue": {
+    "accent": "美",
+    "detail": "issue 可指需要讨论的问题，也可指期刊的某一期。作动词时常指正式发布或发放，如 issue a notice、issue a ticket。",
+    "examples": [
+      [
+        "The council issued a notice explaining why the road would close for two weeks.",
+        "地方议会发布通知，说明这条路为什么将封闭两周。"
+      ]
+    ],
+    "hard": false,
+    "ipa": "n., v. /ˈɪʃu/",
+    "pos": [
+      "n.",
+      "v."
+    ],
+    "word": "issue"
+  },
+  "job": {
+    "accent": "美",
+    "detail": "job 通常是可数名词，可指一份有报酬的工作或一项具体任务。work 在表示工作总量时一般不可数，因此 a job、a piece of work 所指的范围不同。",
+    "examples": [
+      [
+        "My first job was at a bookshop, where I learned how to deal with customer complaints.",
+        "我的第一份工作是在书店做店员，也是在那里学会处理顾客投诉的。"
+      ]
+    ],
+    "hard": false,
+    "ipa": "n. /dʒɑb/",
+    "pos": [
+      "n."
+    ],
+    "word": "job"
+  },
+  "key": {
+    "accent": "美",
+    "detail": "key 作名词可指钥匙、按键或关键，the key to 后接名词或动名词。作形容词表示关键的，如 a key decision。",
+    "examples": [
+      [
+        "The key to keeping the service affordable was sharing equipment with two nearby schools.",
+        "要让这项服务维持在大家负担得起的价位，关键是与附近两所学校共用设备。"
+      ]
+    ],
+    "hard": false,
+    "ipa": "n., adj. /ki/",
+    "pos": [
+      "n.",
+      "adj."
+    ],
+    "word": "key"
+  },
+  "knowledge": {
+    "accent": "美",
+    "detail": "knowledge 指知道的事实或掌握的知识，通常不可数。a working knowledge of 指足以在实际工作中使用的知识，knowledge of 后接所了解的领域。",
+    "examples": [
+      [
+        "The course assumes some knowledge of statistics, so the first lesson starts with a review.",
+        "这门课默认学生具备一些统计学知识，因此第一节课从复习开始。"
+      ]
+    ],
+    "hard": false,
+    "ipa": "n. /ˈnɑlədʒ/",
+    "pos": [
+      "n."
+    ],
+    "word": "knowledge"
+  },
+  "land": {
+    "accent": "美",
+    "detail": "land 作名词可指土地、陆地或用地。作动词可表示着陆，在 land a job 中表示成功获得一份工作。",
+    "examples": [
+      [
+        "After months of interviews, he landed a job with a company that repairs farm equipment.",
+        "经过好几个月的面试，他终于在一家维修农用设备的公司找到了工作。"
+      ]
+    ],
+    "hard": false,
+    "ipa": "n., v. /lænd/",
+    "pos": [
+      "n.",
+      "v."
+    ],
+    "word": "land"
+  },
+  "last": {
+    "accent": "美",
+    "detail": "last 作形容词可指上一个或最后一个，作动词常表示持续。last for two hours 强调持续两小时，last until Friday 则说明延续至周五。",
+    "examples": [
+      [
+        "The temporary exhibition will last for three months before the paintings return to their owners.",
+        "临时展览将持续三个月，之后画作会归还各自的所有者。"
+      ]
+    ],
+    "hard": false,
+    "ipa": "adj., adv., v. /læst/",
+    "pos": [
+      "adj.",
+      "adv.",
+      "v."
+    ],
+    "word": "last"
+  },
+  "lead": {
+    "accent": "美",
+    "detail": "动词的过去式和过去分词是 led。lead to 可接结果，lead someone to do 表示促使某人做某事。作名词时，take the lead 指率先行动或取得领先。",
+    "examples": [
+      [
+        "The shortage of evening buses led some students to look for housing closer to campus.",
+        "晚间公交班次不足，促使一些学生在离校园更近的地方找住处。"
+      ]
+    ],
+    "hard": false,
+    "ipa": "n., v. /lid/",
+    "pos": [
+      "n.",
+      "v."
+    ],
+    "word": "lead"
+  },
+  "learn": {
+    "accent": "美",
+    "detail": "learn to do 指学会一项技能，learn about 指了解主题，learn from 指从某人或某件事中有所收获。learn that 也可表示得知一个消息。",
+    "examples": [
+      [
+        "The volunteers learned how to check donated bicycles before giving them to new owners.",
+        "志愿者学会了如何检查捐赠来的自行车，再把车交给新的使用者。"
+      ]
+    ],
+    "hard": false,
+    "ipa": "v. /ˈlɝn/",
+    "pos": [
+      "v."
+    ],
+    "word": "learn"
+  },
+  "leave": {
+    "accent": "美",
+    "detail": "leave 可指离开，也可表示把某物留在某处或让某人保持一种状态。leave out 指遗漏，on leave 作“休假中”解。",
+    "examples": [
+      [
+        "The editors left out several names because they had no reliable way to check their spelling.",
+        "编辑删掉了几个姓名，因为找不到可靠的方法核实拼写。"
+      ]
+    ],
+    "hard": false,
+    "ipa": "n., v. /liv/",
+    "pos": [
+      "n.",
+      "v."
+    ],
+    "word": "leave"
+  },
+  "less": {
+    "accent": "美",
+    "detail": "less 常接不可数名词，如 less time，也可修饰形容词，表示程度较低。fewer 常接可数复数，谈时间、距离、金钱的总量时则通常使用 less。",
+    "examples": [
+      [
+        "The updated service takes less time and requires fewer staff to answer the same number of requests.",
+        "改进后的服务耗时更少，处理同样多的请求所需的人手也更少。"
+      ]
+    ],
+    "hard": false,
+    "ipa": "det., pron., adv. /lɛs/",
+    "pos": [
+      "det.",
+      "pron.",
+      "adv."
+    ],
+    "word": "less"
+  },
+  "likely": {
+    "accent": "美",
+    "detail": "be likely to do 表示很可能发生，it is likely that 后可接主语和谓语完整的从句。作副词的 likely 在美式口语和书面语中都常见。",
+    "examples": [
+      [
+        "Students who can try the equipment first are more likely to use it again on their own.",
+        "能先试用设备的学生，更有可能后来自己再用。"
+      ]
+    ],
+    "hard": false,
+    "ipa": "adj., adv. /ˈlaɪkli/",
+    "pos": [
+      "adj.",
+      "adv."
+    ],
+    "word": "likely"
+  },
+  "limit": {
+    "accent": "美",
+    "detail": "a limit on 表示对某事物设限。limit A to B 是把 A 限制在 B 的范围内，within the limits of 表示受某项条件或容量所限。",
+    "examples": [
+      [
+        "The gallery limited each group to twelve visitors because several rooms were quite small.",
+        "几间展厅面积较小，因此美术馆把每批参观人数限制为十二人。"
+      ]
+    ],
+    "hard": false,
+    "ipa": "n., v. /ˈlɪmət/",
+    "pos": [
+      "n.",
+      "v."
+    ],
+    "word": "limit"
+  },
+  "line": {
+    "accent": "美",
+    "detail": "line 可指线、一行文字、队伍、生产线或交通线路。in line with 表示与规定或预期一致，美式英语中 wait in line 是排队等候。",
+    "examples": [
+      [
+        "The shop changed its refund rules to bring them in line with those used by other stores in the chain.",
+        "为与连锁体系中的其他门店保持一致，这家店修改了退款规定。"
+      ]
+    ],
+    "hard": false,
+    "ipa": "n., v. /laɪn/",
+    "pos": [
+      "n.",
+      "v."
+    ],
+    "word": "line"
+  },
+  "link": {
+    "accent": "美",
+    "detail": "名词常用 a link between A and B。link A to B 或 be linked to 表示连接或联系，陈述研究结果时可用于说明两个现象有关。",
+    "examples": [
+      [
+        "The study found a link between short breaks during the day and higher concentration in the afternoon.",
+        "研究发现，白天短暂休息与下午注意力更集中有关。"
+      ]
+    ],
+    "hard": false,
+    "ipa": "n., v. /lɪŋk/",
+    "pos": [
+      "n.",
+      "v."
+    ],
+    "word": "link"
+  },
+  "literacy": {
+    "accent": "美",
+    "detail": "literacy 本义是读写能力，也可用 digital literacy、financial literacy 指理解并使用某领域信息的能力。读写能力的人口比例可以用 the literacy rate 表达。",
+    "examples": [
+      [
+        "The course treats digital literacy as the ability to judge a source as well as the ability to find information online.",
+        "这门课把数字素养理解为既会上网找信息，也能判断信息来源是否可靠。"
+      ]
+    ],
+    "hard": true,
+    "ipa": "n. /ˈlɪtɝəsi/",
+    "pos": [
+      "n."
+    ],
+    "word": "literacy"
+  },
+  "local": {
+    "accent": "美",
+    "detail": "形容词 local 表示本地区的，local residents 指当地居民。名词 a local 可指一名当地人，local authorities 指地方主管部门，形容某种现象仅限于当地时也可用 local。",
+    "examples": [
+      [
+        "Local businesses provided food for volunteers who were cleaning up the riverbank.",
+        "当地商家向清理河岸的志愿者提供了食物。"
+      ]
+    ],
+    "hard": false,
+    "ipa": "adj., n. /ˈloʊkəl/",
+    "pos": [
+      "adj.",
+      "n."
+    ],
+    "word": "local"
+  },
+  "main": {
+    "accent": "美",
+    "detail": "main 指最主要的部分、原因或目标，常直接放在名词前。mainly 表示“主要地”，通常用于解释事物由什么构成或主要出于什么原因。",
+    "examples": [
+      [
+        "The main reason for moving the event indoors was the risk of high winds rather than the temperature itself.",
+        "活动移到室内，主要是因为可能有大风，温度本身只是次要因素。"
+      ]
+    ],
+    "hard": false,
+    "ipa": "adj. /meɪn/",
+    "pos": [
+      "adj."
+    ],
+    "word": "main"
+  },
+  "maintain": {
+    "accent": "美",
+    "detail": "maintain 可指维持速度、水平或关系，也可指维护设备、建筑。maintain that 是在论述中坚持某种主张。",
+    "examples": [
+      [
+        "A thin layer of leaves helps the soil maintain a more even temperature overnight.",
+        "薄薄一层落叶能让土壤在夜间维持较为均匀的温度。"
+      ]
+    ],
+    "hard": false,
+    "ipa": "v. /meɪnˈteɪn/",
+    "pos": [
+      "v."
+    ],
+    "word": "maintain"
+  },
+  "major": {
+    "accent": "美",
+    "detail": "形容词 major 表示主要或重大的，a major problem 是一个重大问题。在美式教育中，名词可指专业或某专业的学生，major in 表示主修。",
+    "examples": [
+      [
+        "She majored in history and later took a statistics course to help with her research.",
+        "她主修历史，后来为了做研究又修了一门统计学课程。"
+      ]
+    ],
+    "hard": false,
+    "ipa": "adj., n., v. /ˈmeɪdʒɝ/",
+    "pos": [
+      "adj.",
+      "n.",
+      "v."
+    ],
+    "word": "major"
+  },
+  "manage": {
+    "accent": "美",
+    "detail": "manage a team 表示管理团队，manage time 表示安排时间。manage to do 强调经过努力最终做成，常出现在克服限制的语境中。",
+    "examples": [
+      [
+        "Despite the power cut, the staff managed to open the shop on time by using a spare generator.",
+        "尽管停电了，员工还是用备用发电机让商店及时开了门。"
+      ]
+    ],
+    "hard": false,
+    "ipa": "v. /ˈmænədʒ/",
+    "pos": [
+      "v."
+    ],
+    "word": "manage"
+  },
+  "manipulate": {
+    "accent": "美",
+    "detail": "manipulate tools 或 manipulate objects 可指熟练操纵物品，manipulate a situation 则常指暗中控制局面以谋利。manipulate data 在中性的技术叙述中可能指处理数据，在讨论研究不端时则可能指有意作假。",
+    "examples": [
+      [
+        "The gloves allowed conservators to manipulate tiny fragments without touching the painted surface directly.",
+        "修复人员戴上这种手套，就能移动细小碎片，同时避免直接碰到有颜料的一面。"
+      ],
+      [
+        "The salesman manipulated the situation by mentioning a supposed second buyer whenever the customer hesitated.",
+        "每当顾客犹豫，销售员就提起据说还有另一个买家，借此操控局面。"
+      ]
+    ],
+    "hard": true,
+    "ipa": "v. /məˈnɪpjəˌleɪt/",
+    "pos": [
+      "v."
+    ],
+    "word": "manipulate"
+  },
+  "mark": {
+    "accent": "美",
+    "detail": "mark 作名词可指分数、痕迹或标记，作动词可指做记号、批阅或标志着某个节点。mark the beginning of 表示标志着某事开端。",
+    "examples": [
+      [
+        "The opening of the bridge marked the beginning of regular bus services between the two villages.",
+        "大桥通车标志着两个村庄之间开始有了定期公交服务。"
+      ]
+    ],
+    "hard": false,
+    "ipa": "n., v. /mɑrk/",
+    "pos": [
+      "n.",
+      "v."
+    ],
+    "word": "mark"
+  },
+  "market": {
+    "accent": "美",
+    "detail": "market 可指市场、需求或某类消费者，on the market 表示已上市销售。动词 market a product 指为产品做推广，marketing 是相应的经营活动。",
+    "examples": [
+      [
+        "The smaller model was marketed to people who needed a bicycle they could carry onto a train.",
+        "这款较小的车型主要向需要把自行车带上火车的人推广。"
+      ]
+    ],
+    "hard": false,
+    "ipa": "n., v. /ˈmɑrkət/",
+    "pos": [
+      "n.",
+      "v."
+    ],
+    "word": "market"
+  },
+  "material": {
+    "accent": "美",
+    "detail": "material 可指制作物品的材料，也可指读写、学习或研究所用的资料。作形容词时，material goods 表示物质产品，material changes 可以指实质性的变动。",
+    "examples": [
+      [
+        "The workshop uses damaged signs as raw material for making small pieces of furniture.",
+        "这个工作坊把损坏的标牌作为原料，用来制作小件家具。"
+      ]
+    ],
+    "hard": false,
+    "ipa": "n., adj. /məˈtɪriəl/",
+    "pos": [
+      "n.",
+      "adj."
+    ],
+    "word": "material"
+  },
+  "matter": {
+    "accent": "美",
+    "detail": "名词可指事情、问题或物质，a matter of 后可接时间、判断或程度。动词 matter 表示某事重要，what matters is 常用于明确关注的重点。",
+    "examples": [
+      [
+        "What matters most to many passengers is whether the bus will arrive at a predictable time.",
+        "对许多乘客来说，最重要的是公交车能否在预计时间到站。"
+      ]
+    ],
+    "hard": false,
+    "ipa": "n., v. /ˈmætɝ/",
+    "pos": [
+      "n.",
+      "v."
+    ],
+    "word": "matter"
+  },
+  "meanwhile": {
+    "accent": "美",
+    "detail": "meanwhile 将叙述带到同时发生的另一件事，也可以说明在等待某个结果的一段时间里发生了什么。它经常用于新闻和有时间顺序的说明。",
+    "examples": [
+      [
+        "Work on the permanent bridge will take another month. Meanwhile, a small ferry will carry passengers across the river.",
+        "永久桥梁的施工还要一个月。这段时间里，会用一艘小渡船接送乘客过河。"
+      ]
+    ],
+    "hard": false,
+    "ipa": "adv. /ˈminˌwaɪl/",
+    "pos": [
+      "adv."
+    ],
+    "word": "meanwhile"
+  },
+  "measure": {
+    "accent": "美",
+    "detail": "动词指测量或评估，常见于 measure the distance、measure progress。名词可指衡量标准，也可指应对办法，take measures to do 表示采取措施做某事。",
+    "examples": [
+      [
+        "The council took measures to reduce the amount of water wasted in public buildings.",
+        "地方议会采取措施，减少公共建筑中的用水浪费。"
+      ],
+      [
+        "Researchers measured how long each passenger waited before a bus arrived.",
+        "研究人员测量了每名乘客在公交车到站前等候了多久。"
+      ]
+    ],
+    "hard": false,
+    "ipa": "n., v. /ˈmɛʒɝ/",
+    "pos": [
+      "n.",
+      "v."
+    ],
+    "word": "measure"
+  },
+  "mechanism": {
+    "accent": "美",
+    "detail": "mechanism 可指装置内部的机械结构，也可指某种结果如何产生，或机构为处理问题设立的办法。a mechanism for reviewing complaints 指处理投诉并复核的机制。",
+    "examples": [
+      [
+        "The university set up a mechanism for students to challenge charges they believed had been added to their accounts by mistake.",
+        "大学建立了申诉机制，学生认为账户被误加费用时可以提出异议。"
+      ]
+    ],
+    "hard": true,
+    "ipa": "n. /ˈmɛkəˌnɪzəm/",
+    "pos": [
+      "n."
+    ],
+    "word": "mechanism"
+  },
+  "medium": {
+    "accent": "美",
+    "detail": "名词 medium 指中间媒介、传播手段或载体，媒体常用复数 media。作形容词可表示中等大小或程度，例如 a medium-sized town。",
+    "examples": [
+      [
+        "The artist chose clay as her medium because it could be shaped with simple tools.",
+        "艺术家选用黏土作创作媒介，因为用简单的工具就能给它塑形。"
+      ]
+    ],
+    "hard": false,
+    "ipa": "n., adj. /ˈmidiəm/",
+    "pos": [
+      "n.",
+      "adj."
+    ],
+    "word": "medium"
+  },
+  "meet": {
+    "accent": "美",
+    "detail": "meet 可指见面、初次遇到，也常指满足条件或要求。meet a deadline 表示按时完成，meet demand 和 meet standards 表示满足需求和达到标准。",
+    "examples": [
+      [
+        "The two evening classes were added to meet demand from students who could not attend during the day.",
+        "学校增设了两门晚课，以满足白天无法上课的学生的需求。"
+      ]
+    ],
+    "hard": false,
+    "ipa": "v. /mit/",
+    "pos": [
+      "v."
+    ],
+    "word": "meet"
+  },
+  "member": {
+    "accent": "美",
+    "detail": "a member of 可接团体、部门或家庭，表示其中一员。staff members 是员工个体，membership 可指会员身份或整个组织的成员数量。",
+    "examples": [
+      [
+        "One member of the committee asked how the new rules would affect people with disabilities.",
+        "委员会有一名委员问，新规定会怎样影响残障人士。"
+      ]
+    ],
+    "hard": false,
+    "ipa": "n. /ˈmɛmbɝ/",
+    "pos": [
+      "n."
+    ],
+    "word": "member"
+  },
+  "mental": {
+    "accent": "美",
+    "detail": "mental 指心智、精神或心理方面的，常见于 mental health、mental effort。mental arithmetic 表示不用书写或计算工具的心算。",
+    "examples": [
+      [
+        "The survey asked students whether working long hours alongside their studies affected their mental health.",
+        "调查询问学生，在上学的同时长时间工作，是否影响了他们的心理健康。"
+      ]
+    ],
+    "hard": false,
+    "ipa": "adj. /ˈmɛntəl/",
+    "pos": [
+      "adj."
+    ],
+    "word": "mental"
+  },
+  "mind": {
+    "accent": "美",
+    "detail": "名词 mind 指心智、思维或主意，change one's mind 表示改变主意。动词 mind doing 表示介意做某事，Do you mind if…? 用于礼貌地询问是否介意。",
+    "examples": [
+      [
+        "I changed my mind about the course after a friend showed me the work she had done in it.",
+        "一位朋友给我看了她在这门课上做过的作业，我才改变了对这门课的看法。"
+      ]
+    ],
+    "hard": false,
+    "ipa": "n., v. /maɪnd/",
+    "pos": [
+      "n.",
+      "v."
+    ],
+    "word": "mind"
+  },
+  "model": {
+    "accent": "美",
+    "detail": "model 可指模型、产品型号或作为范例的方式。model a process 表示用模型描述过程，be modeled on 指参照某个原型建立。",
+    "examples": [
+      [
+        "The new service was modeled on a small book delivery scheme that had worked well in a neighboring town.",
+        "这项新服务参照了邻镇一个运作良好的小型图书配送项目。"
+      ]
+    ],
+    "hard": false,
+    "ipa": "n., v. /ˈmɑdəl/",
+    "pos": [
+      "n.",
+      "v."
+    ],
+    "word": "model"
+  },
+  "natural": {
+    "accent": "美",
+    "detail": "natural 可表示自然界产生的、并非人工制造的，也可指在某一情境下很正常。natural resources 指自然资源，a natural reaction 指自然的反应。",
+    "examples": [
+      [
+        "Natural light reaches the reading room through windows that were part of the original factory.",
+        "自然光从原厂房保留下来的窗户照进阅览室。"
+      ]
+    ],
+    "hard": false,
+    "ipa": "adj. /ˈnætʃɝəl/",
+    "pos": [
+      "adj."
+    ],
+    "word": "natural"
+  },
+  "nearly": {
+    "accent": "美",
+    "detail": "nearly 表示接近某个数量、程度或完成状态。nearly all 指几乎全部，nearly finished 表示接近完成，not nearly enough 指远远不够。",
+    "examples": [
+      [
+        "Nearly all the tickets for Saturday's tour had been sold by Thursday afternoon.",
+        "到周四下午，周六导览的票已经几乎全部售出了。"
+      ]
+    ],
+    "hard": false,
+    "ipa": "adv. /ˈnɪrli/",
+    "pos": [
+      "adv."
+    ],
+    "word": "nearly"
+  },
+  "negative": {
+    "accent": "美",
+    "detail": "negative 可表示消极、有害、否定或检测结果为阴性，含义取决于搭配。a negative effect 指不利影响，a negative test result 指未检出所查对象。",
+    "examples": [
+      [
+        "Heavy traffic had a negative effect on small shops that depended on people walking past their doors.",
+        "交通拥堵给依赖路过行人进店消费的小店带来了不利影响。"
+      ]
+    ],
+    "hard": false,
+    "ipa": "adj., n. /ˈnɛɡətɪv/",
+    "pos": [
+      "adj.",
+      "n."
+    ],
+    "word": "negative"
+  },
+  "negotiate": {
+    "accent": "美",
+    "detail": "negotiate with someone over something 表示与人就某事谈判，negotiate an agreement 表示协商达成协议。作及物动词时还可指小心地通过转弯处或其他障碍。",
+    "examples": [
+      [
+        "The tenants negotiated a lower rate with the landlord by agreeing to take responsibility for minor repairs.",
+        "租客同意自己负责小修，从房东那里谈到了较低的租金。"
+      ]
+    ],
+    "hard": true,
+    "ipa": "v. /nəˈɡoʊʃiˌeɪt/",
+    "pos": [
+      "v."
+    ],
+    "word": "negotiate"
+  },
+  "note": {
+    "accent": "美",
+    "detail": "note 可指笔记、简短留言或标出某处内容的注释。动词 note that 表示指出或留意到一件事，take notes 是记笔记。",
+    "examples": [
+      [
+        "The authors note that the results came from a single town and may differ in larger cities.",
+        "作者指出，结果来自一个小镇，在较大的城市里情况可能不同。"
+      ]
+    ],
+    "hard": false,
+    "ipa": "n., v. /noʊt/",
+    "pos": [
+      "n.",
+      "v."
+    ],
+    "word": "note"
+  },
+  "novel": {
+    "accent": "美",
+    "detail": "名词 novel 指长篇小说。形容词 novel 强调某种手段、结构或应用有别于熟悉的做法，在研究文章中常见 a novel approach 或 a novel use for an existing material。",
+    "examples": [
+      [
+        "The engineers found a novel use for discarded fishing nets by turning them into lightweight panels for temporary shelters.",
+        "工程师给废弃渔网找到了一个新的用途，把它们做成临时遮蔽设施所用的轻质板材。"
+      ]
+    ],
+    "hard": true,
+    "ipa": "n., adj. /ˈnɑvəl/",
+    "pos": [
+      "n.",
+      "adj."
+    ],
+    "word": "novel"
+  },
+  "observe": {
+    "accent": "美",
+    "detail": "observe 除表示观察、注意到，还可指遵守规定或庆祝特定节日。observe a rule 中的宾语来自规章，observe that 后常接从观察中得出的事实。",
+    "examples": [
+      [
+        "All contractors must observe the same safety rules, including those who enter the building for only a few minutes.",
+        "所有承包商都必须遵守相同的安全规定，即便只进楼几分钟也一样。"
+      ],
+      [
+        "The researchers observed that the birds returned to the same tree shortly after the machinery was switched off.",
+        "研究人员观察到，机器关闭后不久，那些鸟就回到了原来那棵树上。"
+      ]
+    ],
+    "hard": true,
+    "ipa": "v. /əbˈzɝv/",
+    "pos": [
+      "v."
+    ],
+    "word": "observe"
+  },
+  "offer": {
+    "accent": "美",
+    "detail": "offer to do 表示主动提出帮忙，offer someone something 是向某人提供某物。名词可指邀请、报价或特别优惠。",
+    "examples": [
+      [
+        "The shop offered to deliver the desk because it was too large to fit in my car.",
+        "那张书桌太大，放不进我的车里，店家便主动提出可以送货。"
+      ]
+    ],
+    "hard": false,
+    "ipa": "n., v. /ˈɔfɝ/",
+    "pos": [
+      "n.",
+      "v."
+    ],
+    "word": "offer"
+  },
+  "offset": {
+    "accent": "美",
+    "detail": "动词 offset 指一种收益或变化抵消另一种成本、损失或效果，常见于 offset the cost 和 offset a decline in revenue。前后两项作用方向相反，抵消的程度可用 partially 或 fully 交代。",
+    "examples": [
+      [
+        "The savings from repairing the pumps locally partly offset the extra cost of keeping spare parts in stock.",
+        "在本地维修水泵省下的钱，抵消了部分备存零件所增加的成本。"
+      ]
+    ],
+    "hard": true,
+    "ipa": "n. /ˈɔfˌsɛt/ v. /ˌɔfˈsɛt/",
+    "pos": [
+      "n.",
+      "v."
+    ],
+    "word": "offset"
+  },
+  "online": {
+    "accent": "美",
+    "detail": "形容词 online 修饰服务、课程等，表示通过互联网进行。作副词可说 book online。go online 也可指新系统开始投入使用。",
+    "examples": [
+      [
+        "The booking system went online in June, but visitors could still buy tickets at the entrance.",
+        "预订系统六月上线，不过访客仍可以在入口处购票。"
+      ]
+    ],
+    "hard": false,
+    "ipa": "adj., adv. /ˈɔnˌlaɪn/",
+    "pos": [
+      "adj.",
+      "adv."
+    ],
+    "word": "online"
+  },
+  "open": {
+    "accent": "美",
+    "detail": "open 作形容词可表示开放营业、未加限制或愿意考虑，be open to ideas 表示愿意听取想法。open a service 或 open the door 分别表示开办服务和打开门。",
+    "examples": [
+      [
+        "The committee is open to suggestions from residents who will use the new hall every week.",
+        "委员会愿意听取那些每周都会使用新礼堂的居民的意见。"
+      ]
+    ],
+    "hard": false,
+    "ipa": "adj., v. /ˈoʊpən/",
+    "pos": [
+      "adj.",
+      "v."
+    ],
+    "word": "open"
+  },
+  "opinion": {
+    "accent": "美",
+    "detail": "opinion 是个人观点或专业判断，常见结构有 in my opinion、an opinion about something 和 ask for a second opinion。最后一个结构尤其常见于专业咨询。",
+    "examples": [
+      [
+        "The family asked for a second opinion before deciding whether the old house could be safely repaired.",
+        "在决定老房子能否安全修缮之前，这家人又找了一位专业人士咨询。"
+      ]
+    ],
+    "hard": false,
+    "ipa": "n. /əˈpɪnjən/",
+    "pos": [
+      "n."
+    ],
+    "word": "opinion"
+  },
+  "opportunity": {
+    "accent": "美",
+    "detail": "opportunity 通常指做成某事的有利机会，常用 an opportunity to do 或 an opportunity for someone to do。work opportunities 则泛指就业机会。",
+    "examples": [
+      [
+        "The placement gave her an opportunity to see how decisions were made on a busy hospital ward.",
+        "这次实习让她有机会了解，在繁忙的医院病房里，医护人员是怎样作决定的。"
+      ]
+    ],
+    "hard": false,
+    "ipa": "n. /ˌɑpɝˈtunəti/",
+    "pos": [
+      "n."
+    ],
+    "word": "opportunity"
+  },
+  "option": {
+    "accent": "美",
+    "detail": "option 指可以选择的一种方案，have the option of doing 表示可以选择做某事。形容词 optional 表示某项内容由当事人自行决定是否参加或购买。",
+    "examples": [
+      [
+        "Passengers now have the option of receiving their tickets by email instead of printing them at the station.",
+        "乘客现在可以选择用电子邮件收票，省去在车站打印的步骤。"
+      ]
+    ],
+    "hard": false,
+    "ipa": "n. /ˈɑpʃən/",
+    "pos": [
+      "n."
+    ],
+    "word": "option"
+  },
+  "order": {
+    "accent": "美",
+    "detail": "order 作名词可指顺序、订单或命令，作动词可指订购或下令。in order to 后接目的，in order of 后接排列所依据的标准。",
+    "examples": [
+      [
+        "Before delivering the books, staff sorted the orders in order of their collection dates.",
+        "送书之前，工作人员按领书日期给订单排了序。"
+      ]
+    ],
+    "hard": false,
+    "ipa": "n., v. /ˈɔrdɝ/",
+    "pos": [
+      "n.",
+      "v."
+    ],
+    "word": "order"
+  },
+  "overlook": {
+    "accent": "美",
+    "detail": "overlook 可指把重要细节漏掉，也可描写某个地点俯临另一处。a window overlooking the harbor 说的是窗户的朝向和景色，overlook a limitation 则说明判断时漏掉了一个条件。",
+    "examples": [
+      [
+        "The early reports overlooked the fact that several families had submitted more than one response.",
+        "早期报告漏掉了这样一个事实，有几户人家提交了不止一份答卷。"
+      ],
+      [
+        "The small apartment overlooked the harbor, so we could see the fishing boats return before breakfast.",
+        "小公寓可以俯瞰港口，早饭前我们就能看到渔船回港。"
+      ]
+    ],
+    "hard": true,
+    "ipa": "v. /ˌoʊvɚˈlʊk/",
+    "pos": [
+      "v."
+    ],
+    "word": "overlook"
+  },
+  "participant": {
+    "accent": "美",
+    "detail": "participant 指实际参与活动、会议或研究的人，常接 in。相关动词 participate 通常也接 in，名词 participation 指参与这件事。",
+    "examples": [
+      [
+        "Participants in the workshop brought examples of problems they had faced in their own classrooms.",
+        "参加研讨班的人带来了自己在课堂上遇到的实际问题。"
+      ]
+    ],
+    "hard": false,
+    "ipa": "n. /pɑrˈtɪsəpənt/",
+    "pos": [
+      "n."
+    ],
+    "word": "participant"
+  },
+  "particular": {
+    "accent": "美",
+    "detail": "particular 可指某个特定的对象，也可形容人对细节挑剔或有特别要求。in particular 表示尤其是，常从前面所说的一组对象中挑出一项。",
+    "examples": [
+      [
+        "The repairs helped older visitors in particular, because the entrance no longer had a high step.",
+        "维修对老年访客特别有帮助，因为入口处已经没有那级很高的台阶了。"
+      ]
+    ],
+    "hard": false,
+    "ipa": "adj., n. /pɚˈtɪkjələr/",
+    "pos": [
+      "adj.",
+      "n."
+    ],
+    "word": "particular"
+  },
+  "particularly": {
+    "accent": "美",
+    "detail": "particularly 常修饰形容词、动词或其他副词，强调其程度，也可从群体中突出一个具体对象。not particularly 则表示程度并不强。",
+    "examples": [
+      [
+        "The fabric is particularly useful for clothing that has to dry quickly after washing.",
+        "这种面料尤其适合制作洗完后需要快速晾干的衣物。"
+      ]
+    ],
+    "hard": false,
+    "ipa": "adv. /pɚˈtɪkjələrli/",
+    "pos": [
+      "adv."
+    ],
+    "word": "particularly"
+  },
+  "pass": {
+    "accent": "美",
+    "detail": "pass 可指通过考试、经过某地、递交物品或通过法案。名词 a pass 也可指通行证，pass on a message 指转告消息。",
+    "examples": [
+      [
+        "The nurse asked me to pass on a message to patients waiting outside the clinic.",
+        "护士请我把一个消息转告给正在诊所外等候的病人。"
+      ]
+    ],
+    "hard": false,
+    "ipa": "n., v. /pæs/",
+    "pos": [
+      "n.",
+      "v."
+    ],
+    "word": "pass"
+  },
+  "pay": {
+    "accent": "美",
+    "detail": "pay for 后接付费购买的事物，pay attention to 表示把注意力放在某处。名词 pay 指工资报酬，a pay rise 是加薪。",
+    "examples": [
+      [
+        "People who pay for a full year's membership can attend the early morning classes at no extra charge.",
+        "一次付清全年会费的人，可以参加清晨的课程，无需另付费用。"
+      ]
+    ],
+    "hard": false,
+    "ipa": "n., v. /peɪ/",
+    "pos": [
+      "n.",
+      "v."
+    ],
+    "word": "pay"
+  },
+  "per": {
+    "accent": "美",
+    "detail": "per 指按每一单位计算，常用于价格、速率、频次或均值。twice per week 是每周两次，cost per person 表示人均费用。",
+    "examples": [
+      [
+        "The club charges a small fee per visit so that people only pay for the sessions they attend.",
+        "社团按次收取少量费用，参加者只需为自己实际到场的活动付费。"
+      ]
+    ],
+    "hard": false,
+    "ipa": "prep. /ˈpɝ/",
+    "pos": [
+      "prep."
+    ],
+    "word": "per"
+  },
+  "perceive": {
+    "accent": "美",
+    "detail": "perceive 除表示察觉外，常指主观上怎么看待一件事。be perceived as 后接某种形象或性质，perceived risk 说的是人们感受到的风险程度。",
+    "examples": [
+      [
+        "The same delay was perceived as a minor inconvenience by tourists and a serious problem by people who depended on the last train.",
+        "同样的延误在游客看来只是小麻烦，对要靠末班车回家的人来说却成了大问题。"
+      ]
+    ],
+    "hard": true,
+    "ipa": "v. /pɝˈsiv/",
+    "pos": [
+      "v."
+    ],
+    "word": "perceive"
+  },
+  "perform": {
+    "accent": "美",
+    "detail": "perform a task 指执行任务，perform an experiment 指实施实验。人或产品作主语时，perform well 意为表现良好，也可表示登台表演。",
+    "examples": [
+      [
+        "Staff had to perform several checks before the machine could be used by visitors.",
+        "工作人员需要完成几项检查，访客才能使用这台机器。"
+      ]
+    ],
+    "hard": false,
+    "ipa": "v. /pɝˈfɔrm/",
+    "pos": [
+      "v."
+    ],
+    "word": "perform"
+  },
+  "performance": {
+    "accent": "美",
+    "detail": "performance 可指工作、学习或机器的表现，也可指一场演出。academic performance 指学业表现，the performance of a team 指团队表现。",
+    "examples": [
+      [
+        "The quieter room improved students' performance on tasks that required sustained attention.",
+        "对需要长时间集中注意力的任务，较安静的房间让学生表现得更好。"
+      ]
+    ],
+    "hard": false,
+    "ipa": "n. /pɝˈfɔrməns/",
+    "pos": [
+      "n."
+    ],
+    "word": "performance"
+  },
+  "persist": {
+    "accent": "美",
+    "detail": "persist 可表示现象继续存在，也可说某人遇到困难仍坚持。persist in doing 后接反复坚持做的事，persistent delays 指持续发生或反复出现的延误。",
+    "examples": [
+      [
+        "The smell persisted for several days after the source had been removed, because it had already soaked into the old carpet.",
+        "气味的来源移走后，味道仍留了好几天，因为它已经渗进旧地毯里了。"
+      ]
+    ],
+    "hard": true,
+    "ipa": "v. /pɝˈsɪst/",
+    "pos": [
+      "v."
+    ],
+    "word": "persist"
+  },
+  "personal": {
+    "accent": "美",
+    "detail": "personal 指属于个人、与其生活或看法有关的。personal information 是个人信息，personal experience 是亲身经历，personal reasons 常指不便公开细说的私人原因。",
+    "examples": [
+      [
+        "The survey collected information about journeys to work without asking for names or other personal details.",
+        "这次调查收集了上班路途的情况，没有询问姓名或其他个人信息。"
+      ]
+    ],
+    "hard": false,
+    "ipa": "adj. /ˈpɝsɪnəl/",
+    "pos": [
+      "adj."
+    ],
+    "word": "personal"
+  },
+  "perspective": {
+    "accent": "美",
+    "detail": "from someone's perspective 表示从某人的立场或所见范围出发。put a figure into perspective 指给出比较背景，让人明白那个数字有多大或有多重要。",
+    "examples": [
+      [
+        "To put the annual figure into perspective, the report compared it with both the town's population and the number of people who regularly used the service.",
+        "为说明这个年度数字的分量，报告把它和全镇的人口以及经常使用该服务的人数分别作了比较。"
+      ]
+    ],
+    "hard": true,
+    "ipa": "n. /pɝˈspɛktɪv/",
+    "pos": [
+      "n."
+    ],
+    "word": "perspective"
+  },
+  "phenomenon": {
+    "accent": "美",
+    "detail": "phenomenon 指可以观察到的事件、现象或有显著影响的事物。复数用 phenomena，在学术行文中常指有待描述并解释的一类现象。",
+    "examples": [
+      [
+        "The dark patches were first thought to be stains, but similar phenomena had been observed in stone exposed to salt air for decades.",
+        "这些深色斑块最初被当成污渍，不过几十年暴露在含盐空气中的石材也出现过类似现象。"
+      ]
+    ],
+    "hard": true,
+    "ipa": "n. /fəˈnɑməˌnɑn/",
+    "pos": [
+      "n."
+    ],
+    "word": "phenomenon"
+  },
+  "physical": {
+    "accent": "美",
+    "detail": "physical 可指身体方面的，也可指有实体的或物质上的。physical activity 指身体活动，a physical copy 指纸质或其他可触摸的实物副本。",
+    "examples": [
+      [
+        "The archive keeps a physical copy of each map because some details are hard to see on a screen.",
+        "档案馆保留每幅地图的实体副本，因为有些细节在屏幕上不容易看清。"
+      ]
+    ],
+    "hard": false,
+    "ipa": "adj. /ˈfɪzɪkəl/",
+    "pos": [
+      "adj."
+    ],
+    "word": "physical"
+  },
+  "place": {
+    "accent": "美",
+    "detail": "place 是地点、名额或位置，a place on a course 指课程名额。动词 place emphasis on 表示重视，take place 表示事件发生或举行。",
+    "examples": [
+      [
+        "The interview will take place in the same building where applicants submitted their documents.",
+        "面试将在申请人提交材料的同一栋楼里进行。"
+      ]
+    ],
+    "hard": false,
+    "ipa": "n., v. /pleɪs/",
+    "pos": [
+      "n.",
+      "v."
+    ],
+    "word": "place"
+  },
+  "play": {
+    "accent": "美",
+    "detail": "play 可指游戏、演奏、扮演或播放。play a role in 表示在某个过程中起作用，a play 常指一部舞台剧。",
+    "examples": [
+      [
+        "Shade from the trees played an important role in keeping the classrooms cool during summer.",
+        "在夏季让教室保持凉爽这件事上，树荫起了重要作用。"
+      ]
+    ],
+    "hard": false,
+    "ipa": "n., v. /pleɪ/",
+    "pos": [
+      "n.",
+      "v."
+    ],
+    "word": "play"
+  },
+  "point": {
+    "accent": "美",
+    "detail": "名词可指要点、阶段或分数，make a point 是提出一个论点，at this point 是在这一阶段。point out 表示指出值得注意的事实。",
+    "examples": [
+      [
+        "The report points out that a rise in total sales can hide a fall in sales at smaller shops.",
+        "报告指出，总销售额上升可能掩盖小型店铺销售额下降的情况。"
+      ]
+    ],
+    "hard": false,
+    "ipa": "n., v. /pɔɪnt/",
+    "pos": [
+      "n.",
+      "v."
+    ],
+    "word": "point"
+  },
+  "policy": {
+    "accent": "美",
+    "detail": "policy 指机构或政府对某类问题的正式方针或规则，例如 a refund policy。也可指保险合同，如 an insurance policy。",
+    "examples": [
+      [
+        "Under the new policy, customers can return unused items within thirty days of purchase.",
+        "按新规定，顾客能在购买后三十天内退回未使用过的商品。"
+      ]
+    ],
+    "hard": false,
+    "ipa": "n. /ˈpɑləsi/",
+    "pos": [
+      "n."
+    ],
+    "word": "policy"
+  },
+  "pose": {
+    "accent": "美",
+    "detail": "pose a risk、pose a threat 和 pose a challenge 都由带来风险或难题的事物作主语。pose a question 指提出问题，pose as somebody 指冒充某人。",
+    "examples": [
+      [
+        "A missing label posed a problem for the staff because two boxes of samples looked identical.",
+        "有个标签不见了，让工作人员犯了难，因为两盒样品外观看起来完全一样。"
+      ]
+    ],
+    "hard": true,
+    "ipa": "n., v. /poʊz/",
+    "pos": [
+      "n.",
+      "v."
+    ],
+    "word": "pose"
+  },
+  "positive": {
+    "accent": "美",
+    "detail": "positive 可表示积极、有利或肯定，也可指检测结果为阳性。positive feedback 可指正面的反馈，a positive attitude 指积极的态度。",
+    "examples": [
+      [
+        "The repairs had a positive effect on attendance because the sports hall could finally stay open in winter.",
+        "修缮增加了到场活动的人数，因为体育馆终于能在冬天照常开放。"
+      ]
+    ],
+    "hard": false,
+    "ipa": "adj., n. /ˈpɑzətɪv/",
+    "pos": [
+      "adj.",
+      "n."
+    ],
+    "word": "positive"
+  },
+  "possible": {
+    "accent": "美",
+    "detail": "possible 可表示可以做到，也可表示有可能发生。it is possible for someone to do 说明可行性，as soon as possible 指在条件允许时尽早。",
+    "examples": [
+      [
+        "The library made it possible for visitors to return books even when the front desk was closed.",
+        "即使服务台关闭，图书馆也为访客提供了还书的办法。"
+      ]
+    ],
+    "hard": false,
+    "ipa": "adj. /ˈpɑsəbəl/",
+    "pos": [
+      "adj."
+    ],
+    "word": "possible"
+  },
+  "post": {
+    "accent": "美",
+    "detail": "post 可指岗位、邮政或网络帖子。作动词可指邮寄、张贴或在网上发布，post an announcement 即发布一则通知。",
+    "examples": [
+      [
+        "She applied for a post at the museum after it posted an announcement about the vacancy online.",
+        "博物馆在网上发出招聘公告后，她申请了那个岗位。"
+      ]
+    ],
+    "hard": false,
+    "ipa": "n., v. /poʊst/",
+    "pos": [
+      "n.",
+      "v."
+    ],
+    "word": "post"
+  },
+  "potential": {
+    "accent": "美",
+    "detail": "形容词 potential 指潜在的、可能出现的，常修饰 risk、benefit 或 customer。名词表示潜力或实现某种结果的可能性，常用 have the potential to do。",
+    "examples": [
+      [
+        "The old station has the potential to become a community meeting place once the roof is repaired.",
+        "屋顶修好后，旧车站有可能成为社区居民见面活动的场所。"
+      ]
+    ],
+    "hard": false,
+    "ipa": "n., adj. /pəˈtɛnʃəl/",
+    "pos": [
+      "n.",
+      "adj."
+    ],
+    "word": "potential"
+  },
+  "practice": {
+    "accent": "美",
+    "detail": "practice 作名词可指练习、惯例或实际执行，in practice 意为“实际做起来”。美式英语可把 practice 用作动词，后接动名词，如 practice answering questions。",
+    "examples": [
+      [
+        "The interviews gave trainees a chance to put what they had learned into practice.",
+        "这些访谈让受训人员有机会把所学知识用到实际工作中。"
+      ]
+    ],
+    "hard": false,
+    "ipa": "n., v. /ˈpræktəs/",
+    "pos": [
+      "n.",
+      "v."
+    ],
+    "word": "practice"
+  },
+  "precise": {
+    "accent": "美",
+    "detail": "precise 指位置、措辞或数值表述得具体而明确。the exact date 和 a precise description 都强调细节清楚，测量语境中的 precision 还可以特指重复测量之间的一致程度。",
+    "examples": [
+      [
+        "The letter gives a precise description of the route, including the distance between the bridge and the first house on the left.",
+        "这封信把路线交代得很细，其中还写了过桥后到左手第一栋房子的距离。"
+      ]
+    ],
+    "hard": true,
+    "ipa": "adj. /priˈsaɪs/",
+    "pos": [
+      "adj."
+    ],
+    "word": "precise"
+  },
+  "prepare": {
+    "accent": "美",
+    "detail": "prepare for an exam 表示为考试做准备，prepare a report 表示把报告准备出来。prepare someone for something 则指使某人能够应付随后的事情。",
+    "examples": [
+      [
+        "The safety session prepared new employees for situations they might face when working alone.",
+        "安全培训使新员工对独自工作时可能遇到的情况有了准备。"
+      ]
+    ],
+    "hard": false,
+    "ipa": "v. /priˈpɛr/",
+    "pos": [
+      "v."
+    ],
+    "word": "prepare"
+  },
+  "present": {
+    "accent": "美",
+    "detail": "重音在首音节时，形容词可表示目前的或在场的，名词可表示礼物或当下。动词重音在第二音节，常指出示材料、介绍成果或提出问题。",
+    "examples": [
+      [
+        "The organizers will present the findings to the residents who were present at the first meeting.",
+        "组织者会将研究结果介绍给参加了第一次会议的居民。"
+      ]
+    ],
+    "hard": false,
+    "ipa": "adj., n. /ˈprɛzənt/ v. /prɪˈzɛnt/",
+    "pos": [
+      "adj.",
+      "n.",
+      "v."
+    ],
+    "word": "present"
+  },
+  "pressure": {
+    "accent": "美",
+    "detail": "pressure 可指物理压力，也可指时间、工作或舆论带来的压力。under pressure 表示处在压力下，put pressure on 表示给某人或机构施压。",
+    "examples": [
+      [
+        "The delay put pressure on staff who had already promised to finish the work before Friday.",
+        "这次延误给已经承诺周五前完工的员工带来了压力。"
+      ]
+    ],
+    "hard": false,
+    "ipa": "n., v. /ˈprɛʃɝ/",
+    "pos": [
+      "n.",
+      "v."
+    ],
+    "word": "pressure"
+  },
+  "prevent": {
+    "accent": "美",
+    "detail": "prevent someone from doing something 表示阻止某人做某事。prevent an accident 则直接接要防止的事件，名词形式为 prevention。",
+    "examples": [
+      [
+        "A second handrail was fitted to prevent people from losing their balance on the stairs.",
+        "楼梯又装了一道扶手，以防有人上下楼时失去平衡。"
+      ]
+    ],
+    "hard": false,
+    "ipa": "v. /priˈvɛnt/",
+    "pos": [
+      "v."
+    ],
+    "word": "prevent"
+  },
+  "previous": {
+    "accent": "美",
+    "detail": "previous 指前一次、前一阶段或此前存在的。the previous year 要结合所叙述的时间点理解，previous experience 常指已有经验。",
+    "examples": [
+      [
+        "The new term began with a review of what students had covered in the previous course.",
+        "新学期开课时，老师先复习了学生在上一门课中学过的内容。"
+      ]
+    ],
+    "hard": false,
+    "ipa": "adj. /ˈpriviəs/",
+    "pos": [
+      "adj."
+    ],
+    "word": "previous"
+  },
+  "price": {
+    "accent": "美",
+    "detail": "price 是商品或服务的定价，也可指为了获得某结果付出的代价。作动词常见 be priced at，后接具体金额。",
+    "examples": [
+      [
+        "A month of evening classes was priced at less than the cost of a single private lesson.",
+        "一个月夜课的定价，比上一节私人课的费用还低。"
+      ]
+    ],
+    "hard": false,
+    "ipa": "n., v. /praɪs/",
+    "pos": [
+      "n.",
+      "v."
+    ],
+    "word": "price"
+  },
+  "product": {
+    "accent": "美",
+    "detail": "product 通常是生产出来的商品，也可指某一过程的结果。the product of years of work 指多年工作的成果。",
+    "examples": [
+      [
+        "The company recalled the product after finding that some of the containers did not close properly.",
+        "公司发现部分容器不能正常封闭后，召回了这件产品。"
+      ]
+    ],
+    "hard": false,
+    "ipa": "n. /ˈprɑdəkt/",
+    "pos": [
+      "n."
+    ],
+    "word": "product"
+  },
+  "professional": {
+    "accent": "美",
+    "detail": "形容词可指职业上的、由专业人员完成的，或行为符合职业规范。名词 a professional 指以某种技能为业的人。",
+    "examples": [
+      [
+        "The university sought professional advice before adapting the old building for public use.",
+        "大学在把旧楼改作公共场所之前，咨询了专业人士。"
+      ]
+    ],
+    "hard": false,
+    "ipa": "adj., n. /prəˈfɛʃənəl/",
+    "pos": [
+      "adj.",
+      "n."
+    ],
+    "word": "professional"
+  },
+  "program": {
+    "accent": "美",
+    "detail": "美式英语的 program 可指项目、节目、课程安排或电脑程序。英国英语中的 programme 常用于项目和节目，计算机程序通常仍写 program。",
+    "examples": [
+      [
+        "The city started a program that lends basic tools to residents who cannot afford to buy them.",
+        "市里启动了一个项目，把基本工具借给买不起这些工具的居民。"
+      ]
+    ],
+    "hard": false,
+    "ipa": "n., v. /ˈproʊˌɡræm/",
+    "pos": [
+      "n.",
+      "v."
+    ],
+    "word": "program"
+  },
+  "prompt": {
+    "accent": "美",
+    "detail": "作动词时，prompt somebody to do something 指某事促使某人行动。prompt action 或 a prompt reply 中是形容词，表示及时。a writing prompt 是为写作提供的题面或起始提示。",
+    "examples": [
+      [
+        "A drop in foot traffic prompted the shop to stay open later, when office workers were more likely to pass by.",
+        "店前人流量下降，促使店家延长晚间营业时间，因为上班族那时候更有可能路过。"
+      ],
+      [
+        "The prompt arrival of the parts allowed the repair crew to finish the work before the next storm.",
+        "零件及时送达，维修人员赶在下一场暴风雨前完成了工作。"
+      ]
+    ],
+    "hard": true,
+    "ipa": "n., adj., v. /prɑmpt/",
+    "pos": [
+      "n.",
+      "adj.",
+      "v."
+    ],
+    "word": "prompt"
+  },
+  "proportion": {
+    "accent": "美",
+    "detail": "proportion 指部分占整体的比例，也可指两种数量之间的相对关系。a large proportion of 后接所谈的总体，in proportion to 表示两个量按比例变动。",
+    "examples": [
+      [
+        "A growing proportion of the town's income came from weekend visitors, making local shops more dependent on the weather.",
+        "镇上收入中来自周末访客的比例越来越高，当地商店也因此更容易受天气影响。"
+      ],
+      [
+        "The cost of the repairs was divided in proportion to the amount of space each business occupied.",
+        "维修费用按各家企业占用面积的比例分摊。"
+      ]
+    ],
+    "hard": true,
+    "ipa": "n. /prəˈpɔrʃən/",
+    "pos": [
+      "n."
+    ],
+    "word": "proportion"
+  },
+  "prospect": {
+    "accent": "美",
+    "detail": "prospect 指未来有可能发生的事，the prospect of doing 后接正在被考虑或令人期待、担忧的情形。复数 prospects 常用来谈发展前景，如 employment prospects。",
+    "examples": [
+      [
+        "The prospect of losing the only grocery shop prompted residents to organize a weekly delivery service for people without cars.",
+        "想到镇上唯一的杂货店可能关闭，居民便为没有汽车的人组织了每周一次的配送服务。"
+      ]
+    ],
+    "hard": true,
+    "ipa": "n. /ˈprɑspɛkt/",
+    "pos": [
+      "n."
+    ],
+    "word": "prospect"
+  },
+  "protect": {
+    "accent": "美",
+    "detail": "protect A from B 指保护 A 免受 B 的伤害，protect against 可突出需要防范的风险。protection of privacy 指对隐私的保护。",
+    "examples": [
+      [
+        "The containers protect the samples from sudden changes in temperature while they are being transported.",
+        "样品在运输途中装在这些容器里，可以防止温度骤变对它们造成影响。"
+      ]
+    ],
+    "hard": false,
+    "ipa": "v. /prəˈtɛkt/",
+    "pos": [
+      "v."
+    ],
+    "word": "protect"
+  },
+  "prove": {
+    "accent": "美",
+    "detail": "用 prove that 可以说证据证明某一说法成立。prove useful 或 prove to be difficult 表示事情经过实践后显示出某种性质。",
+    "examples": [
+      [
+        "Keeping one spare computer in the classroom proved useful when several students forgot to bring their own.",
+        "有几名学生忘了带电脑，这时在教室备用一台电脑就派上了用场。"
+      ]
+    ],
+    "hard": false,
+    "ipa": "v. /pruv/",
+    "pos": [
+      "v."
+    ],
+    "word": "prove"
+  },
+  "provide": {
+    "accent": "美",
+    "detail": "表示给某人提供所需之物，可用 provide someone with something 或 provide something for someone。be provided with 表示得到相应的供给。",
+    "examples": [
+      [
+        "The center provides older residents with transport to the clinic on two mornings each week.",
+        "中心每周有两个上午为老年居民提供去诊所的交通服务。"
+      ]
+    ],
+    "hard": false,
+    "ipa": "v. /prəˈvaɪd/",
+    "pos": [
+      "v."
+    ],
+    "word": "provide"
+  },
+  "public": {
+    "accent": "美",
+    "detail": "形容词可指面对公众的、属于公共部门的或公开的，public transport 是公共交通。the public 表示公众，in public 表示在公共场合。",
+    "examples": [
+      [
+        "The new path will open to the public after engineers confirm that the riverbank is stable.",
+        "工程师确认河岸稳固后，新步道将向公众开放。"
+      ]
+    ],
+    "hard": false,
+    "ipa": "adj., n. /ˈpəblɪk/",
+    "pos": [
+      "adj.",
+      "n."
+    ],
+    "word": "public"
+  },
+  "purchase": {
+    "accent": "美",
+    "detail": "purchase 比 buy 正式，常用于收据、退款和机构采购。proof of purchase 是购买凭证，make a purchase 则指完成一笔购买。",
+    "examples": [
+      [
+        "Customers need to show proof of purchase before the shop can issue a refund.",
+        "商店需要顾客出示购买凭证，然后才能办理退款。"
+      ]
+    ],
+    "hard": false,
+    "ipa": "n., v. /ˈpɝtʃəs/",
+    "pos": [
+      "n.",
+      "v."
+    ],
+    "word": "purchase"
+  },
+  "put": {
+    "accent": "美",
+    "detail": "put 的过去式和过去分词仍为 put。put off doing 表示推迟，put up with 指忍受，put emphasis on 表示把重点放在某项内容上。",
+    "examples": [
+      [
+        "They put off making a final decision until the repair costs could be estimated more accurately.",
+        "他们把最后决定推迟了，等维修费用能估得更准再作决定。"
+      ]
+    ],
+    "hard": false,
+    "ipa": "v. /pʊt/",
+    "pos": [
+      "v."
+    ],
+    "word": "put"
+  },
+  "quality": {
+    "accent": "美",
+    "detail": "quality 作不可数名词时常指质量或水准，如 air quality 与 quality of life。作可数名词时指某种品质，如 the qualities of a good teacher。",
+    "examples": [
+      [
+        "The project improved the quality of the drinking water in villages that had relied on shallow wells.",
+        "这个项目改善了那些原先依赖浅井供水的村庄的饮水水质。"
+      ]
+    ],
+    "hard": false,
+    "ipa": "n. /ˈkwɑləti/",
+    "pos": [
+      "n."
+    ],
+    "word": "quality"
+  },
+  "raise": {
+    "accent": "美",
+    "detail": "raise 是及物动词，可以提高价格、举起手、提出问题、筹款或抚养孩子。它的主语通常是实施动作的人或机构。",
+    "examples": [
+      [
+        "The notice raised a question about how visitors would pay once the ticket office had closed.",
+        "这则通知带出了一个问题，也就是售票处关门后，游客该怎么付款。"
+      ]
+    ],
+    "hard": false,
+    "ipa": "v., n. /reɪz/",
+    "pos": [
+      "v.",
+      "n."
+    ],
+    "word": "raise"
+  },
+  "range": {
+    "accent": "美",
+    "detail": "a range of 可以指一系列或多种选择，within the range of 接所处区间。range from A to B 指范围从 A 到 B，常用于比较价格、题材或年龄。",
+    "examples": [
+      [
+        "The tasks range from putting books back on the shelves to helping visitors search the online catalogue.",
+        "这些任务包括把书放回书架，也包括帮访客查找网上书目等工作。"
+      ]
+    ],
+    "hard": false,
+    "ipa": "n., v. /ˈreɪndʒ/",
+    "pos": [
+      "n.",
+      "v."
+    ],
+    "word": "range"
+  },
+  "rate": {
+    "accent": "美",
+    "detail": "rate 可指发生率、速度、费率或比率，unemployment rate 是失业率。作动词可指评分或评价，如 rate a service as excellent。",
+    "examples": [
+      [
+        "The failure rate fell after workers began checking each batch of parts before it left the factory.",
+        "员工开始在零件出厂前逐批检查以后，故障率下降了。"
+      ]
+    ],
+    "hard": false,
+    "ipa": "n., v. /reɪt/",
+    "pos": [
+      "n.",
+      "v."
+    ],
+    "word": "rate"
+  },
+  "rather": {
+    "accent": "美",
+    "detail": "rather 可表示“相当”，如 rather difficult。would rather do 表示更愿意做，rather than 后面的成分与前文构成选择或偏好关系。",
+    "examples": [
+      [
+        "Several families would rather share a car for short trips than pay for a second vehicle.",
+        "有几户家庭出短途时更愿意共用一辆车，省下购置第二辆车的钱。"
+      ]
+    ],
+    "hard": false,
+    "ipa": "adv. /ˈræðɝ/",
+    "pos": [
+      "adv."
+    ],
+    "word": "rather"
+  },
+  "reach": {
+    "accent": "美",
+    "detail": "reach 直接接到达的地方或达到的水平，也可说 reach a decision。within reach 表示够得着或有望实现，out of reach 则表示超出可及范围。",
+    "examples": [
+      [
+        "The two departments reached an agreement after they reviewed the new timetable together.",
+        "两个部门共同审阅新时间表后达成了一致。"
+      ]
+    ],
+    "hard": false,
+    "ipa": "v., n. /ritʃ/",
+    "pos": [
+      "v.",
+      "n."
+    ],
+    "word": "reach"
+  },
+  "readily": {
+    "accent": "美",
+    "detail": "readily available 表示容易获得，readily distinguish 表示容易辨别。readily admit 或 readily agree 中，readily 指当事人痛快地承认或同意。",
+    "examples": [
+      [
+        "Fresh water was readily available near the coast, but walkers had to carry their own supplies on the inland section of the route.",
+        "沿海一带很容易取得淡水，徒步路线到了内陆那一段，就得自己带水了。"
+      ],
+      [
+        "The designers readily admitted that the first version was too heavy for users to carry up a flight of stairs.",
+        "设计人员坦率承认，第一版太重，用户很难把它搬上一段楼梯。"
+      ]
+    ],
+    "hard": true,
+    "ipa": "adv. /ˈrɛdəli/",
+    "pos": [
+      "adv."
+    ],
+    "word": "readily"
+  },
+  "receive": {
+    "accent": "美",
+    "detail": "receive 强调收到、接到或接受到某事物，常接 information、a payment 或 treatment。receive something from someone 会把来源一并交代清楚。",
+    "examples": [
+      [
+        "Applicants who meet the first deadline will receive a decision before the summer holidays.",
+        "在第一批截止日期前提交申请的人，会在暑假前收到结果。"
+      ]
+    ],
+    "hard": false,
+    "ipa": "v. /rəˈsiv/",
+    "pos": [
+      "v."
+    ],
+    "word": "receive"
+  },
+  "recent": {
+    "accent": "美",
+    "detail": "recent 指距现在或文中叙事时间点不远的，常见于 recent studies 和 in recent years。副词 recently 可与现在完成时或一般过去时搭配，取决于叙述方式。",
+    "examples": [
+      [
+        "Recent repairs have made the path easier to use after rain, especially for people pushing bicycles.",
+        "最近的修缮使这条路在雨后更好走了，推自行车的人尤其方便。"
+      ]
+    ],
+    "hard": false,
+    "ipa": "adj. /ˈrisənt/",
+    "pos": [
+      "adj."
+    ],
+    "word": "recent"
+  },
+  "reduce": {
+    "accent": "美",
+    "detail": "reduce A by B 交代减少的量，reduce A to B 交代降到的值。reduce the risk of 接某个风险，用于说明措施可能带来的效应。",
+    "examples": [
+      [
+        "Switching off the lights in unused rooms reduced the building's evening electricity use by a fifth.",
+        "关掉无人使用的房间里的灯，使整座楼晚间的用电量减少了五分之一。"
+      ]
+    ],
+    "hard": false,
+    "ipa": "v. /rɪˈdus/",
+    "pos": [
+      "v."
+    ],
+    "word": "reduce"
+  },
+  "reflect": {
+    "accent": "美",
+    "detail": "reflect light 指反射光线，reflect a change 或 an attitude 指把变化或态度表现出来。reflect on an experience 则是回顾并思考一段经历。",
+    "examples": [
+      [
+        "The updated timetable reflects the growing number of students who travel from outside the city.",
+        "新课表反映出从市外来上课的学生越来越多。"
+      ]
+    ],
+    "hard": false,
+    "ipa": "v. /rɪˈflɛkt/",
+    "pos": [
+      "v."
+    ],
+    "word": "reflect"
+  },
+  "refrain": {
+    "accent": "美",
+    "detail": "refrain from doing 指有意克制自己不做某事，常出现在正式通知、礼貌要求和叙事中。名词 refrain 可指歌曲反复出现的一段，也可指反复被人提起的一句话。",
+    "examples": [
+      [
+        "Visitors were asked to refrain from opening the display cases, even when the objects looked sturdy enough to handle.",
+        "即使展品看起来够结实、似乎拿起来也没事，参观者仍被要求不要打开玻璃展柜。"
+      ]
+    ],
+    "hard": true,
+    "ipa": "v., n. /rɪˈfreɪn/",
+    "pos": [
+      "v.",
+      "n."
+    ],
+    "word": "refrain"
+  },
+  "regard": {
+    "accent": "美",
+    "detail": "用 regard A as B 表示把 A 看作 B。with regard to 常用来引出谈论的事项，in this regard 指“在这方面”。",
+    "examples": [
+      [
+        "Many chefs regard a sharp knife as the most useful tool in the kitchen.",
+        "许多厨师认为，一把锋利的刀是厨房里最实用的工具。"
+      ]
+    ],
+    "hard": false,
+    "ipa": "n., v. /rɪˈɡɑrd/",
+    "pos": [
+      "n.",
+      "v."
+    ],
+    "word": "regard"
+  },
+  "region": {
+    "accent": "美",
+    "detail": "region 指范围大致明确的区域，也可指身体的一处部位。regional 是形容词，regional differences 表示不同地区间的差异。",
+    "examples": [
+      [
+        "Rainfall varies considerably across the region, so farming methods differ from one valley to another.",
+        "这片地区各地降雨量差别很大，因此不同山谷的耕作办法也各不相同。"
+      ]
+    ],
+    "hard": false,
+    "ipa": "n. /ˈridʒən/",
+    "pos": [
+      "n."
+    ],
+    "word": "region"
+  },
+  "regulate": {
+    "accent": "美",
+    "detail": "regulate 可以指用规则管理某个行业，也可指把温度、流量、速度控制在一定范围内。regulation 可指调节的过程，也可指一条规章。",
+    "examples": [
+      [
+        "The roof panels help regulate indoor temperature by letting warm air escape in summer.",
+        "屋顶的板件能让热空气在夏季排出去，从而帮助调节室内温度。"
+      ]
+    ],
+    "hard": true,
+    "ipa": "v. /ˈrɛɡjəˌleɪt/",
+    "pos": [
+      "v."
+    ],
+    "word": "regulate"
+  },
+  "reinforce": {
+    "accent": "美",
+    "detail": "reinforce 可指加固实体也可指强化已有观念或规律。reinforce an argument 指增加支持论点的依据，reinforce a stereotype 指加深已有的刻板印象。",
+    "examples": [
+      [
+        "Publishing only photographs of crowded platforms reinforced the impression that the whole railway was under strain.",
+        "只刊登站台拥挤的照片，使人更觉得整条铁路的运力都很紧张。"
+      ],
+      [
+        "Steel rods were inserted to reinforce the wall before the upper floors were reopened to visitors.",
+        "楼上向访客重新开放前，施工人员嵌入钢筋来加固墙体。"
+      ]
+    ],
+    "hard": true,
+    "ipa": "v. /ˌriɪnˈfɔrs/",
+    "pos": [
+      "v."
+    ],
+    "word": "reinforce"
+  },
+  "relationship": {
+    "accent": "美",
+    "detail": "relationship 指人与人之间的关系，也可指因素之间的联系。the relationship between A and B 需要交代双方，a relationship with someone 指与某人的关系。",
+    "examples": [
+      [
+        "The article examines the relationship between night-time temperatures and the flowering dates of several fruit trees.",
+        "文章探讨了夜间气温与几种果树开花日期之间的关系。"
+      ]
+    ],
+    "hard": false,
+    "ipa": "n. /riˈleɪʃənˌʃɪp/",
+    "pos": [
+      "n."
+    ],
+    "word": "relationship"
+  },
+  "reluctant": {
+    "accent": "美",
+    "detail": "reluctant 指态度上不大愿意或有顾虑，常接 to do。reluctance to do 是相应的名词结构。文章接着交代缘由时，往往能看出是对结果不确定，还是行动会带来代价。",
+    "examples": [
+      [
+        "Some residents were reluctant to report leaks because previous complaints had led to repairs that blocked the entrance for weeks.",
+        "一些住户不太愿意报漏水，因为以前反映过问题，结果维修把入口堵了好几个星期。"
+      ]
+    ],
+    "hard": true,
+    "ipa": "adj. /riˈləktənt/",
+    "pos": [
+      "adj."
+    ],
+    "word": "reluctant"
+  },
+  "remain": {
+    "accent": "美",
+    "detail": "remain 后可直接接形容词或少数表身份、状态的名词，表示保持原状。something remains to be done 表示某事还有待完成。",
+    "examples": [
+      [
+        "Water remained in the lower fields for several days after the storm had passed.",
+        "暴风雨过后，较低处的田地还积了好几天水。"
+      ]
+    ],
+    "hard": false,
+    "ipa": "v. /riˈmeɪn/",
+    "pos": [
+      "v."
+    ],
+    "word": "remain"
+  },
+  "render": {
+    "accent": "美",
+    "detail": "render A B 是把 A 变成某种状态，B 可以是 unusable、unnecessary 或 ineffective 等形容词。render an image 指生成图像或画面，render a phrase into English 指把词句译成英语。",
+    "examples": [
+      [
+        "A change in the survey software rendered the two sets of results difficult to compare, since the response categories no longer matched.",
+        "问卷软件更改后，两批结果变得难以比较，因为答案的分组已经对不上了。"
+      ]
+    ],
+    "hard": true,
+    "ipa": "v. /ˈrɛndɚ/",
+    "pos": [
+      "v."
+    ],
+    "word": "render"
+  },
+  "replace": {
+    "accent": "美",
+    "detail": "replace A with B 表示把 A 换成 B，B replaces A 则由替代者作主语。replacement 可以指更换行为，也可以指替代物。",
+    "examples": [
+      [
+        "The council replaced the metal seats with wooden benches that were more comfortable in cold weather.",
+        "地方议会把金属座椅换成了木长凳，天气冷时坐起来更舒服。"
+      ]
+    ],
+    "hard": false,
+    "ipa": "v. /ˌriˈpleɪs/",
+    "pos": [
+      "v."
+    ],
+    "word": "replace"
+  },
+  "report": {
+    "accent": "美",
+    "detail": "a report on 是关于某事的报告，report that 用于报道或陈述消息。研究中 participants reported doing something 指参与者自述有过某种行为。",
+    "examples": [
+      [
+        "Several participants reported sleeping better after they stopped checking work messages at night.",
+        "几位参与者说，晚上不再查看工作消息后，他们睡得更好了。"
+      ]
+    ],
+    "hard": false,
+    "ipa": "n., v. /riˈpɔrt/",
+    "pos": [
+      "n.",
+      "v."
+    ],
+    "word": "report"
+  },
+  "require": {
+    "accent": "美",
+    "detail": "require 可接所需的资源或条件，也可用 require someone to do 表示要求某人做某事。be required to do 常用于说明规定。",
+    "examples": [
+      [
+        "All applicants are required to provide the name of someone who can confirm their work experience.",
+        "所有申请人都必须提供一位能证实其工作经历的联系人姓名。"
+      ]
+    ],
+    "hard": false,
+    "ipa": "v. /rɪˈkwaɪr/",
+    "pos": [
+      "v."
+    ],
+    "word": "require"
+  },
+  "research": {
+    "accent": "美",
+    "detail": "research 常作不可数名词，do research on 表示就某个问题做研究。作动词时可直接接研究对象，如 research local history。",
+    "examples": [
+      [
+        "The students researched the history of the railway station before recording interviews with former workers.",
+        "学生在给以前的铁路职工录制访谈之前，先研究了这座车站的历史。"
+      ]
+    ],
+    "hard": false,
+    "ipa": "n., v. /rɪˈsɝtʃ/",
+    "pos": [
+      "n.",
+      "v."
+    ],
+    "word": "research"
+  },
+  "reserve": {
+    "accent": "美",
+    "detail": "reserve 可表示预订或留待某个目的，reserve judgment 指先保留判断，等看过更多材料再作结论。名词可指储备或保护区，in reserve 表示留作备用。",
+    "examples": [
+      [
+        "The committee reserved judgment on the scheme until it had seen maintenance costs from the first year of operation.",
+        "委员会打算先看运作第一年的维护成本，再评价这项方案。"
+      ],
+      [
+        "Two sets of equipment were kept in reserve in case the main units failed during the trial.",
+        "另留了两套设备备用，以防试运行期间主设备发生故障。"
+      ]
+    ],
+    "hard": true,
+    "ipa": "n., v. /riˈzɝv/",
+    "pos": [
+      "n.",
+      "v."
+    ],
+    "word": "reserve"
+  },
+  "resort": {
+    "accent": "美",
+    "detail": "resort to 后接名词或动名词，表示在其他办法行不通时转而采用某个办法，常含不得已的意味。as a last resort 表示最后的选择，度假胜地则用名词 a resort。",
+    "examples": [
+      [
+        "When the printed schedules ran out, the staff resorted to writing departure times on a board beside the entrance.",
+        "纸质时刻表发完后，工作人员只好把发车时间写在入口旁的一块板上。"
+      ]
+    ],
+    "hard": true,
+    "ipa": "n., v. /rɪˈzɔrt/",
+    "pos": [
+      "n.",
+      "v."
+    ],
+    "word": "resort"
+  },
+  "resource": {
+    "accent": "美",
+    "detail": "resource 指可供使用的物资、资金、信息或设施，复数常见于 natural resources 和 learning resources。a valuable resource for 指某个群体可利用的重要资源。",
+    "examples": [
+      [
+        "The archive is a valuable resource for families who want to find out where their relatives once lived.",
+        "想查清亲属过去住在哪里的家庭，可以利用这家档案馆的重要资料。"
+      ]
+    ],
+    "hard": false,
+    "ipa": "n. /ˈrisɔrs/",
+    "pos": [
+      "n."
+    ],
+    "word": "resource"
+  },
+  "restrict": {
+    "accent": "美",
+    "detail": "restrict A to B 指把某种活动、数量或资格限定在 B 的范围内，restrictions on 后接受限的事情。restriction 往往可以说清楚具体边界，例如时段、对象或数量上限。",
+    "examples": [
+      [
+        "To protect nesting birds, the reserve restricted access to the eastern shore during the first weeks of spring.",
+        "为保护正在筑巢的鸟类，保护区在初春的几周里限制游客进入东岸。"
+      ]
+    ],
+    "hard": true,
+    "ipa": "v. /riˈstrɪkt/",
+    "pos": [
+      "v."
+    ],
+    "word": "restrict"
+  },
+  "result": {
+    "accent": "美",
+    "detail": "as a result 承接前文，说明接下来的结果。result in 后接产生的后果，result from 后接已有结果的起因。",
+    "examples": [
+      [
+        "The drop in cancellations resulted from a change that allowed patients to move their appointments online.",
+        "取消预约的次数减少了，因为新的安排允许病人在线改期。"
+      ]
+    ],
+    "hard": false,
+    "ipa": "n., v. /rɪˈzʌlt/",
+    "pos": [
+      "n.",
+      "v."
+    ],
+    "word": "result"
+  },
+  "retain": {
+    "accent": "美",
+    "detail": "retain 表示把已有的人、物或能力继续留住，如 retain staff、retain moisture、retain the original meaning。在改造或改写的语境里，常指某项原有特征延续下来。",
+    "examples": [
+      [
+        "The translation retains the informal tone of the original letter, even though some of its longest sentences have been split in two.",
+        "虽然原信里有些最长的句子被拆成了两句，译文仍保留了原来随意的语气。"
+      ]
+    ],
+    "hard": true,
+    "ipa": "v. /riˈteɪn/",
+    "pos": [
+      "v."
+    ],
+    "word": "retain"
+  },
+  "reveal": {
+    "accent": "美",
+    "detail": "reveal 表示使原先不明显或不知道的事情显露出来。reveal a pattern 常指资料经过比较后显现出规律，reveal that 接具体结果。",
+    "examples": [
+      [
+        "A closer look at the records revealed that most delays occurred on the same two bus routes.",
+        "进一步查看记录发现，大多数延误都发生在同两条公交线路上。"
+      ]
+    ],
+    "hard": false,
+    "ipa": "v. /riˈvil/",
+    "pos": [
+      "v."
+    ],
+    "word": "reveal"
+  },
+  "right": {
+    "accent": "美",
+    "detail": "right 可表示正确、右边或正好，名词 a right 可指受承认的权利。have the right to do 表示有权做某事，right away 表示立刻。",
+    "examples": [
+      [
+        "Residents have the right to see how the money collected for repairs has been spent.",
+        "居民有权查阅为维修募集的资金是怎样花掉的。"
+      ]
+    ],
+    "hard": false,
+    "ipa": "n., adj., adv. /raɪt/",
+    "pos": [
+      "n.",
+      "adj.",
+      "adv."
+    ],
+    "word": "right"
+  },
+  "rise": {
+    "accent": "美",
+    "detail": "rise 作动词时不接直接宾语，常指价格、数量或温度自行上升，过去式是 rose，过去分词是 risen。名词常用 a rise in。",
+    "examples": [
+      [
+        "The number of applications rose sharply when the college began offering the course online.",
+        "学院开始在线开设这门课后，申请人数大幅增加。"
+      ]
+    ],
+    "hard": false,
+    "ipa": "n., v. /raɪz/",
+    "pos": [
+      "n.",
+      "v."
+    ],
+    "word": "rise"
+  },
+  "risk": {
+    "accent": "美",
+    "detail": "名词 risk 常用 the risk of doing 或 be at risk of。作动词时可以接名词，也可以接动名词，risk losing something 指冒失去某物的风险。",
+    "examples": [
+      [
+        "By leaving the files on a shared computer, the volunteers risked losing records they could not replace.",
+        "志愿者把文件留在公用电脑上，有可能丢失那些无法补回的记录。"
+      ]
+    ],
+    "hard": false,
+    "ipa": "n., v. /ˈrɪsk/",
+    "pos": [
+      "n.",
+      "v."
+    ],
+    "word": "risk"
+  },
+  "role": {
+    "accent": "美",
+    "detail": "role 可以指一个人在团队里的职责，也可指事物所发挥的作用。play a role in 常用于说明某个因素怎样参与了一个过程。",
+    "examples": [
+      [
+        "Local radio played a role in keeping fishing crews informed when the weather changed suddenly.",
+        "天气突变时，当地广播帮助出海作业的渔民及时了解情况。"
+      ]
+    ],
+    "hard": false,
+    "ipa": "n. /ˈroʊl/",
+    "pos": [
+      "n."
+    ],
+    "word": "role"
+  },
+  "run": {
+    "accent": "美",
+    "detail": "run 可指跑步，也可指运营机构、执行程序或以某方向延伸。run out of something 表示用完某物，in the long run 表示从长远看。",
+    "examples": [
+      [
+        "The small team that runs the center often runs out of space when two groups meet at once.",
+        "负责运营中心的人手不多，两个小组同时开会时，场地常常不够用。"
+      ]
+    ],
+    "hard": false,
+    "ipa": "n., v. /ˈrən/",
+    "pos": [
+      "n.",
+      "v."
+    ],
+    "word": "run"
+  },
+  "save": {
+    "accent": "美",
+    "detail": "save 可指节省、救助或存储。save money on heating 是节省供暖费，save a file to a folder 是把文件保存到文件夹。",
+    "examples": [
+      [
+        "The reminder saved us a second trip because we brought the missing document with us the first time.",
+        "提醒让我们第一次去时就带齐了原本遗漏的文件，省得再跑一趟。"
+      ]
+    ],
+    "hard": false,
+    "ipa": "v. /seɪv/",
+    "pos": [
+      "v."
+    ],
+    "word": "save"
+  },
+  "science": {
+    "accent": "美",
+    "detail": "science 可泛指以观察、证据和检验为基础的科学，也可指个别学科。social sciences 是社会科学，a science museum 是科学博物馆。",
+    "examples": [
+      [
+        "The science museum invited visitors to test how the shape of a blade changed the speed of a toy windmill.",
+        "科学博物馆邀请参观者试验，看看叶片形状如何影响玩具风车的转动速度。"
+      ]
+    ],
+    "hard": false,
+    "ipa": "n. /ˈsaɪəns/",
+    "pos": [
+      "n."
+    ],
+    "word": "science"
+  },
+  "scope": {
+    "accent": "美",
+    "detail": "scope 指研究、工作或规则覆盖的范围，within the scope of 表示落在所管的范围之内。scope for improvement 指还有改进余地，这里的 scope 说的是可利用的空间。",
+    "examples": [
+      [
+        "The second round of interviews fell outside the scope of the original study, which had been limited to families with school-age children.",
+        "第二轮访谈超出了最初的研究范围，因为原来只调查有学龄儿童的家庭。"
+      ],
+      [
+        "The review found scope for reducing waste by allowing stores to return unopened boxes to suppliers.",
+        "评估发现，允许门店把未开封的货箱退给供应商，还有减少浪费的空间。"
+      ]
+    ],
+    "hard": true,
+    "ipa": "n. /skoʊp/",
+    "pos": [
+      "n."
+    ],
+    "word": "scope"
+  },
+  "secure": {
+    "accent": "美",
+    "detail": "作形容词可指牢固、稳妥或安全。作动词可表示设法取得资金、许可或名额，也可指把物体固定好。secure funding 与 secure the cover 的宾语分别决定它是“争取到”还是“固定”。",
+    "examples": [
+      [
+        "The group secured enough funding to rent a room for a year, giving volunteers a place to store the equipment between sessions.",
+        "小组筹到了够租一年房间的资金，志愿者在各次活动之间就有地方存放设备了。"
+      ]
+    ],
+    "hard": true,
+    "ipa": "adj., v. /sɪkˈjʊr/",
+    "pos": [
+      "adj.",
+      "v."
+    ],
+    "word": "secure"
+  },
+  "seek": {
+    "accent": "美",
+    "detail": "seek advice、seek help 指寻求建议或帮助。正式表达中，seek to do 表示试图达成某个目标，过去式和过去分词都是 sought。",
+    "examples": [
+      [
+        "The program seeks to make part-time study possible for people who cannot leave their jobs.",
+        "这个项目力求让无法辞去工作的人也能以非全日制方式学习。"
+      ]
+    ],
+    "hard": false,
+    "ipa": "v. /sik/",
+    "pos": [
+      "v."
+    ],
+    "word": "seek"
+  },
+  "sense": {
+    "accent": "美",
+    "detail": "名词可指感官、感受或词义。make sense 表示说得通，make sense of 是弄懂难以理解的内容，a sense of belonging 指归属感。",
+    "examples": [
+      [
+        "The map helped visitors make sense of the old factory, where rooms had been added at different times.",
+        "老厂房的房间是在不同年代陆续增建的，这张图帮助访客弄清了厂房布局。"
+      ]
+    ],
+    "hard": false,
+    "ipa": "n., v. /sɛns/",
+    "pos": [
+      "n.",
+      "v."
+    ],
+    "word": "sense"
+  },
+  "service": {
+    "accent": "美",
+    "detail": "service 可指服务、机构服务体系或公交班次，例如 health services 和 the last bus service。作动词 service a machine 表示对机器做定期检修。",
+    "examples": [
+      [
+        "Bus services on the lower road were suspended until the river returned to its normal level.",
+        "河水退到正常水位以前，地势较低那条路上的公交线路暂停运营。"
+      ]
+    ],
+    "hard": false,
+    "ipa": "n., v. /ˈsɝvəs/",
+    "pos": [
+      "n.",
+      "v."
+    ],
+    "word": "service"
+  },
+  "set": {
+    "accent": "美",
+    "detail": "set 可指设置、制定或把某物放好，set a target 是设定目标。set up 表示建立或布置，set aside 表示为某个用途预留。",
+    "examples": [
+      [
+        "The college set aside one room for students who had nowhere quiet to take online exams.",
+        "学院留出了一间房，给找不到安静地方参加网上考试的学生使用。"
+      ]
+    ],
+    "hard": false,
+    "ipa": "n., v. /sɛt/",
+    "pos": [
+      "n.",
+      "v."
+    ],
+    "word": "set"
+  },
+  "several": {
+    "accent": "美",
+    "detail": "several 表示好几个，直接修饰复数可数名词。several of the participants 则是从已知的一群参与者中选取其中几位。",
+    "examples": [
+      [
+        "Several of the volunteers had repaired bicycles before and showed the others how to check the brakes.",
+        "有几名志愿者以前修过自行车，便给其他人示范怎样检查刹车。"
+      ]
+    ],
+    "hard": false,
+    "ipa": "det., pron. /ˈsɛvɝəl/",
+    "pos": [
+      "det.",
+      "pron."
+    ],
+    "word": "several"
+  },
+  "share": {
+    "accent": "美",
+    "detail": "share 作名词可指份额、股份或占比，a share of the cost 指费用中的一部分。动词 share something with someone 表示与某人共享、分担或分享。",
+    "examples": [
+      [
+        "The cost of maintaining the garden was shared by the five families who used it.",
+        "维护花园的费用由使用花园的五户人家分摊。"
+      ]
+    ],
+    "hard": false,
+    "ipa": "n., v. /ʃɛr/",
+    "pos": [
+      "n.",
+      "v."
+    ],
+    "word": "share"
+  },
+  "shift": {
+    "accent": "美",
+    "detail": "shift from A to B 描写重心、态度或做法的转变。名词也可指轮班所对应的一段工作时间，如 a night shift。",
+    "examples": [
+      [
+        "As the sun moved west, the shadow of the tower shifted across the square.",
+        "随着太阳西移，塔的影子从广场的一边移到了另一边。"
+      ]
+    ],
+    "hard": false,
+    "ipa": "n., v. /ʃɪft/",
+    "pos": [
+      "n.",
+      "v."
+    ],
+    "word": "shift"
+  },
+  "show": {
+    "accent": "美",
+    "detail": "show somebody how to do something 指示范或说明做法，show that 则常用来陈述数据支持的结论。名词可指演出或展览。",
+    "examples": [
+      [
+        "The records show that people borrowed fewer umbrellas when the return box was moved away from the station entrance.",
+        "记录显示，归还箱移离车站入口以后，借伞的人变少了。"
+      ]
+    ],
+    "hard": false,
+    "ipa": "n., v. /ʃoʊ/",
+    "pos": [
+      "n.",
+      "v."
+    ],
+    "word": "show"
+  },
+  "sign": {
+    "accent": "美",
+    "detail": "sign 作名词可指标牌、迹象或符号，a sign of recovery 是好转的迹象。动词 sign a contract 是签合同，sign up for 是报名参加。",
+    "examples": [
+      [
+        "A sign near the entrance explains how to sign up for a guided tour of the old station.",
+        "入口旁的标牌说明了怎样报名参加旧车站的导览。"
+      ]
+    ],
+    "hard": false,
+    "ipa": "n., v. /saɪn/",
+    "pos": [
+      "n.",
+      "v."
+    ],
+    "word": "sign"
+  },
+  "similar": {
+    "accent": "美",
+    "detail": "similar to 后接相似的对象，similar in 后接相似的方面。similarity between 可用于说明两者共有的特征。",
+    "examples": [
+      [
+        "The two routes are similar in length, but the one along the canal is easier to follow at night.",
+        "两条路线长度相近，但夜里走运河边那条更容易辨认方向。"
+      ]
+    ],
+    "hard": false,
+    "ipa": "adj. /ˈsɪməlɝ/",
+    "pos": [
+      "adj."
+    ],
+    "word": "similar"
+  },
+  "since": {
+    "accent": "美",
+    "detail": "since 接时间点时表示从那时起，描述延续到当前的情况时常与现在完成时连用。作连词也可表示“既然”或“由于”，需要结合句意判定。",
+    "examples": [
+      [
+        "The station has been much quieter since the city limited parking near the main entrance.",
+        "市里限制车站正门附近停车之后，车站一直安静了许多。"
+      ],
+      [
+        "Since the entrance was closed, we took the footpath around the side of the building.",
+        "由于入口关着，我们沿楼侧的小路绕了过去。"
+      ]
+    ],
+    "hard": false,
+    "ipa": "prep., conj., adv. /sɪns/",
+    "pos": [
+      "prep.",
+      "conj.",
+      "adv."
+    ],
+    "word": "since"
+  },
+  "skill": {
+    "accent": "美",
+    "detail": "skill 既可指一项具体技能，也可指做某事的熟练程度。develop practical skills 表示培养实践技能，communication skills 是沟通能力。",
+    "examples": [
+      [
+        "The workshop teaches practical skills that help students explain their ideas in front of a group.",
+        "研讨班教授实用技巧，帮助学生在人群面前清楚说明自己的想法。"
+      ]
+    ],
+    "hard": false,
+    "ipa": "n. /skɪl/",
+    "pos": [
+      "n."
+    ],
+    "word": "skill"
+  },
+  "social": {
+    "accent": "美",
+    "detail": "social 与社会、群体交往或人际活动有关。social skills 是交往技能，social changes 是社会变化，social events 是供人交往的活动。",
+    "examples": [
+      [
+        "The club gave new students a social setting in which they could meet people outside their own classes.",
+        "这个社团给新生提供了一个交往场合，让他们能认识自己班级以外的人。"
+      ]
+    ],
+    "hard": false,
+    "ipa": "adj. /ˈsoʊʃəl/",
+    "pos": [
+      "adj."
+    ],
+    "word": "social"
+  },
+  "society": {
+    "accent": "美",
+    "detail": "society 可指社会总体，也可指围绕某种目标成立的社团。modern society 是现代社会，a historical society 是研究或保护地方历史的团体。",
+    "examples": [
+      [
+        "The historical society recorded interviews with former dock workers before they left the area.",
+        "地方历史协会在昔日的码头工人搬离当地之前，为他们录制了访谈。"
+      ]
+    ],
+    "hard": false,
+    "ipa": "n. /səˈsaɪəti/",
+    "pos": [
+      "n."
+    ],
+    "word": "society"
+  },
+  "sophisticated": {
+    "accent": "美",
+    "detail": "sophisticated 可形容系统、工具或方法复杂精密，也可形容人的品位、判断力或经验较为成熟。sophisticated readers 通常能够理解复杂论证，sophisticated equipment 则强调设备水平。",
+    "examples": [
+      [
+        "The survey used a sophisticated method to separate the effects of age and income, which often vary together.",
+        "年龄和收入常常一起变化，这项调查采用了一种较精细的方法来区分二者各自的影响。"
+      ]
+    ],
+    "hard": true,
+    "ipa": "adj. /səˈfɪstəˌkeɪtɪd/",
+    "pos": [
+      "adj."
+    ],
+    "word": "sophisticated"
+  },
+  "sound": {
+    "accent": "美",
+    "detail": "sound 作名词是声音，sound like 表示听起来像。形容词 sound 可指稳固、可靠或有充分理由，如 sound advice。",
+    "examples": [
+      [
+        "It sounded like a simple repair, but the engineer said the whole wall was no longer sound.",
+        "这听起来像一次简单的维修，但工程师说整面墙已不再稳固。"
+      ]
+    ],
+    "hard": false,
+    "ipa": "n., adj., v. /saʊnd/",
+    "pos": [
+      "n.",
+      "adj.",
+      "v."
+    ],
+    "word": "sound"
+  },
+  "source": {
+    "accent": "美",
+    "detail": "名词指消息、材料、收入等的来源，a source of income 即收入来源。source materials from local suppliers 中，动词表示从本地供应商处采购原料。",
+    "examples": [
+      [
+        "The article is based on several sources, including letters written by people who worked in the factory.",
+        "这篇文章依据多种资料写成，其中包括工厂职工写过的信件。"
+      ]
+    ],
+    "hard": false,
+    "ipa": "n., v. /sɔrs/",
+    "pos": [
+      "n.",
+      "v."
+    ],
+    "word": "source"
+  },
+  "space": {
+    "accent": "美",
+    "detail": "space 可指容纳人或物的空间，也可指宇宙空间。a parking space 是一个车位，space out the chairs 表示将椅子间隔摆放。",
+    "examples": [
+      [
+        "Moving the shelves against the wall created enough space for a table where visitors could examine the maps.",
+        "把书架移到墙边以后，腾出的地方够放一张桌子，访客可以在桌上查看地图。"
+      ]
+    ],
+    "hard": false,
+    "ipa": "n., v. /speɪs/",
+    "pos": [
+      "n.",
+      "v."
+    ],
+    "word": "space"
+  },
+  "specific": {
+    "accent": "美",
+    "detail": "specific 可指具体而明确的，也可指为某一用途或某个群体特设的。be specific to 表示某项情况是某个对象或领域特有的。",
+    "examples": [
+      [
+        "The recipe names a specific type of rice because its grains stay separate when cooked.",
+        "食谱指定了一种米，因为这种米煮熟后米粒仍然分明。"
+      ]
+    ],
+    "hard": false,
+    "ipa": "adj. /spəˈsɪfɪk/",
+    "pos": [
+      "adj."
+    ],
+    "word": "specific"
+  },
+  "spot": {
+    "accent": "美",
+    "detail": "spot 可指小斑点或某处地点，on the spot 表示当场、就地。动词 spot 指突然看见或从复杂情况中认出某事。",
+    "examples": [
+      [
+        "The fisherman spotted a change in the color of the water near the mouth of the river.",
+        "渔民注意到河口附近的水颜色变了。"
+      ]
+    ],
+    "hard": false,
+    "ipa": "n., v. /spɑt/",
+    "pos": [
+      "n.",
+      "v."
+    ],
+    "word": "spot"
+  },
+  "state": {
+    "accent": "美",
+    "detail": "名词表示状态、州或国家，in a good state of repair 表示保养得不错。动词 state 指明确陈述，state a reason 或 state that 在正式文本中很常见。",
+    "examples": [
+      [
+        "The letter states that the building must remain open while the repairs take place.",
+        "信中明确写道，维修期间大楼必须保持开放。"
+      ]
+    ],
+    "hard": false,
+    "ipa": "n., v. /steɪt/",
+    "pos": [
+      "n.",
+      "v."
+    ],
+    "word": "state"
+  },
+  "statement": {
+    "accent": "美",
+    "detail": "statement 可指正式声明、对事实或观点的陈述，也可指银行账单。make a statement 和 a statement about 是常见搭配。",
+    "examples": [
+      [
+        "In a statement released on Monday, the council said the bridge would reopen after safety checks.",
+        "地方议会在周一发布的声明中表示，这座桥将于安全检查通过后重新开放。"
+      ]
+    ],
+    "hard": false,
+    "ipa": "n. /ˈsteɪtmənt/",
+    "pos": [
+      "n."
+    ],
+    "word": "statement"
+  },
+  "stem": {
+    "accent": "美",
+    "detail": "名词 stem 可指植物的茎或词干。stem from 表示后果源于某个起因。stem a rise in prices 等及物用法则表示阻止增长势头，两种动词用法由是否跟 from 区分。",
+    "examples": [
+      [
+        "Many of the complaints stemmed from a misunderstanding about when the new tickets expired.",
+        "许多投诉源于人们对新票有效期限的误解。"
+      ],
+      [
+        "The temporary ban on large vehicles helped stem the decline in air quality near the school.",
+        "暂时禁止大型车辆通行，有助于遏制学校附近空气质量的下降。"
+      ]
+    ],
+    "hard": true,
+    "ipa": "n., v. /stɛm/",
+    "pos": [
+      "n.",
+      "v."
+    ],
+    "word": "stem"
+  },
+  "stick": {
+    "accent": "美",
+    "detail": "stick 可指棍、条状物，动词可指粘贴、卡住或坚持。stick to a plan 表示按计划行事，get stuck 指被困住或某事无法往下推进。",
+    "examples": [
+      [
+        "Once the group had agreed on a budget, it tried to stick to it even when prices rose.",
+        "小组一旦商定了预算，即使价格上涨，也尽量按原预算执行。"
+      ]
+    ],
+    "hard": false,
+    "ipa": "n., v. /stɪk/",
+    "pos": [
+      "n.",
+      "v."
+    ],
+    "word": "stick"
+  },
+  "still": {
+    "accent": "美",
+    "detail": "still 作副词可表示状态继续，也可在让步之后表示某事仍成立。形容词 still 表示静止的，stand still 即站着不动。",
+    "examples": [
+      [
+        "The room is small, but it still attracts more evening visitors than any other part of the library.",
+        "这间屋不大，但晚上到访的人数仍超过图书馆的其他区域。"
+      ]
+    ],
+    "hard": false,
+    "ipa": "adv., adj. /stɪl/",
+    "pos": [
+      "adv.",
+      "adj."
+    ],
+    "word": "still"
+  },
+  "strategy": {
+    "accent": "美",
+    "detail": "strategy 指为达到目的而采用的整体做法，常见结构有 a strategy for reducing costs 和 a strategy to attract customers。",
+    "examples": [
+      [
+        "The goalkeeper changed her strategy after noticing that most of the shots went to the left.",
+        "守门员发现大多数射门都偏左以后，调整了自己的应对策略。"
+      ]
+    ],
+    "hard": false,
+    "ipa": "n. /ˈstrætədʒi/",
+    "pos": [
+      "n."
+    ],
+    "word": "strategy"
+  },
+  "stress": {
+    "accent": "美",
+    "detail": "名词可指精神压力或重音。动词 stress a point 表示强调观点，stress a syllable 表示重读一个音节。",
+    "examples": [
+      [
+        "The editor stressed that the source of each photograph had to be recorded before publication.",
+        "编辑强调，刊发以前必须记录每张照片的来源。"
+      ]
+    ],
+    "hard": false,
+    "ipa": "n., v. /strɛs/",
+    "pos": [
+      "n.",
+      "v."
+    ],
+    "word": "stress"
+  },
+  "struggle": {
+    "accent": "美",
+    "detail": "struggle to do 表示费力地尝试完成某事，struggle with 后接令人吃力的人、问题或任务。名词可指一个持续而艰难的过程。",
+    "examples": [
+      [
+        "Some students struggled to join online discussions because their internet connections were unreliable.",
+        "一些学生上网不稳定，很难参加在线讨论。"
+      ]
+    ],
+    "hard": false,
+    "ipa": "n., v. /ˈstrəɡəl/",
+    "pos": [
+      "n.",
+      "v."
+    ],
+    "word": "struggle"
+  },
+  "study": {
+    "accent": "美",
+    "detail": "作动词可表示学习某门学科或细致地研究某个问题。作名词时，a study of 指一项研究，a course of study 指学习的课程体系。",
+    "examples": [
+      [
+        "A study of graduates found that many changed careers within five years of leaving college.",
+        "一项毕业生调查发现，许多人在离开大学后五年内转行了。"
+      ]
+    ],
+    "hard": false,
+    "ipa": "n., v. /ˈstədi/",
+    "pos": [
+      "n.",
+      "v."
+    ],
+    "word": "study"
+  },
+  "subject": {
+    "accent": "美",
+    "detail": "名词 subject 可指题目、学科或研究对象。be subject to change 中作形容词，表示可能变动，be subject to approval 则表示尚须得到批准。subject A to B 作动词，表示让 A 经受 B 或把 A 置于规则 B 之下，动词读音重在第二音节。",
+    "examples": [
+      [
+        "The advertised opening hours are subject to change if repairs take longer than the owner expects.",
+        "如果维修比业主预想的更费时间，已公布的营业时间可能调整。"
+      ],
+      [
+        "Before using the material in a roof, the team subjected it to repeated cycles of heating and cooling.",
+        "把材料用于屋顶以前，团队使它反复经历升温和冷却。"
+      ]
+    ],
+    "hard": true,
+    "ipa": "n., adj. /ˈsʌbdʒɪkt/ v. /səbˈdʒɛkt/",
+    "pos": [
+      "n.",
+      "adj.",
+      "v."
+    ],
+    "word": "subject"
+  },
+  "substantial": {
+    "accent": "美",
+    "detail": "substantial 可形容数量、规模、影响或所需投入达到相当大的程度。a substantial increase 是较大幅度的增长，substantial evidence 指分量较足的证据。",
+    "examples": [
+      [
+        "Although the equipment had been donated, making the room suitable for daily use still required a substantial investment.",
+        "设备是别人捐的，但要把房间改到能日常使用的程度，仍需投入一大笔钱。"
+      ]
+    ],
+    "hard": true,
+    "ipa": "adj. /səbˈstænʃəl/",
+    "pos": [
+      "adj."
+    ],
+    "word": "substantial"
+  },
+  "substitute": {
+    "accent": "美",
+    "detail": "substitute A for B 表示用 A 取代 B，A 是替代物。a substitute for B 也以 B 表示被替换的对象。相应地，replace B with A 把需要换掉的 B 放在前面。",
+    "examples": [
+      [
+        "The designers substituted recycled paper for plastic where the packaging did not need to resist moisture.",
+        "包装无需防潮的部分，设计人员用再生纸替代了塑料。"
+      ],
+      [
+        "For people recovering from an injury, an exercise bike can be a useful substitute for outdoor cycling.",
+        "对伤后恢复的人来说，健身车可以用来替代户外骑车。"
+      ]
+    ],
+    "hard": true,
+    "ipa": "n., v. /ˈsəbstəˌtut/",
+    "pos": [
+      "n.",
+      "v."
+    ],
+    "word": "substitute"
+  },
+  "subtle": {
+    "accent": "美",
+    "detail": "subtle 常形容差异、迹象或表达很细微，需要观察才看得出来。a subtle shift 可指逐渐发生、起初不易察觉的变化。词中的 b 不发音。",
+    "examples": [
+      [
+        "The recordings reveal a subtle shift in the way older speakers pronounce the word when they are talking informally.",
+        "录音显示，年长的人随意交谈时，这个词的读法会发生一种不易察觉的变化。"
+      ]
+    ],
+    "hard": true,
+    "ipa": "adj. /ˈsʌtəl/",
+    "pos": [
+      "adj."
+    ],
+    "word": "subtle"
+  },
+  "such": {
+    "accent": "美",
+    "detail": "such 可以用来指这种类别或加强程度。such as 后接具体例子，such a useful service 中，a 位于 such 后面。",
+    "examples": [
+      [
+        "Free services such as tool lending can be particularly valuable to people living on their own.",
+        "借用工具这类免费服务，对独居者可能格外有用。"
+      ]
+    ],
+    "hard": false,
+    "ipa": "det., pron. /ˈsətʃ/",
+    "pos": [
+      "det.",
+      "pron."
+    ],
+    "word": "such"
+  },
+  "suffer": {
+    "accent": "美",
+    "detail": "suffer from 后可接疾病、缺乏的条件或持续的问题，直接接宾语时常说 suffer damage、suffer a loss。主语可以是人，也可以是组织或地区。",
+    "examples": [
+      [
+        "The gardens suffered serious damage after floodwater covered the lower paths for several days.",
+        "洪水淹没低处步道数日后，花园遭到了严重破坏。"
+      ]
+    ],
+    "hard": false,
+    "ipa": "v. /ˈsəfɝ/",
+    "pos": [
+      "v."
+    ],
+    "word": "suffer"
+  },
+  "sufficient": {
+    "accent": "美",
+    "detail": "sufficient 表示在某个目的或条件下已经足够。sufficient for 后接用途，sufficient to 后接能做到的事，insufficient 表示低于所需水平。",
+    "examples": [
+      [
+        "The grant was sufficient to replace the damaged windows, but it did not cover the cost of repairs to the roof.",
+        "这笔拨款足以更换损坏的窗户，但付不起修屋顶的费用。"
+      ]
+    ],
+    "hard": true,
+    "ipa": "adj. /səˈfɪʃənt/",
+    "pos": [
+      "adj."
+    ],
+    "word": "sufficient"
+  },
+  "suggest": {
+    "accent": "美",
+    "detail": "提议做事可用 suggest doing 或 suggest that someone do something。在 The results suggest that… 中，动词表示现有结果提示一种解释。",
+    "examples": [
+      [
+        "The results suggest that people are willing to walk farther when the route has shade and places to rest.",
+        "结果表明，当路上有阴凉处和休息点时，人们愿意把路多走一段。"
+      ]
+    ],
+    "hard": false,
+    "ipa": "v. /səˈdʒɛst/",
+    "pos": [
+      "v."
+    ],
+    "word": "suggest"
+  },
+  "supply": {
+    "accent": "美",
+    "detail": "名词可指供应量、供应渠道或备用物资，如 a supply of clean water。动词常用 supply A with B，表示向 A 供应 B。",
+    "examples": [
+      [
+        "The farm supplies two local schools with vegetables throughout most of the year.",
+        "这家农场在一年中的大部分时间里为当地两所学校供应蔬菜。"
+      ]
+    ],
+    "hard": false,
+    "ipa": "n., v. /səˈplaɪ/",
+    "pos": [
+      "n.",
+      "v."
+    ],
+    "word": "supply"
+  },
+  "support": {
+    "accent": "美",
+    "detail": "support 可以表示赞成、资助、提供帮助或支撑重量。support a proposal 是支持提议，evidence in support of a claim 是支持某项主张的证据。",
+    "examples": [
+      [
+        "Several businesses supported the reading program by paying for books and lending space for events.",
+        "几家企业出资购买图书，又借出场地举办活动，以此支持阅读项目。"
+      ]
+    ],
+    "hard": false,
+    "ipa": "n., v. /səˈpɔrt/",
+    "pos": [
+      "n.",
+      "v."
+    ],
+    "word": "support"
+  },
+  "survey": {
+    "accent": "美",
+    "detail": "名词指调查，常见于 a survey of residents。动词可以表示调查一组人，也可表示勘察地形、查看某一区域。",
+    "examples": [
+      [
+        "A survey of local residents found that most supported repairing the old path before building a second one.",
+        "一项居民调查发现，大多数人赞成先修好原有小路，再开辟第二条。"
+      ]
+    ],
+    "hard": false,
+    "ipa": "n. /ˈsɝveɪ/ v. /sɚˈveɪ/",
+    "pos": [
+      "n.",
+      "v."
+    ],
+    "word": "survey"
+  },
+  "sustain": {
+    "accent": "美",
+    "detail": "sustain 可指长期维持活动或变化，如 sustain growth 和 sustain learners' attention。sustain an injury 或 sustain damage 则表示遭受损伤，具体含义由宾语决定。",
+    "examples": [
+      [
+        "The center struggled to sustain its evening classes after the initial funding ended.",
+        "最初的一笔资助用完后，中心很难继续开办晚课。"
+      ],
+      [
+        "Several trees sustained damage during the storm, but their roots remained firmly in the ground.",
+        "几棵树在暴风雨中受损，树根仍牢牢扎在地里。"
+      ]
+    ],
+    "hard": true,
+    "ipa": "v. /səˈsteɪn/",
+    "pos": [
+      "v."
+    ],
+    "word": "sustain"
+  },
+  "system": {
+    "accent": "美",
+    "detail": "system 指相互配合的一组部分，也可指办理事务的办法。a transport system 是交通系统，a system for ordering parts 是订购零件的机制。",
+    "examples": [
+      [
+        "The new delivery system shows staff where each package is and when it is likely to arrive.",
+        "新配送系统能让工作人员看到每件包裹的位置和预计到达时间。"
+      ]
+    ],
+    "hard": false,
+    "ipa": "n. /ˈsɪstəm/",
+    "pos": [
+      "n."
+    ],
+    "word": "system"
+  },
+  "take": {
+    "accent": "美",
+    "detail": "take 可接课程、药物、交通工具或某个动作，搭配不同，意思随之变化。take part in 指参加，take into account 指考虑，take over 指接手。",
+    "examples": [
+      [
+        "The new manager took over the program in April and took its limited budget into account when planning the summer events.",
+        "新负责人四月接手项目，在安排夏季活动时考虑了预算有限这一情况。"
+      ]
+    ],
+    "hard": false,
+    "ipa": "v. /teɪk/",
+    "pos": [
+      "v."
+    ],
+    "word": "take"
+  },
+  "task": {
+    "accent": "美",
+    "detail": "task 是需要完成的一项具体工作，常与 carry out、complete 搭配。be tasked with doing 表示被指派做某事。",
+    "examples": [
+      [
+        "The team was tasked with sorting hundreds of photographs before the exhibition opened.",
+        "这个团队受命在展览开幕前把数百张照片分类整理好。"
+      ]
+    ],
+    "hard": false,
+    "ipa": "n., v. /ˈtæsk/",
+    "pos": [
+      "n.",
+      "v."
+    ],
+    "word": "task"
+  },
+  "technology": {
+    "accent": "美",
+    "detail": "technology 可指实用技术总称，也可用 a technology 或 technologies 指具体技术。digital technology 指数字技术，advances in technology 指技术进步。",
+    "examples": [
+      [
+        "New imaging technology has allowed restorers to read parts of the manuscript that once seemed invisible.",
+        "新的成像技术让修复人员看清了手稿中原本难以辨认的部分。"
+      ]
+    ],
+    "hard": false,
+    "ipa": "n. /tɛkˈnɑlədʒi/",
+    "pos": [
+      "n."
+    ],
+    "word": "technology"
+  },
+  "tend": {
+    "accent": "美",
+    "detail": "tend to do 表示一般倾向，适用于有一定规律、仍允许例外的情形。tendency 是名词，常见于 have a tendency to do。",
+    "examples": [
+      [
+        "Passengers tend to use the first ticket machine they see, even when another one is free nearby.",
+        "即使旁边还有空闲的售票机，乘客也往往使用自己看到的第一台。"
+      ]
+    ],
+    "hard": false,
+    "ipa": "v. /ˈtɛnd/",
+    "pos": [
+      "v."
+    ],
+    "word": "tend"
+  },
+  "term": {
+    "accent": "美",
+    "detail": "term 可指学期、任期、术语或条款，in the long term 指从长期看，in terms of 用于限定评价的角度。动词 term A B 指正式给 A 一个称呼。",
+    "examples": [
+      [
+        "In terms of cost, repairing the existing classrooms made more sense than constructing a new building.",
+        "就成本而言，修缮现有教室比另建一栋楼更合理。"
+      ]
+    ],
+    "hard": false,
+    "ipa": "n., v. /tɝm/",
+    "pos": [
+      "n.",
+      "v."
+    ],
+    "word": "term"
+  },
+  "threshold": {
+    "accent": "美",
+    "detail": "threshold 可以指门槛，也指某种效果开始发生、某项规则开始适用或一类资格得以划定的界限。below the threshold 表示低于界限，reach a threshold 表示到达临界值。",
+    "examples": [
+      [
+        "Households just below the income threshold qualified for the same payment as families with much lower earnings.",
+        "收入刚低于门槛的家庭，也能领到与收入低得多的家庭等额的补助。"
+      ]
+    ],
+    "hard": true,
+    "ipa": "n. /ˈθrɛʃhoʊld/",
+    "pos": [
+      "n."
+    ],
+    "word": "threshold"
+  },
+  "thus": {
+    "accent": "美",
+    "detail": "thus 在较正式的行文中表示因此，常用于从前因推出结果。也可以用 thus doing 把随之产生的结果接在同一句里。",
+    "examples": [
+      [
+        "The library brought both records into one database, thus making the history of each building easier to trace.",
+        "图书馆将两份记录并入同一个数据库，因此每栋建筑的历史都更容易查找。"
+      ]
+    ],
+    "hard": false,
+    "ipa": "adv. /ˈðəs/",
+    "pos": [
+      "adv."
+    ],
+    "word": "thus"
+  },
+  "tool": {
+    "accent": "美",
+    "detail": "tool 可以是手工工具，也可以是达成某个目的的方法、软件或材料。a tool for doing 常用来说明用途。",
+    "examples": [
+      [
+        "The map is a useful tool for planning journeys through stations that have several different exits.",
+        "在出入口较多的车站规划行走路线时，这张图很实用。"
+      ]
+    ],
+    "hard": false,
+    "ipa": "n. /tul/",
+    "pos": [
+      "n."
+    ],
+    "word": "tool"
+  },
+  "trace": {
+    "accent": "美",
+    "detail": "trace 可表示循着证据找来源，trace A back to B 指把 A 追溯到 B。a trace of 指少量痕迹，leave no trace 表示没有留下可辨认的迹象。",
+    "examples": [
+      [
+        "The maintenance team traced the fault to a loose connection hidden behind the wall of the oldest room.",
+        "维修组顺着线索找到了故障原因，是最旧那间房的墙后有一处连接松动。"
+      ]
+    ],
+    "hard": true,
+    "ipa": "n., v. /treɪs/",
+    "pos": [
+      "n.",
+      "v."
+    ],
+    "word": "trace"
+  },
+  "traditional": {
+    "accent": "美",
+    "detail": "traditional 描述沿袭已久的习俗、材料或做法。traditionally 可在叙述中提示某种做法过去一贯如此，tradition 则指传统本身。",
+    "examples": [
+      [
+        "The builders used traditional materials to repair the roof so that it would match the other houses in the street.",
+        "工匠用传统材料修缮屋顶，让它与街上其他房子的风格一致。"
+      ]
+    ],
+    "hard": false,
+    "ipa": "adj. /trəˈdɪʃənəl/",
+    "pos": [
+      "adj."
+    ],
+    "word": "traditional"
+  },
+  "training": {
+    "accent": "美",
+    "detail": "training 泛指有计划的职业、技能或体能训练，通常作为不可数名词。a training session 指一次培训，on-the-job training 指在岗培训。",
+    "examples": [
+      [
+        "The new system reduced errors only after staff had received enough training to use it confidently.",
+        "员工经过充分培训、能熟练使用新系统以后，出错次数才减少。"
+      ]
+    ],
+    "hard": false,
+    "ipa": "n. /ˈtreɪnɪŋ/",
+    "pos": [
+      "n."
+    ],
+    "word": "training"
+  },
+  "treat": {
+    "accent": "美",
+    "detail": "treat a patient 指为病人治疗，treat someone with respect 指以尊重的态度对待某人。treat A as B 表示把 A 当作 B，名词 a treat 可指一次特意享受的好事。",
+    "examples": [
+      [
+        "The museum treats the recordings as historical documents and stores them beside the original letters.",
+        "博物馆把这些录音当作历史文献，与原始信件一起保存。"
+      ]
+    ],
+    "hard": false,
+    "ipa": "n., v. /trit/",
+    "pos": [
+      "n.",
+      "v."
+    ],
+    "word": "treat"
+  },
+  "trigger": {
+    "accent": "美",
+    "detail": "trigger 表示触发某个反应或一连串后果，常用 trigger a response、trigger an investigation、a trigger for change。这个词突出触发的时点，有时后果由原先积累的许多因素共同造成。",
+    "examples": [
+      [
+        "A small increase in the river's level triggered the alarm because water was already close to the top of the barrier.",
+        "河水此前已接近防洪挡板顶部，水位只小幅上升就触发了警报。"
+      ]
+    ],
+    "hard": true,
+    "ipa": "n., v. /ˈtrɪɡɝ/",
+    "pos": [
+      "n.",
+      "v."
+    ],
+    "word": "trigger"
+  },
+  "turn": {
+    "accent": "美",
+    "detail": "turn into 表示转变成，turn out 表示结果是，turn down 可表示拒绝或调低。名词 take turns 表示轮流做。",
+    "examples": [
+      [
+        "What looked like a smooth stone turned out to contain the imprint of a small leaf.",
+        "那块看起来光滑的石头里，原来留着一片小叶子的印痕。"
+      ]
+    ],
+    "hard": false,
+    "ipa": "n., v. /tɝn/",
+    "pos": [
+      "n.",
+      "v."
+    ],
+    "word": "turn"
+  },
+  "underlie": {
+    "accent": "美",
+    "detail": "underlie 指某个问题、假设或机制处在表面现象背后。其过去式是 underlay，过去分词是 underlain。underlying causes、underlying assumptions 分别指深层原因和隐含假设。",
+    "examples": [
+      [
+        "A shortage of storage space underlies several of the problems that the store initially blamed on careless staff.",
+        "店里起初认为几项问题是员工不够细心造成的，背后的一个原因其实是仓储空间不足。"
+      ]
+    ],
+    "hard": true,
+    "ipa": "v. /ˌəndɝˈlaɪ/",
+    "pos": [
+      "v."
+    ],
+    "word": "underlie"
+  },
+  "undermine": {
+    "accent": "美",
+    "detail": "undermine 常指逐步削弱支撑某事物的基础。undermine trust、undermine confidence in 或 undermine a claim，分别表示侵蚀信任、动摇信心和削弱论断的可信度。",
+    "examples": [
+      [
+        "The discovery that several figures had been counted twice undermined confidence in the report's main conclusion.",
+        "人们发现有些数字被重复计入，对报告主要结论的信心也随之下降。"
+      ]
+    ],
+    "hard": true,
+    "ipa": "v. /ˌʌndɚˈmaɪn/",
+    "pos": [
+      "v."
+    ],
+    "word": "undermine"
+  },
+  "undertake": {
+    "accent": "美",
+    "detail": "undertake a task 指承担一项工作，undertake to do 指承诺做某事。过去式是 undertook，过去分词是 undertaken。大型研究、审查和义务常作它的宾语。",
+    "examples": [
+      [
+        "The library undertook to digitize the recordings on condition that the families would allow public access to them.",
+        "图书馆同意承担录音的数字化工作，条件是这些家庭允许公众查阅录音。"
+      ]
+    ],
+    "hard": true,
+    "ipa": "v. /ˌʌndɚˈteɪk/",
+    "pos": [
+      "v."
+    ],
+    "word": "undertake"
+  },
+  "use": {
+    "accent": "美",
+    "detail": "名词 use 的词尾为 /s/，动词词尾为 /z/。used to do 指过去经常做，be used to doing 指习惯于做，be used to do 则表示被用来完成某事。",
+    "examples": [
+      [
+        "I used to keep spare furniture in this room, but it is now used to teach evening classes.",
+        "我过去在这间屋里放备用家具，如今这间屋已经用来上晚课了。"
+      ]
+    ],
+    "hard": false,
+    "ipa": "n. /jus/ v. /juz/",
+    "pos": [
+      "n.",
+      "v."
+    ],
+    "word": "use"
+  },
+  "valid": {
+    "accent": "美",
+    "detail": "valid 可指票证或身份凭证仍然有效，也可指论证、理由或检测具有成立的依据。valid for 常接适用时长或人群，valid until 给出有效期的终点。",
+    "examples": [
+      [
+        "The tickets were valid for the whole weekend, even though visitors had chosen a particular time for the guided tour.",
+        "尽管访客已选定导览的具体时段，门票在整个周末都有效。"
+      ],
+      [
+        "The authors raised a valid concern about whether responses from one school could represent students from the whole city.",
+        "作者提出了一项有根据的担忧，即仅凭一所学校的作答能否代表全市学生。"
+      ]
+    ],
+    "hard": true,
+    "ipa": "adj. /ˈvælɪd/",
+    "pos": [
+      "adj."
+    ],
+    "word": "valid"
+  },
+  "value": {
+    "accent": "美",
+    "detail": "value 可指物品的价值、评价的标准或一个数值，复数 values 还可指价值观。动词 value something 表示看重或珍惜。",
+    "examples": [
+      [
+        "Residents valued the garden because it gave them a quiet place to sit close to home.",
+        "居民珍视那座花园，因为在离家不远的地方就有个能安静坐一会儿的去处。"
+      ]
+    ],
+    "hard": false,
+    "ipa": "n., v. /ˈvælju/",
+    "pos": [
+      "n.",
+      "v."
+    ],
+    "word": "value"
+  },
+  "various": {
+    "accent": "美",
+    "detail": "various 强调种类多样，修饰复数名词。for various reasons 指出于多种原因，a variety of 可作为相近的名词结构。",
+    "examples": [
+      [
+        "The same fabric is used for various purposes, from making school bags to covering outdoor seats.",
+        "同一种布料有多种用途，从制作书包到给户外座椅做罩子都可以。"
+      ]
+    ],
+    "hard": false,
+    "ipa": "adj. /ˈvɛriəs/",
+    "pos": [
+      "adj."
+    ],
+    "word": "various"
+  },
+  "vary": {
+    "accent": "美",
+    "detail": "vary from A to B 强调范围，vary with 或 vary according to 说明随某个条件而不同，vary in 接发生差别的方面。",
+    "examples": [
+      [
+        "The time needed to finish the course varies according to how much experience each student has.",
+        "完成课程所需的时间随每名学生已有经验的多少而不同。"
+      ]
+    ],
+    "hard": false,
+    "ipa": "v. /ˈvɛri/",
+    "pos": [
+      "v."
+    ],
+    "word": "vary"
+  },
+  "verify": {
+    "accent": "美",
+    "detail": "verify 指通过查对材料或重新测试来核实某项说法。verify the figures 常查数字能否对上，verify someone's identity 则确认某人确实是所声称的身份，verification 指核验过程。",
+    "examples": [
+      [
+        "The editors verified the date of the photograph by comparing the shop signs in the background with old street directories.",
+        "编辑通过把照片背景里的商店招牌与旧街道名录相互比对，核实了照片的拍摄日期。"
+      ]
+    ],
+    "hard": true,
+    "ipa": "v. /ˈvɛrəˌfaɪ/",
+    "pos": [
+      "v."
+    ],
+    "word": "verify"
+  },
+  "view": {
+    "accent": "美",
+    "detail": "名词可指景色或看法，in my view 意为“在我看来”。view A as B 是把 A 视为 B，point of view 强调观察或评价的立场。",
+    "examples": [
+      [
+        "Some residents view the market as a meeting place as well as a place to buy fresh food.",
+        "一些居民觉得，市场既是购买新鲜食材的地方，也是大家碰面的场所。"
+      ]
+    ],
+    "hard": false,
+    "ipa": "n., v. /vju/",
+    "pos": [
+      "n.",
+      "v."
+    ],
+    "word": "view"
+  },
+  "vulnerable": {
+    "accent": "美",
+    "detail": "vulnerable 表示容易受到损害或影响，常用 vulnerable to 后接风险。a vulnerable group 强调群体处境，the most vulnerable parts of the system 指系统中最容易出问题的部分。",
+    "examples": [
+      [
+        "The older houses were especially vulnerable to prolonged flooding because water could enter through gaps beneath the doors.",
+        "老房子尤其容易受持续洪水侵害，因为水能从门底的缝隙流进去。"
+      ]
+    ],
+    "hard": true,
+    "ipa": "adj. /ˈvʌlnɚəbəl/",
+    "pos": [
+      "adj."
+    ],
+    "word": "vulnerable"
+  },
+  "waste": {
+    "accent": "美",
+    "detail": "waste 作名词可指废弃物或浪费，形容某事白白耗费时间可以说 a waste of time。动词常见 waste time doing something。",
+    "examples": [
+      [
+        "The market reduced food waste by selling boxes of fruit that was too ripe to store overnight.",
+        "市场把熟得不能再放过夜的水果装箱卖出，从而减少了食物浪费。"
+      ]
+    ],
+    "hard": false,
+    "ipa": "n., v. /weɪst/",
+    "pos": [
+      "n.",
+      "v."
+    ],
+    "word": "waste"
+  },
+  "weight": {
+    "accent": "美",
+    "detail": "weight 指重量、体重，也可指评价时的分量。lose weight 表示减轻体重，give weight to 指在判断时重视某种证据或观点。",
+    "examples": [
+      [
+        "The panel gave more weight to evidence collected over a full year than to comments made on a single day.",
+        "与同一天收集到的意见相比，评审小组更看重整年收集的证据。"
+      ]
+    ],
+    "hard": false,
+    "ipa": "n. /weɪt/",
+    "pos": [
+      "n."
+    ],
+    "word": "weight"
+  },
+  "whether": {
+    "accent": "美",
+    "detail": "whether 引出“是否”这一尚待确定的问题，也可连接两个备选项。在介词后以及 whether to do 结构里常用 whether。",
+    "examples": [
+      [
+        "The decision depends on whether enough people sign up to cover the cost of hiring the hall.",
+        "这个决定要看报名人数能不能多到足以支付租用礼堂的费用。"
+      ]
+    ],
+    "hard": false,
+    "ipa": "conj. /ˈwɛðɚ/",
+    "pos": [
+      "conj."
+    ],
+    "word": "whether"
+  },
+  "while": {
+    "accent": "美",
+    "detail": "while 可表示两件事同时发生，也可把两个对象或情况并列比较。名词 a while 指一段时间，for a while 表示一会儿。",
+    "examples": [
+      [
+        "While the main entrance is being repaired, visitors can enter through the door beside the café.",
+        "正门维修期间，访客可以从咖啡馆旁边的门进入。"
+      ],
+      [
+        "Some readers borrowed books for a whole month, while others brought them back after a day.",
+        "有些读者一借就是一个月，也有人只借一天就还了。"
+      ]
+    ],
+    "hard": false,
+    "ipa": "conj., n. /waɪl/",
+    "pos": [
+      "conj.",
+      "n."
+    ],
+    "word": "while"
+  },
+  "within": {
+    "accent": "美",
+    "detail": "within 表示处于某个时间、距离或范围以内。within two days 的意思是不超过两天，within walking distance 表示在步行可及的距离内。",
+    "examples": [
+      [
+        "Most residents live within walking distance of the new station, so the council kept its car park small.",
+        "大多数居民从住处步行就能到新车站，因此地方议会只安排了一个小停车场。"
+      ]
+    ],
+    "hard": false,
+    "ipa": "prep., adv. /wɪˈðɪn/",
+    "pos": [
+      "prep.",
+      "adv."
+    ],
+    "word": "within"
+  },
+  "work": {
+    "accent": "美",
+    "detail": "work 作不可数名词可指工作或任务，作为作品时可用复数 works。动词 work 还可表示设备运行或办法奏效，work out 可指算出或设法解决。",
+    "examples": [
+      [
+        "The first plan did not work because it depended on volunteers being free during office hours.",
+        "第一个方案没有行得通，因为它要求志愿者在办公时间有空。"
+      ]
+    ],
+    "hard": false,
+    "ipa": "n., v. /wɝk/",
+    "pos": [
+      "n.",
+      "v."
+    ],
+    "word": "work"
+  },
+  "workplace": {
+    "accent": "美",
+    "detail": "workplace 指工作场所或职业环境，常见搭配有 workplace safety、workplace culture 以及 changes in the workplace。",
+    "examples": [
+      [
+        "A survey about workplace safety encouraged warehouse staff to report problems they had previously kept to themselves.",
+        "一项关于工作场所安全的调查，让仓库员工愿意反映以前没有说出来的问题。"
+      ]
+    ],
+    "hard": false,
+    "ipa": "n. /ˈwɝkˌpleɪs/",
+    "pos": [
+      "n."
+    ],
+    "word": "workplace"
+  },
+  "worth": {
+    "accent": "美",
+    "detail": "be worth 后接金额、名词或动名词，分别表示值多少钱、值得花时间或值得做。连用金额时，ten dollars' worth of 指价值十美元的一定数量。",
+    "examples": [
+      [
+        "The damaged chair was worth repairing because replacing it would have cost much more.",
+        "那把损坏的椅子值得修，因为另买一把的花费要高得多。"
+      ]
+    ],
+    "hard": false,
+    "ipa": "adj., n. /wɝθ/",
+    "pos": [
+      "adj.",
+      "n."
+    ],
+    "word": "worth"
+  },
+  "yield": {
+    "accent": "美",
+    "detail": "yield results 指产生结果，a high yield 指较高的产量或收益。yield to pressure 表示在压力下让步，yield to other traffic 表示给其他车辆让行。",
+    "examples": [
+      [
+        "The first round of interviews yielded very little information about why the volunteers had stopped coming.",
+        "首轮访谈几乎没有弄清志愿者为什么不再来了。"
+      ],
+      [
+        "The farmer switched to a variety that produced a lower yield in good weather but was more reliable in dry years.",
+        "农户改种了另一个品种，天气好的年份产量较低，却在干旱年份更稳定。"
+      ]
+    ],
+    "hard": true,
+    "ipa": "n., v. /jild/",
+    "pos": [
+      "n.",
+      "v."
+    ],
+    "word": "yield"
+  }
+}

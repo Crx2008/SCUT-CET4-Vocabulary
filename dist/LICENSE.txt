@@ -1,0 +1,42 @@
+四级词汇校准的词库数据
+
+四级大纲词头、释义及相关字段改编自 exam-data/CETVocabulary。
+https://github.com/exam-data/CETVocabulary
+词库整理包含筛选四级词头、合并同形条目、整理字段以及补充真题词频和本项目释义。
+词库数据按 CC BY-NC-SA 4.0 提供。https://creativecommons.org/licenses/by-nc-sa/4.0/
+
+基础难度参考 Oxford Learner’s Word Lists 的 CEFR 分级与 wordfreq 3.1.1 的通用英语词频估计。
+https://www.oxfordlearnersdictionaries.com/wordlists/oxford3000-5000
+
+wordfreq 由 Robyn Speer 开发，词频数据按 CC BY-SA 4.0 提供，包含 Marc Brysbaert 等人的免费 SUBTLEX 数据。
+https://github.com/rspeer/wordfreq/blob/master/NOTICE.md
+https://creativecommons.org/licenses/by-sa/4.0/
+
+真题出现卷数和部分增补词义取自 yiyisheh/CET4-vocabulary。
+https://github.com/yiyisheh/CET4-vocabulary
+
+部分新增词头的中文释义、音标和考试标注改编自 ECDICT。
+https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a
+
+MIT License
+
+Copyright (c) 2026 yiyisheh
+Copyright (c) 2025 Linwei
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.

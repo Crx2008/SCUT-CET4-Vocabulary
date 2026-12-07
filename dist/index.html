@@ -1,0 +1,185 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f6f8f6">
+  <meta name="description" content="四级词汇与搭配、收藏、词义盲测与错题复盘。">
+  <title>四级词汇校准</title>
+  <link rel="icon" href="./favicon.png?v=20261204-5" type="image/png" sizes="128x128">
+  <link rel="stylesheet" href="./styles.css?v=20261205-1">
+  <script type="module" src="./app.js?v=20261205-1"></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="wordmark" href="#words">
+        <img src="./favicon.png?v=20261204-5" width="28" height="28" alt="">
+        <span>词汇校准</span>
+      </a>
+      <nav class="main-nav" aria-label="主导航">
+        <a href="#words" aria-current="page">词库</a>
+        <a href="#quiz">盲测</a>
+        <a href="#review">错题</a>
+        <a href="#favorites">收藏</a>
+      </nav>
+    </div>
+  </header>
+  <main class="workspace" id="main">
+    <div id="load-state" class="status" role="status">正在载入词库…</div>
+    <p id="storage-status" class="status" role="status" hidden>浏览器无法保存学习记录。</p>
+    <p id="copy-status" class="sr-only" role="status"></p>
+
+    <section id="view-words" aria-labelledby="words-title" hidden>
+      <div class="page-heading">
+        <h1 id="words-title" tabindex="-1">四级词库</h1>
+        <button class="text-button source-button" type="button" id="open-sources">词表来源</button>
+      </div>
+
+      <div class="library-controls">
+        <label class="search-box">
+          <span class="search-icon" aria-hidden="true"></span>
+          <span class="sr-only">搜索单词、释义或搭配</span>
+          <input type="search" id="word-search" placeholder="搜索单词、释义或搭配" autocomplete="off" maxlength="100">
+        </label>
+        <div class="sort-controls">
+          <label class="select-wrap">
+            <span class="sr-only">单词排序</span>
+            <select id="word-sort">
+              <option value="frequency">真题卷数</option>
+              <option value="difficulty">难度</option>
+              <option value="alphabetical">字母</option>
+              <option value="mistakes">答错次数</option>
+            </select>
+          </label>
+          <label class="select-wrap">
+            <span class="sr-only">单词排序方向</span>
+            <select id="word-direction">
+              <option value="asc">升序</option>
+              <option value="desc">降序</option>
+            </select>
+          </label>
+        </div>
+      </div>
+
+      <div class="list-tools">
+        <div class="segments" id="word-groups" aria-label="词库范围">
+          <button type="button" data-group="all" aria-pressed="false">全部</button>
+          <button type="button" data-group="frequent" aria-pressed="false">高频</button>
+          <button type="button" data-group="hard" aria-pressed="false">重难</button>
+          <button type="button" data-group="phrases" aria-pressed="false">搭配</button>
+        </div>
+        <div class="list-meta">
+          <button class="text-button batch-toggle" type="button" id="collection-batch" aria-expanded="false" aria-controls="collection-batch-tools" hidden>批量操作</button>
+          <p id="match-count" class="count" role="status"></p>
+        </div>
+      </div>
+
+      <div class="batch-tools" id="collection-batch-tools" hidden>
+        <label class="batch-select-all"><input type="checkbox" id="collection-batch-all">全选本页</label>
+        <span class="count" role="status" id="collection-batch-count"></span>
+        <button class="button button-danger" type="button" id="collection-batch-delete" disabled>删除所选</button>
+      </div>
+
+      <div class="word-list" id="word-list">
+        <div class="word-list-heading" aria-hidden="true">
+          <span>单词</span><span>释义</span><span>真题卷数</span><span></span>
+        </div>
+        <div id="word-rows"></div>
+      </div>
+
+      <nav class="pager" id="word-pager" aria-label="词库分页" hidden>
+        <button class="button button-secondary" type="button" id="previous-page">上一页</button>
+        <span class="count" id="page-number"></span>
+        <button class="button button-secondary" type="button" id="next-page">下一页</button>
+      </nav>
+    </section>
+
+    <section id="view-quiz" class="practice-view" aria-labelledby="quiz-title" hidden>
+      <div class="page-heading">
+        <h1 id="quiz-title" tabindex="-1">盲测</h1>
+        <span class="count" id="quiz-status"></span>
+      </div>
+      <form id="quiz-setup" class="setup-panel">
+        <label>
+          <span class="field-title">词库范围</span>
+          <span class="select-wrap">
+            <select id="quiz-group">
+              <option value="hard">重难</option>
+              <option value="frequent">高频</option>
+              <option value="phrases">搭配</option>
+              <option value="all">全部</option>
+            </select>
+          </span>
+        </label>
+        <label>
+          <span class="field-title">题量</span>
+          <span class="select-wrap">
+            <select id="quiz-length">
+              <option value="10">10 题</option>
+              <option value="20">20 题</option>
+              <option value="30">30 题</option>
+            </select>
+          </span>
+        </label>
+        <button type="submit" class="button button-primary">开始盲测</button>
+      </form>
+      <div id="quiz-content" hidden></div>
+    </section>
+
+    <section id="view-review" aria-labelledby="review-title" hidden>
+      <div class="page-heading">
+        <h1 id="review-title" tabindex="-1">错题复盘</h1>
+        <button type="button" class="button button-primary" id="start-review">重测错题</button>
+      </div>
+      <div class="list-tools review-tools">
+        <div class="segments" id="review-groups" aria-label="错题状态">
+          <button type="button" data-review="pending" aria-pressed="false">待复盘</button>
+          <button type="button" data-review="corrected" aria-pressed="false">已纠正</button>
+        </div>
+        <div class="sort-controls">
+          <label class="select-wrap">
+            <span class="sr-only">错题排序</span>
+            <select id="review-sort">
+              <option value="recent">答错时间</option>
+              <option value="mistakes">答错次数</option>
+              <option value="alphabetical">字母</option>
+            </select>
+          </label>
+          <label class="select-wrap">
+            <span class="sr-only">错题排序方向</span>
+            <select id="review-direction">
+              <option value="asc">升序</option>
+              <option value="desc">降序</option>
+            </select>
+          </label>
+        </div>
+        <div class="list-meta">
+          <button class="text-button batch-toggle" type="button" id="review-batch" aria-expanded="false" aria-controls="review-batch-tools" hidden>批量操作</button>
+          <p id="review-count" class="count" role="status"></p>
+        </div>
+      </div>
+      <div class="batch-tools" id="review-batch-tools" hidden>
+        <label class="batch-select-all"><input type="checkbox" id="review-batch-all">全选</label>
+        <span class="count" role="status" id="review-batch-count"></span>
+        <button class="button button-danger" type="button" id="review-batch-delete" disabled>删除所选</button>
+      </div>
+      <div class="word-list review-list" id="review-list"></div>
+    </section>
+
+    <dialog id="sources" aria-labelledby="sources-title">
+      <div class="dialog-heading">
+        <h2 id="sources-title">词表来源</h2>
+        <form method="dialog"><button class="text-button" type="submit">关闭</button></form>
+      </div>
+      <p id="source-scope"></p>
+      <p>大纲词头和释义取自 CETVocabulary。<a href="https://github.com/exam-data/CETVocabulary" target="_blank" rel="noreferrer">原词表</a>　<a href="https://creativecommons.org/licenses/by-nc-sa/4.0/" target="_blank" rel="noreferrer">CC BY-NC-SA 4.0</a></p>
+      <p>按 2021—2025 年 31 套四级试卷及听力文本统计出现卷数。单词按词形归并，动词搭配计入起始动词的时态变化。<a href="https://github.com/yiyisheh/CET4-vocabulary" target="_blank" rel="noreferrer">真题词频</a></p>
+      <p>扩充词头参考 ECDICT 的四级标注、真题样本和牛津词表。搭配收录常用动词短语、论证表达及四级常见话题用语。<a href="https://github.com/skywind3000/ECDICT" target="_blank" rel="noreferrer">ECDICT</a></p>
+      <p>基础难度参考牛津词汇分级和通用英语词频。答对、答错和「不会」的记录会调整个人难度，近期作答的影响更大。<a href="https://www.oxfordlearnersdictionaries.com/wordlists/oxford3000-5000" target="_blank" rel="noreferrer">Oxford 3000 与 5000</a>　<a href="https://github.com/rspeer/wordfreq" target="_blank" rel="noreferrer">wordfreq</a></p>
+      <p>项目讲义中的搭配说明和双语例句随词条显示。<a href="./LICENSE.txt" target="_blank" rel="noreferrer">数据许可</a></p>
+    </dialog>
+    <noscript><p class="status">需要启用 JavaScript 才能使用词库。</p></noscript>
+  </main>
+</body>
+</html>

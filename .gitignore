@@ -1,0 +1,11 @@
+/inputs/
+/.venv/
+/.codex/
+.env
+.env.*
+__pycache__/
+*.py[cod]
+*.docx
+*.log
+*.pem
+*.key
