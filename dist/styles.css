@@ -77,6 +77,15 @@ a { color: inherit; }
   width: min(1040px, calc(100% - 3rem));
   margin: 3rem auto 4rem;
 }
+.site-footer {
+  width: min(1040px, calc(100% - 3rem));
+  margin: 0 auto 1.5rem;
+  color: var(--muted);
+  font-size: .9rem;
+  text-align: right;
+}
+.site-footer a { text-underline-offset: .2em; }
+.site-footer a:hover { color: var(--accent); }
 .page-heading {
   margin-bottom: 1.45rem;
   display: flex;
@@ -486,7 +495,7 @@ dialog a { color: var(--accent); text-underline-offset: .18em; }
   .word-list-heading, .word-row-head { grid-template-columns: minmax(9.75rem, 1fr) minmax(0, 2fr) 5rem var(--row-actions-width); gap: .7rem; }
 }
 @media (max-width: 570px) {
-  .header-inner, .workspace { width: calc(100% - 1.6rem); }
+  .header-inner, .workspace, .site-footer { width: calc(100% - 1.6rem); }
   .header-inner { min-height: 58px; gap: .6rem; }
   .main-nav { gap: .85rem; }
   .main-nav a { font-size: .94rem; }
